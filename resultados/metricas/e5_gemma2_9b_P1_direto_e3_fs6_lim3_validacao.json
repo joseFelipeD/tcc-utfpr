@@ -1,0 +1,242 @@
+{
+  "experimento": "E5",
+  "tag": "e5_gemma2_9b_P1_direto_e3_fs6_lim3",
+  "divisao": "validacao",
+  "visual": "e3_visual_finetuning_s42",
+  "prompt": "P1_direto",
+  "inclui_desempenho_validacao": false,
+  "gramatica_json": true,
+  "modelo": "gemma-2-9b-it-Q4_K_M.gguf",
+  "llm": "gemma2_9b",
+  "n_casos": 3,
+  "n_invalidas": 0,
+  "taxa_invalidas": 0.0,
+  "erros": {},
+  "latencia_media_s": 1.1973689333341706,
+  "latencia_mediana_s": 0.9245163000014145,
+  "tokens_prompt_medio": 1701.0,
+  "tokens_saida_medio": 27.0,
+  "execucao": {
+    "tempo_carga_modelo_s": 6.589413404464722,
+    "memoria_gpu_antes_mib": 1278.37109375,
+    "memoria_gpu_com_llm_mib": 7616.1640625,
+    "memoria_gpu_llm_mib": 6337.79296875,
+    "termico": {
+      "temp_max_gpu_c": 50,
+      "n_pausas_termicas": 0,
+      "tempo_pausado_s": 0.0,
+      "limite_c": 72,
+      "retoma_c": 62,
+      "pausa_fixa_s": 0.5
+    },
+    "falhas_infraestrutura_reprocessadas": 0
+  },
+  "ambiente": {
+    "data_hora": "2026-11-22 02:59:30",
+    "python": "3.11.3 (tags/v3.11.3:f3909b8, Apr  4 2023, 23:49:59) [MSC v.1934 64 bit (AMD64)]",
+    "plataforma": "Windows-10-10.0.26200-SP0",
+    "processador": "AMD64 Family 25 Model 33 Stepping 0, AuthenticAMD",
+    "numpy": "2.4.6",
+    "pandas": "3.1.1",
+    "sklearn": "1.9.1",
+    "torch": "2.7.1+cu126",
+    "torchvision": "0.22.1+cu126",
+    "PIL": "13.0.0",
+    "gpu": "NVIDIA GeForce RTX 3060 Ti",
+    "cuda": "12.6",
+    "cudnn": 90701,
+    "ram_total_gb": 15.9
+  },
+  "metricas_validacao": {
+    "imagem": {
+      "n": 3,
+      "acuracia": 1.0,
+      "acuracia_balanceada": 1.0,
+      "macro_f1": 0.16666666666666666,
+      "f1_ponderado": 1.0,
+      "por_classe": {
+        "ACK": {
+          "precisao": 0.0,
+          "revocacao": 0.0,
+          "f1": 0.0,
+          "suporte": 0
+        },
+        "BCC": {
+          "precisao": 1.0,
+          "revocacao": 1.0,
+          "f1": 1.0,
+          "suporte": 3
+        },
+        "MEL": {
+          "precisao": 0.0,
+          "revocacao": 0.0,
+          "f1": 0.0,
+          "suporte": 0
+        },
+        "NEV": {
+          "precisao": 0.0,
+          "revocacao": 0.0,
+          "f1": 0.0,
+          "suporte": 0
+        },
+        "SCC": {
+          "precisao": 0.0,
+          "revocacao": 0.0,
+          "f1": 0.0,
+          "suporte": 0
+        },
+        "SEK": {
+          "precisao": 0.0,
+          "revocacao": 0.0,
+          "f1": 0.0,
+          "suporte": 0
+        }
+      },
+      "matriz_confusao": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          3,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "lesao": {
+      "n": 3,
+      "acuracia": 1.0,
+      "acuracia_balanceada": 1.0,
+      "macro_f1": 0.16666666666666666,
+      "f1_ponderado": 1.0,
+      "por_classe": {
+        "ACK": {
+          "precisao": 0.0,
+          "revocacao": 0.0,
+          "f1": 0.0,
+          "suporte": 0
+        },
+        "BCC": {
+          "precisao": 1.0,
+          "revocacao": 1.0,
+          "f1": 1.0,
+          "suporte": 3
+        },
+        "MEL": {
+          "precisao": 0.0,
+          "revocacao": 0.0,
+          "f1": 0.0,
+          "suporte": 0
+        },
+        "NEV": {
+          "precisao": 0.0,
+          "revocacao": 0.0,
+          "f1": 0.0,
+          "suporte": 0
+        },
+        "SCC": {
+          "precisao": 0.0,
+          "revocacao": 0.0,
+          "f1": 0.0,
+          "suporte": 0
+        },
+        "SEK": {
+          "precisao": 0.0,
+          "revocacao": 0.0,
+          "f1": 0.0,
+          "suporte": 0
+        }
+      },
+      "matriz_confusao": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          3,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    }
+  }
+}

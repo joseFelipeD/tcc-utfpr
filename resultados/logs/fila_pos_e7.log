@@ -1,0 +1,91 @@
+=== aguardando E7 (2026-11-21 20:16:28)
+=== arquivados em resultados/arquivo_substituidos_e7 (2026-11-21 20:44:32)
+=== congelado resnet50 (2026-11-21 20:44:32)
+[v_resnet50_congelado] VAL imagem: acc=0.590 bacc=0.491 macroF1=0.490 AUROC=0.845 | F1/classe: ACK=0.64 BCC=0.65 MEL=0.24 NEV=0.72 SCC=0.18 SEK=0.52
+=== congelado convnext_tiny (2026-11-21 20:45:36)
+[v_convnext_tiny_congelado] VAL imagem: acc=0.635 bacc=0.584 macroF1=0.561 AUROC=0.887 | F1/classe: ACK=0.69 BCC=0.69 MEL=0.35 NEV=0.76 SCC=0.27 SEK=0.59
+=== congelado vit_b_16 (2026-11-21 20:46:28)
+[v_vit_b_16_congelado] VAL imagem: acc=0.632 bacc=0.558 macroF1=0.544 AUROC=0.872 | F1/classe: ACK=0.73 BCC=0.65 MEL=0.25 NEV=0.74 SCC=0.24 SEK=0.66
+=== congelado dinov2_vits14 (2026-11-21 20:47:22)
+[v_dinov2_vits14_congelado] VAL imagem: acc=0.641 bacc=0.594 macroF1=0.582 AUROC=0.852 | F1/classe: ACK=0.71 BCC=0.65 MEL=0.33 NEV=0.83 SCC=0.24 SEK=0.73
+=== convnext ft s42 (repeticao) (2026-11-21 20:48:14)
+ep 01 f1 perda=1.7513 val macroF1=0.431
+ep 02 f1 perda=1.4861 val macroF1=0.494
+ep 03 f2 perda=1.3473 val macroF1=0.479
+ep 04 f2 perda=1.0918 val macroF1=0.620
+ep 05 f2 perda=0.9794 val macroF1=0.607
+ep 06 f2 perda=0.8766 val macroF1=0.608
+ep 07 f2 perda=0.7801 val macroF1=0.658
+ep 08 f2 perda=0.7213 val macroF1=0.637
+ep 09 f2 perda=0.7135 val macroF1=0.666
+ep 10 f2 perda=0.6485 val macroF1=0.632
+ep 11 f2 perda=0.5979 val macroF1=0.650
+ep 12 f2 perda=0.5867 val macroF1=0.639
+ep 13 f2 perda=0.5771 val macroF1=0.625
+ep 14 f2 perda=0.5568 val macroF1=0.634
+ep 15 f2 perda=0.5374 val macroF1=0.677
+ep 16 f2 perda=0.5459 val macroF1=0.670
+ep 17 f2 perda=0.5275 val macroF1=0.630
+ep 18 f2 perda=0.5220 val macroF1=0.670
+ep 19 f2 perda=0.5105 val macroF1=0.676
+ep 20 f2 perda=0.5051 val macroF1=0.676
+ep 21 f2 perda=0.5069 val macroF1=0.624
+ep 22 f2 perda=0.5018 val macroF1=0.634
+ep 23 f2 perda=0.5049 val macroF1=0.657
+[v_convnext_tiny_ft_s42] VAL imagem: acc=0.772 bacc=0.668 macroF1=0.677 AUROC=0.878 | F1/classe: ACK=0.78 BCC=0.83 MEL=0.40 NEV=0.86 SCC=0.45 SEK=0.74
+=== E4 fusao (2026-11-21 20:53:14)
+[media     e2] w=0.5 VAL img: acc=0.742 bacc=0.668 macroF1=0.656 AUROC=0.912 | F1/classe: ACK=0.83 BCC=0.80 MEL=0.75 NEV=0.81 SCC=0.17 SEK=0.57
+[ponderada e2] w=0.85 VAL img: acc=0.729 bacc=0.680 macroF1=0.663 AUROC=0.900 | F1/classe: ACK=0.81 BCC=0.79 MEL=0.80 NEV=0.88 SCC=0.17 SEK=0.53
+[produto   e2] w=None VAL img: acc=0.745 bacc=0.662 macroF1=0.670 AUROC=0.930 | F1/classe: ACK=0.83 BCC=0.79 MEL=0.77 NEV=0.83 SCC=0.16 SEK=0.64
+[media     e3] w=0.5 VAL img: acc=0.812 bacc=0.761 macroF1=0.763 AUROC=0.911 | F1/classe: ACK=0.84 BCC=0.85 MEL=0.80 NEV=0.92 SCC=0.38 SEK=0.78
+[ponderada e3] w=0.6 VAL img: acc=0.815 bacc=0.762 macroF1=0.770 AUROC=0.916 | F1/classe: ACK=0.85 BCC=0.84 MEL=0.86 NEV=0.91 SCC=0.40 SEK=0.76
+[produto   e3] w=None VAL img: acc=0.799 bacc=0.754 macroF1=0.765 AUROC=0.924 | F1/classe: ACK=0.83 BCC=0.83 MEL=0.86 NEV=0.92 SCC=0.34 SEK=0.82
+[media     resnet50] w=0.5 VAL img: acc=0.790 bacc=0.677 macroF1=0.683 AUROC=0.917 | F1/classe: ACK=0.85 BCC=0.83 MEL=0.57 NEV=0.83 SCC=0.26 SEK=0.76
+[ponderada resnet50] w=0.6 VAL img: acc=0.809 bacc=0.731 macroF1=0.722 AUROC=0.921 | F1/classe: ACK=0.87 BCC=0.86 MEL=0.75 NEV=0.88 SCC=0.25 SEK=0.72
+[produto   resnet50] w=None VAL img: acc=0.821 bacc=0.750 macroF1=0.748 AUROC=0.933 | F1/classe: ACK=0.87 BCC=0.86 MEL=0.75 NEV=0.84 SCC=0.33 SEK=0.85
+[media     convnext] w=0.5 VAL img: acc=0.830 bacc=0.744 macroF1=0.759 AUROC=0.926 | F1/classe: ACK=0.86 BCC=0.88 MEL=0.71 NEV=0.90 SCC=0.43 SEK=0.76
+[ponderada convnext] w=0.5 VAL img: acc=0.830 bacc=0.744 macroF1=0.759 AUROC=0.926 | F1/classe: ACK=0.86 BCC=0.88 MEL=0.71 NEV=0.90 SCC=0.43 SEK=0.76
+[produto   convnext] w=None VAL img: acc=0.827 bacc=0.750 macroF1=0.774 AUROC=0.946 | F1/classe: ACK=0.84 BCC=0.87 MEL=0.77 NEV=0.92 SCC=0.45 SEK=0.79
+[media     vitb16] w=0.5 VAL img: acc=0.802 bacc=0.707 macroF1=0.722 AUROC=0.914 | F1/classe: ACK=0.84 BCC=0.85 MEL=0.62 NEV=0.89 SCC=0.36 SEK=0.77
+[ponderada vitb16] w=0.65 VAL img: acc=0.802 bacc=0.745 macroF1=0.740 AUROC=0.917 | F1/classe: ACK=0.87 BCC=0.84 MEL=0.80 NEV=0.91 SCC=0.34 SEK=0.68
+[produto   vitb16] w=None VAL img: acc=0.790 bacc=0.730 macroF1=0.719 AUROC=0.935 | F1/classe: ACK=0.82 BCC=0.83 MEL=0.67 NEV=0.92 SCC=0.29 SEK=0.79
+[media     dinov2] w=0.5 VAL img: acc=0.799 bacc=0.732 macroF1=0.710 AUROC=0.926 | F1/classe: ACK=0.86 BCC=0.83 MEL=0.75 NEV=0.87 SCC=0.23 SEK=0.72
+[ponderada dinov2] w=0.4 VAL img: acc=0.802 bacc=0.737 macroF1=0.721 AUROC=0.928 | F1/classe: ACK=0.85 BCC=0.83 MEL=0.75 NEV=0.89 SCC=0.24 SEK=0.77
+[produto   dinov2] w=None VAL img: acc=0.812 bacc=0.737 macroF1=0.736 AUROC=0.938 | F1/classe: ACK=0.86 BCC=0.85 MEL=0.86 NEV=0.87 SCC=0.24 SEK=0.75
+[media     resnet50_cg] w=0.5 VAL img: acc=0.720 bacc=0.657 macroF1=0.645 AUROC=0.904 | F1/classe: ACK=0.81 BCC=0.78 MEL=0.80 NEV=0.82 SCC=0.13 SEK=0.53
+[ponderada resnet50_cg] w=0.8 VAL img: acc=0.717 bacc=0.674 macroF1=0.649 AUROC=0.894 | F1/classe: ACK=0.79 BCC=0.78 MEL=0.75 NEV=0.88 SCC=0.16 SEK=0.52
+[produto   resnet50_cg] w=None VAL img: acc=0.723 bacc=0.673 macroF1=0.656 AUROC=0.916 | F1/classe: ACK=0.81 BCC=0.78 MEL=0.88 NEV=0.84 SCC=0.09 SEK=0.55
+[media     convnext_cg] w=0.5 VAL img: acc=0.757 bacc=0.698 macroF1=0.687 AUROC=0.914 | F1/classe: ACK=0.82 BCC=0.84 MEL=0.75 NEV=0.82 SCC=0.29 SEK=0.61
+[ponderada convnext_cg] w=0.65 VAL img: acc=0.757 bacc=0.713 macroF1=0.698 AUROC=0.913 | F1/classe: ACK=0.84 BCC=0.81 MEL=0.80 NEV=0.83 SCC=0.31 SEK=0.59
+[produto   convnext_cg] w=None VAL img: acc=0.760 bacc=0.702 macroF1=0.704 AUROC=0.934 | F1/classe: ACK=0.82 BCC=0.84 MEL=0.86 NEV=0.79 SCC=0.25 SEK=0.66
+[media     vitb16_cg] w=0.5 VAL img: acc=0.760 bacc=0.682 macroF1=0.663 AUROC=0.914 | F1/classe: ACK=0.84 BCC=0.82 MEL=0.67 NEV=0.78 SCC=0.22 SEK=0.65
+[ponderada vitb16_cg] w=0.6 VAL img: acc=0.769 bacc=0.697 macroF1=0.689 AUROC=0.914 | F1/classe: ACK=0.86 BCC=0.83 MEL=0.80 NEV=0.82 SCC=0.22 SEK=0.61
+[produto   vitb16_cg] w=None VAL img: acc=0.760 bacc=0.654 macroF1=0.661 AUROC=0.930 | F1/classe: ACK=0.85 BCC=0.81 MEL=0.62 NEV=0.80 SCC=0.20 SEK=0.69
+[media     dinov2_cg] w=0.5 VAL img: acc=0.742 bacc=0.682 macroF1=0.683 AUROC=0.914 | F1/classe: ACK=0.82 BCC=0.75 MEL=0.57 NEV=0.91 SCC=0.25 SEK=0.79
+[ponderada dinov2_cg] w=0.65 VAL img: acc=0.757 bacc=0.702 macroF1=0.694 AUROC=0.915 | F1/classe: ACK=0.85 BCC=0.79 MEL=0.80 NEV=0.89 SCC=0.15 SEK=0.68
+[produto   dinov2_cg] w=None VAL img: acc=0.763 bacc=0.700 macroF1=0.707 AUROC=0.911 | F1/classe: ACK=0.83 BCC=0.77 MEL=0.62 NEV=0.91 SCC=0.30 SEK=0.81
+# E7: backbones visuais pre-treinados (ordenado pelo macro-F1 de VALIDACAO)
+
+Fine-tuning: media ± desvio-padrao de 3 sementes (42, 7, 123). Congelado: execucao unica (deterministica).
+
+| Backbone | Estrategia | Param. (M) | Macro-F1 val | Macro-F1 teste | AUROC teste | F1 SCC teste | F1 MEL teste | Treino (s) | Inferencia (ms/img) | Pico GPU (MiB) |
+|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| ConvNeXt-Tiny | fine-tuning | 27.8 | 0.678 ± 0.004 | 0.666 ± 0.001 | 0.902 ± 0.006 | 0.34 | 0.50 | 286 | 1.11 | 2301 |
+| ResNet-50 | fine-tuning | 23.5 | 0.644 ± 0.007 | 0.645 ± 0.013 | 0.883 ± 0.023 | 0.22 | 0.74 | 253 | 1.02 | 1717 |
+| ViT-B/16 | fine-tuning | 85.8 | 0.644 ± 0.017 | 0.676 ± 0.027 | 0.910 ± 0.006 | 0.28 | 0.69 | 627 | 2.00 | 2631 |
+| EfficientNet-B0 | fine-tuning | 4.0 | 0.643 ± 0.015 | 0.643 ± 0.000 | 0.906 ± 0.009 | 0.28 | 0.60 | 247 | 0.70 | 1459 |
+| DINOv2 ViT-S/14 | fine-tuning | 21.6 | 0.631 ± 0.021 | 0.662 ± 0.047 | 0.925 ± 0.010 | 0.28 | 0.58 | 228 | 0.99 | 1860 |
+| DINOv2 ViT-S/14 | congelado | 21.6 | 0.582 | 0.576 | 0.893 | 0.27 | 0.38 | 2 | 1.08 | 320 |
+| ConvNeXt-Tiny | congelado | 27.8 | 0.561 | 0.589 | 0.892 | 0.24 | 0.57 | 3 | 1.23 | 596 |
+| ViT-B/16 | congelado | 85.8 | 0.544 | 0.584 | 0.887 | 0.33 | 0.43 | 5 | 2.11 | 705 |
+| EfficientNet-B0 | congelado | 4.0 | 0.540 | 0.525 | 0.874 | 0.33 | 0.18 | 5 | 1.00 | 373 |
+| ResNet-50 | congelado | 23.5 | 0.490 | 0.503 | 0.840 | 0.19 | 0.38 | 3 | 1.25 | 471 |
+=== gemma teste rapido (2026-11-21 20:53:37)
+e5_gemma2_9b_P1_direto_e3_lim3 [validacao]: 3 casos, 3 pendentes
+Servidor pronto em 6s; VRAM do LLM ~ 6374.73046875 MiB
+  3/3 lat=1.03s GPU=61C
+VAL imagem: acc=1.000 bacc=1.000 macroF1=0.167 | F1/classe: ACK=0.00 BCC=1.00 MEL=0.00 NEV=0.00 SCC=0.00 SEK=0.00
+Invalidas: 0; latencia media 1.1331043666674911
+Distribuicao das predicoes: {'BCC': 3}
+FILA POS-E7 PRONTA; iniciando etapa B
+FILA CONCLUIDA

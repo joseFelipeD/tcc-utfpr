@@ -1,0 +1,232 @@
+{
+  "experimento": "E5-MoMA",
+  "tag": "e5_llm_MoMA_M2_e3_lim5",
+  "divisao": "validacao",
+  "visual": "e3_visual_finetuning_s42",
+  "preditor": "M2",
+  "modelo": "Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf",
+  "n_casos": 5,
+  "n_invalidas": 0,
+  "taxa_invalidas": 0.0,
+  "resumos_vazios": 0,
+  "erros": {},
+  "latencia_media_s": 5.350581939999756,
+  "latencia_agregador_media_s": 4.4230137399998055,
+  "tokens_resumo_medio": 320.0,
+  "termico": {
+    "temp_max_gpu_c": 73,
+    "n_pausas_termicas": 2,
+    "tempo_pausado_s": 10.0,
+    "limite_c": 72,
+    "retoma_c": 62,
+    "pausa_fixa_s": 0.5
+  },
+  "ambiente": {
+    "data_hora": "2026-11-21 15:10:25",
+    "python": "3.11.3 (tags/v3.11.3:f3909b8, Apr  4 2023, 23:49:59) [MSC v.1934 64 bit (AMD64)]",
+    "plataforma": "Windows-10-10.0.26200-SP0",
+    "processador": "AMD64 Family 25 Model 33 Stepping 0, AuthenticAMD",
+    "numpy": "2.4.6",
+    "pandas": "3.1.1",
+    "sklearn": "1.9.1",
+    "torch": "2.7.1+cu126",
+    "torchvision": "0.22.1+cu126",
+    "PIL": "13.0.0",
+    "gpu": "NVIDIA GeForce RTX 3060 Ti",
+    "cuda": "12.6",
+    "cudnn": 90701,
+    "ram_total_gb": 15.9
+  },
+  "metricas_validacao": {
+    "imagem": {
+      "n": 5,
+      "acuracia": 0.8,
+      "acuracia_balanceada": 0.8888888888888888,
+      "macro_f1": 0.41111111111111115,
+      "f1_ponderado": 0.8133333333333335,
+      "por_classe": {
+        "ACK": {
+          "precisao": 1.0,
+          "revocacao": 1.0,
+          "f1": 1.0,
+          "suporte": 1
+        },
+        "BCC": {
+          "precisao": 1.0,
+          "revocacao": 0.6666666666666666,
+          "f1": 0.8,
+          "suporte": 3
+        },
+        "MEL": {
+          "precisao": 0.0,
+          "revocacao": 0.0,
+          "f1": 0.0,
+          "suporte": 0
+        },
+        "NEV": {
+          "precisao": 0.0,
+          "revocacao": 0.0,
+          "f1": 0.0,
+          "suporte": 0
+        },
+        "SCC": {
+          "precisao": 0.0,
+          "revocacao": 0.0,
+          "f1": 0.0,
+          "suporte": 0
+        },
+        "SEK": {
+          "precisao": 0.5,
+          "revocacao": 1.0,
+          "f1": 0.6666666666666666,
+          "suporte": 1
+        }
+      },
+      "matriz_confusao": [
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      ]
+    },
+    "lesao": {
+      "n": 5,
+      "acuracia": 0.8,
+      "acuracia_balanceada": 0.8888888888888888,
+      "macro_f1": 0.41111111111111115,
+      "f1_ponderado": 0.8133333333333335,
+      "por_classe": {
+        "ACK": {
+          "precisao": 1.0,
+          "revocacao": 1.0,
+          "f1": 1.0,
+          "suporte": 1
+        },
+        "BCC": {
+          "precisao": 1.0,
+          "revocacao": 0.6666666666666666,
+          "f1": 0.8,
+          "suporte": 3
+        },
+        "MEL": {
+          "precisao": 0.0,
+          "revocacao": 0.0,
+          "f1": 0.0,
+          "suporte": 0
+        },
+        "NEV": {
+          "precisao": 0.0,
+          "revocacao": 0.0,
+          "f1": 0.0,
+          "suporte": 0
+        },
+        "SCC": {
+          "precisao": 0.0,
+          "revocacao": 0.0,
+          "f1": 0.0,
+          "suporte": 0
+        },
+        "SEK": {
+          "precisao": 0.5,
+          "revocacao": 1.0,
+          "f1": 0.6666666666666666,
+          "suporte": 1
+        }
+      },
+      "matriz_confusao": [
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      ]
+    }
+  }
+}

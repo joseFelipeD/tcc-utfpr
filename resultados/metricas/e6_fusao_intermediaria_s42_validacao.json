@@ -1,0 +1,292 @@
+{
+  "experimento": "E6",
+  "semente": 42,
+  "configuracao": {
+    "lote": 32,
+    "epocas_aquecimento": 2,
+    "epocas_max": 40,
+    "paciencia": 8,
+    "lr_novas": 0.001,
+    "lr_backbone": 0.0001,
+    "weight_decay": 0.0001,
+    "dropout": 0.3,
+    "suavizacao_rotulos": 0.05,
+    "amp": true
+  },
+  "dim_metadados": 33,
+  "atributos_metadados": [
+    "num__age",
+    "cat__region_ABDOMEN",
+    "cat__region_ARM",
+    "cat__region_BACK",
+    "cat__region_CHEST",
+    "cat__region_EAR",
+    "cat__region_FACE",
+    "cat__region_FOOT",
+    "cat__region_FOREARM",
+    "cat__region_HAND",
+    "cat__region_LIP",
+    "cat__region_NECK",
+    "cat__region_NOSE",
+    "cat__region_SCALP",
+    "cat__region_THIGH",
+    "cat__itch_False",
+    "cat__itch_True",
+    "cat__itch_UNK",
+    "cat__grew_False",
+    "cat__grew_True",
+    "cat__grew_UNK",
+    "cat__hurt_False",
+    "cat__hurt_True",
+    "cat__hurt_UNK",
+    "cat__changed_False",
+    "cat__changed_True",
+    "cat__changed_UNK",
+    "cat__bleed_False",
+    "cat__bleed_True",
+    "cat__bleed_UNK",
+    "cat__elevation_False",
+    "cat__elevation_True",
+    "cat__elevation_UNK"
+  ],
+  "melhor_epoca": 14,
+  "epocas_executadas": 22,
+  "tempo_treino_total_s": 227.45150769999964,
+  "memoria_gpu_pico_mib_treino": 1459.32666015625,
+  "tempo_inferencia_por_imagem_ms_lote64": 0.7046103343469926,
+  "n_parametros": 4017922,
+  "termico": {
+    "temp_max_gpu_c": 56,
+    "n_pausas_termicas": 0,
+    "tempo_pausado_s": 0.0,
+    "limite_c": 72,
+    "retoma_c": 62,
+    "pausa_fixa_s": 0.0
+  },
+  "metricas_validacao": {
+    "imagem": {
+      "n": 329,
+      "acuracia": 0.8115501519756839,
+      "acuracia_balanceada": 0.7711833340621218,
+      "macro_f1": 0.7459216655222103,
+      "f1_ponderado": 0.808260156304777,
+      "por_classe": {
+        "ACK": {
+          "precisao": 0.8556701030927835,
+          "revocacao": 0.7904761904761904,
+          "f1": 0.8217821782178217,
+          "suporte": 105
+        },
+        "BCC": {
+          "precisao": 0.8467741935483871,
+          "revocacao": 0.8677685950413223,
+          "f1": 0.8571428571428571,
+          "suporte": 121
+        },
+        "MEL": {
+          "precisao": 0.5454545454545454,
+          "revocacao": 0.75,
+          "f1": 0.631578947368421,
+          "suporte": 8
+        },
+        "NEV": {
+          "precisao": 0.875,
+          "revocacao": 1.0,
+          "f1": 0.9333333333333333,
+          "suporte": 35
+        },
+        "SCC": {
+          "precisao": 0.45454545454545453,
+          "revocacao": 0.37037037037037035,
+          "f1": 0.40816326530612246,
+          "suporte": 27
+        },
+        "SEK": {
+          "precisao": 0.8,
+          "revocacao": 0.8484848484848485,
+          "f1": 0.8235294117647058,
+          "suporte": 33
+        }
+      },
+      "matriz_confusao": [
+        [
+          83,
+          8,
+          1,
+          2,
+          7,
+          4
+        ],
+        [
+          8,
+          105,
+          1,
+          0,
+          5,
+          2
+        ],
+        [
+          0,
+          0,
+          6,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          35,
+          0,
+          0
+        ],
+        [
+          5,
+          11,
+          1,
+          0,
+          10,
+          0
+        ],
+        [
+          1,
+          0,
+          2,
+          2,
+          0,
+          28
+        ]
+      ],
+      "auroc_macro_ovr": 0.9136016200981708,
+      "auroc_por_classe": {
+        "ACK": 0.9642006802721088,
+        "BCC": 0.948823903369358,
+        "MEL": 0.8360591900311528,
+        "NEV": 0.9966958211856171,
+        "SCC": 0.7506745155751778,
+        "SEK": 0.9851556101556102
+      }
+    },
+    "lesao": {
+      "n": 272,
+      "acuracia": 0.8198529411764706,
+      "acuracia_balanceada": 0.7845066797859351,
+      "macro_f1": 0.7485087932476046,
+      "f1_ponderado": 0.817591531039387,
+      "por_classe": {
+        "ACK": {
+          "precisao": 0.8953488372093024,
+          "revocacao": 0.8020833333333334,
+          "f1": 0.8461538461538461,
+          "suporte": 96
+        },
+        "BCC": {
+          "precisao": 0.83,
+          "revocacao": 0.8829787234042553,
+          "f1": 0.8556701030927835,
+          "suporte": 94
+        },
+        "MEL": {
+          "precisao": 0.5,
+          "revocacao": 0.8333333333333334,
+          "f1": 0.625,
+          "suporte": 6
+        },
+        "NEV": {
+          "precisao": 0.8787878787878788,
+          "revocacao": 1.0,
+          "f1": 0.9354838709677419,
+          "suporte": 29
+        },
+        "SCC": {
+          "precisao": 0.47058823529411764,
+          "revocacao": 0.38095238095238093,
+          "f1": 0.42105263157894735,
+          "suporte": 21
+        },
+        "SEK": {
+          "precisao": 0.8076923076923077,
+          "revocacao": 0.8076923076923077,
+          "f1": 0.8076923076923077,
+          "suporte": 26
+        }
+      },
+      "matriz_confusao": [
+        [
+          77,
+          8,
+          1,
+          1,
+          5,
+          4
+        ],
+        [
+          5,
+          83,
+          1,
+          0,
+          4,
+          1
+        ],
+        [
+          0,
+          0,
+          5,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          29,
+          0,
+          0
+        ],
+        [
+          3,
+          9,
+          1,
+          0,
+          8,
+          0
+        ],
+        [
+          1,
+          0,
+          2,
+          2,
+          0,
+          21
+        ]
+      ],
+      "auroc_macro_ovr": 0.9150005518138647,
+      "auroc_por_classe": {
+        "ACK": 0.9743726325757576,
+        "BCC": 0.9552354769304328,
+        "MEL": 0.8327067669172932,
+        "NEV": 0.9960266780190152,
+        "SCC": 0.7472965281730223,
+        "SEK": 0.9843652282676673
+      }
+    }
+  },
+  "ambiente": {
+    "data_hora": "2026-11-21 17:21:41",
+    "python": "3.11.3 (tags/v3.11.3:f3909b8, Apr  4 2023, 23:49:59) [MSC v.1934 64 bit (AMD64)]",
+    "plataforma": "Windows-10-10.0.26200-SP0",
+    "processador": "AMD64 Family 25 Model 33 Stepping 0, AuthenticAMD",
+    "numpy": "2.4.6",
+    "pandas": "3.1.1",
+    "sklearn": "1.9.1",
+    "torch": "2.7.1+cu126",
+    "torchvision": "0.22.1+cu126",
+    "PIL": "13.0.0",
+    "gpu": "NVIDIA GeForce RTX 3060 Ti",
+    "cuda": "12.6",
+    "cudnn": 90701,
+    "ram_total_gb": 15.9
+  }
+}

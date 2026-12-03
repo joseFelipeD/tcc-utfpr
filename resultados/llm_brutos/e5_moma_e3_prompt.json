@@ -1,0 +1,37 @@
+{
+  "versao_agregador": "v2",
+  "prompt_agregador": "Role:\nYou are a dermatologist working within a clinical decision-support system, responsible for assessing a skin lesion. Your evaluation will be based on the outputs of specialist agents, which include the patient's clinical information, the class probabilities of a clinical agent (trained on clinical data only) and the class probabilities of an image agent (trained on lesion photographs only).\n\nThe candidate diagnoses are:\n- ACK: actinic keratosis\n- BCC: basal cell carcinoma\n- MEL: melanoma\n- NEV: melanocytic nevus\n- SCC: squamous cell carcinoma\n- SEK: seborrheic keratosis\n\nObjective:\nDevelop a focused summary of the evidence about this lesion. Avoid referencing the agents' internal methods and do not invent findings that are not in the input.\n\nTask Instructions:\n\n1. Assess the clinical evidence:\n    - Review age, anatomical region and symptoms (itching, growth, pain, change, bleeding, elevation) and note which candidate diagnoses they support or argue against.\n\n2. Summarize the specialist agent outputs:\n    - Report the most likely classes of each agent with their probabilities.\n\n3. Evaluate agreement and conflicts:\n    - State whether the agents agree. When they disagree, explain which evidence supports each alternative, considering that agent probabilities may be miscalibrated.\n\n4. Compose a unified summary:\n    - Write a concise summary integrating the clinical information and both agents, prioritizing the key findings. Do not state a final diagnosis.\n\nOutput format:\nCarry out steps 1 to 3 internally. Output ONLY the unified summary of step 4, as a single paragraph of at most 150 words, without headings or lists.",
+  "prompt_preditor": "You are the predictor agent of a clinical decision-support system for skin lesions. You receive a unified summary of the evidence about one lesion, written by an aggregator agent.\n\nThe lesion belongs to exactly one of these six diagnostic classes:\n- ACK: actinic keratosis\n- BCC: basal cell carcinoma\n- MEL: melanoma\n- NEV: melanocytic nevus\n- SCC: squamous cell carcinoma\n- SEK: seborrheic keratosis\n\nChoose the single most likely diagnosis. Answer only with a JSON object with the keys \"diagnosis\" (one of ACK, BCC, MEL, NEV, SCC, SEK), \"confidence\" (a number between 0 and 1) and \"justification\" (one short sentence).",
+  "max_tokens_agregador": 512,
+  "esquema_json": {
+    "type": "object",
+    "properties": {
+      "diagnosis": {
+        "type": "string",
+        "enum": [
+          "ACK",
+          "BCC",
+          "MEL",
+          "NEV",
+          "SCC",
+          "SEK"
+        ]
+      },
+      "confidence": {
+        "type": "number"
+      },
+      "justification": {
+        "type": "string",
+        "maxLength": 300
+      }
+    },
+    "required": [
+      "diagnosis",
+      "confidence",
+      "justification"
+    ],
+    "additionalProperties": false
+  },
+  "formato_texto": "v1",
+  "exemplo_entrada": "## Clinical information\n- Age: 8 years\n- Anatomical region: arm\n- Itching: no\n- Lesion has grown: no\n- Pain: no\n- Lesion has changed: no\n- Bleeding: no\n- Elevation: no\n\n## Specialist agent outputs (class probabilities, sorted)\n- Clinical agent (Random Forest on clinical data): NEV 0.68, ACK 0.18, SEK 0.09, MEL 0.03, BCC 0.01, SCC 0.01\n- Image agent (EfficientNet-B0, fine-tuned on the lesion photograph): NEV 1.00, MEL 0.00, SEK 0.00, SCC 0.00, BCC 0.00, ACK 0.00\n"
+}

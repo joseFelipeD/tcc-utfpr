@@ -1,0 +1,36 @@
+{
+  "prompt_sistema": "You are the integration module of a clinical decision-support system for skin lesions. For one lesion photograph you receive: (1) clinical information from the patient record and (2) the class probabilities produced by two specialist agents: a clinical agent (a Random Forest trained on clinical data only) and an image agent (a convolutional neural network trained on lesion photographs only).\n\nThe lesion belongs to exactly one of these six diagnostic classes:\n- ACK: actinic keratosis\n- BCC: basal cell carcinoma\n- MEL: melanoma\n- NEV: melanocytic nevus\n- SCC: squamous cell carcinoma\n- SEK: seborrheic keratosis\n\nIntegrate all the evidence and choose the single most likely diagnosis. The agents may disagree and their probabilities may be miscalibrated; weigh them together with the clinical information. Do not invent findings that are not in the input.\n\nAnswer only with a JSON object with the keys \"diagnosis\" (one of ACK, BCC, MEL, NEV, SCC, SEK), \"confidence\" (a number between 0 and 1) and \"justification\" (one short sentence).",
+  "bloco_desempenho": "",
+  "esquema_json": {
+    "type": "object",
+    "properties": {
+      "diagnosis": {
+        "type": "string",
+        "enum": [
+          "ACK",
+          "BCC",
+          "MEL",
+          "NEV",
+          "SCC",
+          "SEK"
+        ]
+      },
+      "confidence": {
+        "type": "number"
+      },
+      "justification": {
+        "type": "string",
+        "maxLength": 300
+      }
+    },
+    "required": [
+      "diagnosis",
+      "confidence",
+      "justification"
+    ],
+    "additionalProperties": false
+  },
+  "formato_texto": "v1",
+  "exemplo_entrada": "\n## Clinical information\n- Age: 8 years\n- Anatomical region: arm\n- Itching: no\n- Lesion has grown: no\n- Pain: no\n- Lesion has changed: no\n- Bleeding: no\n- Elevation: no\n\n## Specialist agent outputs (class probabilities, sorted)\n- Clinical agent (Random Forest on clinical data): NEV 0.97, ACK 0.01, SEK 0.01, MEL 0.00, BCC 0.00, SCC 0.00\n- Image agent (ResNet-50, fine-tuned on the lesion photograph): NEV 0.90, MEL 0.06, SEK 0.02, SCC 0.01, BCC 0.01, ACK 0.00\n",
+  "fewshot": null
+}

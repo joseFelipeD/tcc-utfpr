@@ -1,0 +1,277 @@
+{
+  "experimento": "E1",
+  "conjunto_atributos": "base",
+  "atributos_numericos": [
+    "age"
+  ],
+  "atributos_categoricos": [
+    "region",
+    "itch",
+    "grew",
+    "hurt",
+    "changed",
+    "bleed",
+    "elevation"
+  ],
+  "parametros_rf": {
+    "n_estimators": 500,
+    "n_jobs": -1,
+    "random_state": 42,
+    "class_weight": "balanced_subsample",
+    "max_depth": 8,
+    "min_samples_leaf": 1,
+    "max_features": "sqrt"
+  },
+  "n_lesoes_treino": 1340,
+  "tempo_treino_s": 1.102180099929683,
+  "tempo_inferencia_validacao_s": 0.0883830999955535,
+  "tempo_inferencia_por_imagem_ms": 0.2686416413238708,
+  "metricas_validacao": {
+    "imagem": {
+      "n": 329,
+      "acuracia": 0.6960486322188449,
+      "acuracia_balanceada": 0.656748946900462,
+      "macro_f1": 0.6240670015271909,
+      "f1_ponderado": 0.700684087921805,
+      "por_classe": {
+        "ACK": {
+          "precisao": 0.8061224489795918,
+          "revocacao": 0.7523809523809524,
+          "f1": 0.7783251231527094,
+          "suporte": 105
+        },
+        "BCC": {
+          "precisao": 0.8431372549019608,
+          "revocacao": 0.7107438016528925,
+          "f1": 0.7713004484304933,
+          "suporte": 121
+        },
+        "MEL": {
+          "precisao": 0.6666666666666666,
+          "revocacao": 0.75,
+          "f1": 0.7058823529411765,
+          "suporte": 8
+        },
+        "NEV": {
+          "precisao": 0.7857142857142857,
+          "revocacao": 0.9428571428571428,
+          "f1": 0.8571428571428571,
+          "suporte": 35
+        },
+        "SCC": {
+          "precisao": 0.2,
+          "revocacao": 0.14814814814814814,
+          "f1": 0.1702127659574468,
+          "suporte": 27
+        },
+        "SEK": {
+          "precisao": 0.3620689655172414,
+          "revocacao": 0.6363636363636364,
+          "f1": 0.46153846153846156,
+          "suporte": 33
+        }
+      },
+      "matriz_confusao": [
+        [
+          79,
+          5,
+          1,
+          1,
+          8,
+          11
+        ],
+        [
+          9,
+          86,
+          1,
+          2,
+          7,
+          16
+        ],
+        [
+          0,
+          0,
+          6,
+          2,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          33,
+          0,
+          2
+        ],
+        [
+          3,
+          10,
+          1,
+          1,
+          4,
+          8
+        ],
+        [
+          7,
+          1,
+          0,
+          3,
+          1,
+          21
+        ]
+      ],
+      "auroc_macro_ovr": 0.8848784880354005,
+      "auroc_por_classe": {
+        "ACK": 0.9289115646258503,
+        "BCC": 0.9017005721551176,
+        "MEL": 0.9661214953271029,
+        "NEV": 0.9861030126336249,
+        "SCC": 0.6482094677458916,
+        "SEK": 0.8782248157248158
+      }
+    },
+    "lesao": {
+      "n": 272,
+      "acuracia": 0.7022058823529411,
+      "acuracia_balanceada": 0.6414868898017283,
+      "macro_f1": 0.6112985523128965,
+      "f1_ponderado": 0.7104897045908528,
+      "por_classe": {
+        "ACK": {
+          "precisao": 0.8390804597701149,
+          "revocacao": 0.7604166666666666,
+          "f1": 0.7978142076502732,
+          "suporte": 96
+        },
+        "BCC": {
+          "precisao": 0.8395061728395061,
+          "revocacao": 0.723404255319149,
+          "f1": 0.7771428571428571,
+          "suporte": 94
+        },
+        "MEL": {
+          "precisao": 0.5714285714285714,
+          "revocacao": 0.6666666666666666,
+          "f1": 0.6153846153846154,
+          "suporte": 6
+        },
+        "NEV": {
+          "precisao": 0.7714285714285715,
+          "revocacao": 0.9310344827586207,
+          "f1": 0.84375,
+          "suporte": 29
+        },
+        "SCC": {
+          "precisao": 0.2222222222222222,
+          "revocacao": 0.19047619047619047,
+          "f1": 0.20512820512820512,
+          "suporte": 21
+        },
+        "SEK": {
+          "precisao": 0.3409090909090909,
+          "revocacao": 0.5769230769230769,
+          "f1": 0.42857142857142855,
+          "suporte": 26
+        }
+      },
+      "matriz_confusao": [
+        [
+          73,
+          4,
+          1,
+          1,
+          6,
+          11
+        ],
+        [
+          6,
+          68,
+          1,
+          1,
+          7,
+          11
+        ],
+        [
+          0,
+          0,
+          4,
+          2,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          27,
+          0,
+          2
+        ],
+        [
+          2,
+          8,
+          1,
+          1,
+          4,
+          5
+        ],
+        [
+          6,
+          1,
+          0,
+          3,
+          1,
+          15
+        ]
+      ],
+      "auroc_macro_ovr": 0.8917381644567955,
+      "auroc_por_classe": {
+        "ACK": 0.9347182765151515,
+        "BCC": 0.9174037771934018,
+        "MEL": 0.9517543859649122,
+        "NEV": 0.9833971902937421,
+        "SCC": 0.6955036994877631,
+        "SEK": 0.8676516572858035
+      }
+    }
+  },
+  "importancias_top20": {
+    "num__age": 0.2323943882583798,
+    "cat__itch_False": 0.06988633721693442,
+    "cat__changed_False": 0.06891714799409884,
+    "cat__itch_True": 0.06815231237578152,
+    "cat__grew_False": 0.05616462909464746,
+    "cat__changed_True": 0.05431256870747365,
+    "cat__elevation_True": 0.04945188085853944,
+    "cat__elevation_False": 0.04854675750495791,
+    "cat__bleed_False": 0.0353767090442144,
+    "cat__grew_True": 0.03202550158390206,
+    "cat__bleed_True": 0.031387606426248015,
+    "cat__region_FACE": 0.02707290075254613,
+    "cat__grew_UNK": 0.026681963048650763,
+    "cat__changed_UNK": 0.025657213608678623,
+    "cat__region_BACK": 0.025640450782767693,
+    "cat__region_FOREARM": 0.020714695264716216,
+    "cat__hurt_False": 0.02005389162873756,
+    "cat__hurt_True": 0.01917013513963865,
+    "cat__region_ARM": 0.013767023265208256,
+    "cat__region_NOSE": 0.01360363804866645
+  },
+  "ambiente": {
+    "data_hora": "2026-11-20 09:49:25",
+    "python": "3.11.3 (tags/v3.11.3:f3909b8, Apr  4 2023, 23:49:59) [MSC v.1934 64 bit (AMD64)]",
+    "plataforma": "Windows-10-10.0.26200-SP0",
+    "processador": "AMD64 Family 25 Model 33 Stepping 0, AuthenticAMD",
+    "numpy": "2.4.6",
+    "pandas": "3.1.1",
+    "sklearn": "1.9.1",
+    "torch": "2.7.1+cu126",
+    "torchvision": "0.22.1+cu126",
+    "PIL": "13.0.0",
+    "gpu": "NVIDIA GeForce RTX 3060 Ti",
+    "cuda": "12.6",
+    "cudnn": 90701,
+    "ram_total_gb": 15.9
+  }
+}

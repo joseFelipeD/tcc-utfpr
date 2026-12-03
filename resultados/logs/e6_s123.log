@@ -1,0 +1,20 @@
+ep 01 f1 perda=1.6310 val macroF1=0.499 bacc=0.572 (8.7s) *
+ep 02 f1 perda=1.2509 val macroF1=0.583 bacc=0.661 (8.1s) *
+ep 03 f2 perda=1.2582 val macroF1=0.649 bacc=0.707 (9.6s) *
+ep 04 f2 perda=1.0702 val macroF1=0.670 bacc=0.716 (9.2s) *
+ep 05 f2 perda=0.9701 val macroF1=0.673 bacc=0.704 (9.1s) *
+ep 06 f2 perda=0.9180 val macroF1=0.652 bacc=0.683 (9.5s)
+ep 07 f2 perda=0.8815 val macroF1=0.707 bacc=0.740 (9.0s) *
+ep 08 f2 perda=0.8271 val macroF1=0.699 bacc=0.726 (9.3s)
+ep 09 f2 perda=0.7870 val macroF1=0.701 bacc=0.709 (9.0s)
+ep 10 f2 perda=0.7830 val macroF1=0.660 bacc=0.682 (9.5s)
+ep 11 f2 perda=0.7596 val macroF1=0.662 bacc=0.680 (9.3s)
+ep 12 f2 perda=0.7479 val macroF1=0.701 bacc=0.708 (9.2s)
+ep 13 f2 perda=0.7147 val macroF1=0.690 bacc=0.713 (9.0s)
+ep 14 f2 perda=0.6865 val macroF1=0.691 bacc=0.700 (9.4s)
+ep 15 f2 perda=0.6640 val macroF1=0.676 bacc=0.685 (9.3s)
+Early stopping na epoca 15 (melhor: 7)
+
+Treino 143s, melhor epoca 7, pico GPU 1459 MiB
+VAL imagem: acc=0.729 bacc=0.740 macroF1=0.707 AUROC=0.915 | F1/classe: ACK=0.81 BCC=0.75 MEL=0.62 NEV=0.89 SCC=0.35 SEK=0.81
+VAL lesao : acc=0.721 bacc=0.712 macroF1=0.677 AUROC=0.915 | F1/classe: ACK=0.82 BCC=0.74 MEL=0.50 NEV=0.89 SCC=0.33 SEK=0.79

@@ -1,0 +1,50 @@
+{
+  "experimento": "E5",
+  "tag": "e5_llama32_3b_P1_direto_vitb16",
+  "divisao": "teste",
+  "visual": "v_vit_b_16_ft_s42",
+  "prompt": "P1_direto",
+  "inclui_desempenho_validacao": false,
+  "gramatica_json": true,
+  "modelo": "Llama-3.2-3B-Instruct-Q4_K_M.gguf",
+  "llm": "llama32_3b",
+  "n_casos": 329,
+  "n_invalidas": 0,
+  "taxa_invalidas": 0.0,
+  "erros": {},
+  "latencia_media_s": 0.44993899452889186,
+  "latencia_mediana_s": 0.43855379999877186,
+  "tokens_prompt_medio": 450.0,
+  "tokens_saida_medio": 61.182370820668694,
+  "execucao": {
+    "tempo_carga_modelo_s": 2.5227243900299072,
+    "memoria_gpu_antes_mib": 1087.6640625,
+    "memoria_gpu_com_llm_mib": 3670.51953125,
+    "memoria_gpu_llm_mib": 2582.85546875,
+    "termico": {
+      "temp_max_gpu_c": 67,
+      "n_pausas_termicas": 0,
+      "tempo_pausado_s": 0.0,
+      "limite_c": 72,
+      "retoma_c": 62,
+      "pausa_fixa_s": 0.5
+    },
+    "falhas_infraestrutura_reprocessadas": 0
+  },
+  "ambiente": {
+    "data_hora": "2026-11-22 00:15:53",
+    "python": "3.11.3 (tags/v3.11.3:f3909b8, Apr  4 2023, 23:49:59) [MSC v.1934 64 bit (AMD64)]",
+    "plataforma": "Windows-10-10.0.26200-SP0",
+    "processador": "AMD64 Family 25 Model 33 Stepping 0, AuthenticAMD",
+    "numpy": "2.4.6",
+    "pandas": "3.1.1",
+    "sklearn": "1.9.1",
+    "torch": "2.7.1+cu126",
+    "torchvision": "0.22.1+cu126",
+    "PIL": "13.0.0",
+    "gpu": "NVIDIA GeForce RTX 3060 Ti",
+    "cuda": "12.6",
+    "cudnn": 90701,
+    "ram_total_gb": 15.9
+  }
+}

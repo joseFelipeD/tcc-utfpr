@@ -1,0 +1,34 @@
+== Tabela 3 (teste) ==
+E1           n=329  acc=0.635  bacc=0.579  f1=0.565  auc=0.889
+E2           n=329  acc=0.644  bacc=0.529  f1=0.525  auc=0.874
+E3           n=329  acc=0.708  bacc=0.641  f1=0.642  auc=0.896
+E4           n=329  acc=0.787  bacc=0.718  f1=0.707  auc=0.936
+E5           n=329  acc=0.754  bacc=0.656  f1=0.671
+E5-MoMA M2   n=329  acc=0.711  bacc=0.648  f1=0.627
+E6 s42       n=329  acc=0.790  bacc=0.726  f1=0.689  auc=0.927
+E8           n=329  acc=0.313  bacc=0.453  f1=0.312
+
+== Tabela 4 (teste, macro-F1) ==
+Gemma 2 9B    0.713 0.721 0.696 0.746 0.749 média=0.725
+Qwen2.5 7B    0.696 0.651 0.667 0.702 0.656 média=0.674
+Llama 3.1 8B  0.671 0.649 0.667 0.678 0.663 média=0.666
+Llama 3.2 3B  0.411 0.405 0.434 0.433 0.421 média=0.421
+fusão media     0.724 0.708 0.678 0.720 0.764
+fusão ponderada 0.707 0.683 0.678 0.740 0.731
+fusão produto   0.727 0.661 0.747 0.731 0.770
+visual isolado 0.642 0.642 0.665 0.684 0.628 média=0.652
+fusão produto ConvNeXt validação: 0.774
+Gemma ConvNeXt validação: 0.756
+
+== Validação cruzada (macro-F1 agregado) ==
+clinico_externa.csv                      n=2298 imgs_unicas=2298 f1=0.573
+convnext_externa.csv                     n=2298 imgs_unicas=2298 f1=0.633
+e4_media_convnext_externa.csv            n=2298 imgs_unicas=2298 f1=0.700
+e4_media_effnet_externa.csv              n=2298 imgs_unicas=2298 f1=0.674
+e4_ponderada_convnext_externa.csv        n=2298 imgs_unicas=2298 f1=0.669
+e4_ponderada_effnet_externa.csv          n=2298 imgs_unicas=2298 f1=0.666
+e4_produto_convnext_externa.csv          n=2298 imgs_unicas=2298 f1=0.704
+e4_produto_effnet_externa.csv            n=2298 imgs_unicas=2298 f1=0.692
+effnet_externa.csv                       n=2298 imgs_unicas=2298 f1=0.594
+llm_gemma2_9b_convnext_externa.csv       n=2298 imgs_unicas=2298 f1=0.693
+llm_llama31_8b_effnet_externa.csv        n=2298 imgs_unicas=2298 f1=0.637

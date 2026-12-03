@@ -1,0 +1,68 @@
+=== E8 validacao (2026-11-22 03:58:27)
+e8_vlm_qwen25vl7b [validacao]: 329 casos, 329 pendentes
+  25/329 lat=0.93s GPU=66C
+  50/329 lat=1.07s GPU=70C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  75/329 lat=0.93s GPU=67C
+  100/329 lat=0.91s GPU=70C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  125/329 lat=0.99s GPU=69C
+  150/329 lat=0.91s GPU=71C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  175/329 lat=0.96s GPU=70C
+  200/329 lat=0.94s GPU=72C
+  225/329 lat=0.96s GPU=72C
+  250/329 lat=1.00s GPU=72C
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  275/329 lat=0.96s GPU=70C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  300/329 lat=1.00s GPU=69C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  325/329 lat=0.95s GPU=69C
+  329/329 lat=0.98s GPU=70C
+VAL imagem: acc=0.286 bacc=0.411 macroF1=0.282 | F1/classe: ACK=0.04 BCC=0.47 MEL=0.36 NEV=0.40 SCC=0.16 SEK=0.25
+Invalidas: 0; latencia media 0.96s; predicoes: {'SEK': 196, 'BCC': 56, 'SCC': 34, 'MEL': 25, 'NEV': 15, 'ACK': 3}
+=== E8 teste (2026-11-22 04:08:02)
+e8_vlm_qwen25vl7b [teste]: 329 casos, 329 pendentes
+  25/329 lat=0.99s GPU=68C
+  50/329 lat=1.02s GPU=71C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (53 C, pausa 5s)
+  75/329 lat=0.84s GPU=69C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  100/329 lat=1.02s GPU=71C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  125/329 lat=0.93s GPU=71C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  150/329 lat=1.00s GPU=71C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  175/329 lat=1.00s GPU=70C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  200/329 lat=0.94s GPU=71C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (53 C, pausa 5s)
+  225/329 lat=0.94s GPU=71C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  250/329 lat=0.92s GPU=70C
+  275/329 lat=1.04s GPU=72C
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  300/329 lat=0.91s GPU=71C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  325/329 lat=0.98s GPU=69C
+  329/329 lat=1.00s GPU=71C
+Invalidas: 0; latencia media 0.96s; predicoes: {'SEK': 197, 'BCC': 69, 'SCC': 23, 'MEL': 21, 'NEV': 19}
+E8 CONCLUIDO

@@ -1,0 +1,290 @@
+{
+  "experimento": "E1",
+  "conjunto_atributos": "estendido",
+  "atributos_numericos": [
+    "age",
+    "fitspatrick",
+    "diameter_1",
+    "diameter_2"
+  ],
+  "atributos_categoricos": [
+    "region",
+    "itch",
+    "grew",
+    "hurt",
+    "changed",
+    "bleed",
+    "elevation",
+    "smoke",
+    "drink",
+    "background_father",
+    "background_mother",
+    "pesticide",
+    "gender",
+    "skin_cancer_history",
+    "cancer_history",
+    "has_piped_water",
+    "has_sewage_system"
+  ],
+  "parametros_rf": {
+    "n_estimators": 500,
+    "n_jobs": -1,
+    "random_state": 42,
+    "class_weight": "balanced_subsample",
+    "max_depth": 16,
+    "min_samples_leaf": 3,
+    "max_features": "sqrt"
+  },
+  "n_lesoes_treino": 1340,
+  "tempo_treino_s": 1.0810220000566915,
+  "tempo_inferencia_validacao_s": 0.09377809998113662,
+  "tempo_inferencia_por_imagem_ms": 0.2850398175718438,
+  "metricas_validacao": {
+    "imagem": {
+      "n": 329,
+      "acuracia": 0.7446808510638298,
+      "acuracia_balanceada": 0.6363862288104712,
+      "macro_f1": 0.6380614429596854,
+      "f1_ponderado": 0.7305475536921991,
+      "por_classe": {
+        "ACK": {
+          "precisao": 0.8795180722891566,
+          "revocacao": 0.6952380952380952,
+          "f1": 0.776595744680851,
+          "suporte": 105
+        },
+        "BCC": {
+          "precisao": 0.7207792207792207,
+          "revocacao": 0.9173553719008265,
+          "f1": 0.8072727272727273,
+          "suporte": 121
+        },
+        "MEL": {
+          "precisao": 0.5714285714285714,
+          "revocacao": 0.5,
+          "f1": 0.5333333333333333,
+          "suporte": 8
+        },
+        "NEV": {
+          "precisao": 0.8235294117647058,
+          "revocacao": 0.8,
+          "f1": 0.8115942028985508,
+          "suporte": 35
+        },
+        "SCC": {
+          "precisao": 0.3333333333333333,
+          "revocacao": 0.14814814814814814,
+          "f1": 0.20512820512820512,
+          "suporte": 27
+        },
+        "SEK": {
+          "precisao": 0.6410256410256411,
+          "revocacao": 0.7575757575757576,
+          "f1": 0.6944444444444444,
+          "suporte": 33
+        }
+      },
+      "matriz_confusao": [
+        [
+          73,
+          15,
+          1,
+          2,
+          3,
+          11
+        ],
+        [
+          6,
+          111,
+          1,
+          0,
+          3,
+          0
+        ],
+        [
+          0,
+          1,
+          4,
+          1,
+          2,
+          0
+        ],
+        [
+          0,
+          4,
+          0,
+          28,
+          0,
+          3
+        ],
+        [
+          1,
+          20,
+          1,
+          1,
+          4,
+          0
+        ],
+        [
+          3,
+          3,
+          0,
+          2,
+          0,
+          25
+        ]
+      ],
+      "auroc_macro_ovr": 0.9143411118947068,
+      "auroc_por_classe": {
+        "ACK": 0.9237670068027211,
+        "BCC": 0.9331691036236491,
+        "MEL": 0.9774143302180685,
+        "NEV": 0.9751214771622935,
+        "SCC": 0.7272504292371842,
+        "SEK": 0.9493243243243243
+      }
+    },
+    "lesao": {
+      "n": 272,
+      "acuracia": 0.7389705882352942,
+      "acuracia_balanceada": 0.6252861441668301,
+      "macro_f1": 0.6183118236203535,
+      "f1_ponderado": 0.7258568052145238,
+      "por_classe": {
+        "ACK": {
+          "precisao": 0.8933333333333333,
+          "revocacao": 0.6979166666666666,
+          "f1": 0.783625730994152,
+          "suporte": 96
+        },
+        "BCC": {
+          "precisao": 0.7131147540983607,
+          "revocacao": 0.925531914893617,
+          "f1": 0.8055555555555556,
+          "suporte": 94
+        },
+        "MEL": {
+          "precisao": 0.5,
+          "revocacao": 0.5,
+          "f1": 0.5,
+          "suporte": 6
+        },
+        "NEV": {
+          "precisao": 0.7931034482758621,
+          "revocacao": 0.7931034482758621,
+          "f1": 0.7931034482758621,
+          "suporte": 29
+        },
+        "SCC": {
+          "precisao": 0.375,
+          "revocacao": 0.14285714285714285,
+          "f1": 0.20689655172413793,
+          "suporte": 21
+        },
+        "SEK": {
+          "precisao": 0.5625,
+          "revocacao": 0.6923076923076923,
+          "f1": 0.6206896551724138,
+          "suporte": 26
+        }
+      },
+      "matriz_confusao": [
+        [
+          67,
+          13,
+          1,
+          2,
+          2,
+          11
+        ],
+        [
+          4,
+          87,
+          1,
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          1,
+          3,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          3,
+          0,
+          23,
+          0,
+          3
+        ],
+        [
+          1,
+          15,
+          1,
+          1,
+          3,
+          0
+        ],
+        [
+          3,
+          3,
+          0,
+          2,
+          0,
+          18
+        ]
+      ],
+      "auroc_macro_ovr": 0.916775861356052,
+      "auroc_por_classe": {
+        "ACK": 0.9286813446969696,
+        "BCC": 0.9388596700932345,
+        "MEL": 0.9736842105263158,
+        "NEV": 0.9765857811834824,
+        "SCC": 0.7524188958451906,
+        "SEK": 0.9304252657911195
+      }
+    }
+  },
+  "importancias_top20": {
+    "num__age": 0.13283583859179454,
+    "cat__itch_True": 0.058516946918686925,
+    "cat__itch_False": 0.05775157943933825,
+    "num__diameter_1": 0.04217845452415648,
+    "cat__elevation_False": 0.04208705930059089,
+    "cat__elevation_True": 0.03840179275466216,
+    "num__diameter_2": 0.03787735404475173,
+    "cat__grew_False": 0.026842426037020608,
+    "cat__changed_True": 0.026460582610921005,
+    "cat__background_mother_AUSENTE": 0.02501852374603097,
+    "cat__grew_True": 0.0238767466437564,
+    "cat__background_father_AUSENTE": 0.02146612670014727,
+    "cat__changed_False": 0.02020538349972856,
+    "cat__bleed_False": 0.018601039085725864,
+    "cat__region_FACE": 0.018425704407585716,
+    "cat__bleed_True": 0.018109623017223714,
+    "cat__skin_cancer_history_AUSENTE": 0.017433156771088924,
+    "cat__region_BACK": 0.01612845182260188,
+    "cat__has_piped_water_AUSENTE": 0.016119526864216752,
+    "cat__cancer_history_AUSENTE": 0.015982237675670544
+  },
+  "ambiente": {
+    "data_hora": "2026-11-20 09:50:12",
+    "python": "3.11.3 (tags/v3.11.3:f3909b8, Apr  4 2023, 23:49:59) [MSC v.1934 64 bit (AMD64)]",
+    "plataforma": "Windows-10-10.0.26200-SP0",
+    "processador": "AMD64 Family 25 Model 33 Stepping 0, AuthenticAMD",
+    "numpy": "2.4.6",
+    "pandas": "3.1.1",
+    "sklearn": "1.9.1",
+    "torch": "2.7.1+cu126",
+    "torchvision": "0.22.1+cu126",
+    "PIL": "13.0.0",
+    "gpu": "NVIDIA GeForce RTX 3060 Ti",
+    "cuda": "12.6",
+    "cudnn": 90701,
+    "ram_total_gb": 15.9
+  }
+}

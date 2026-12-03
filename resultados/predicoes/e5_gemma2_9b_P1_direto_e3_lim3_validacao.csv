@@ -1,0 +1,4 @@
+img_id,patient_id,lesao_id,y_true,pred,confianca,erro,justificativa
+PAT_636_1204_521.png,PAT_636,PAT_636_1204,BCC,BCC,0.52,,"The clinical presentation suggests BCC, and the clinical agent's probability is higher than the image agent's."
+PAT_741_1401_619.png,PAT_741,PAT_741_1401,BCC,BCC,0.65,,"The image agent strongly favors BCC, and the clinical agent also suggests BCC as a possibility."
+PAT_79_120_532.png,PAT_79,PAT_79_120,BCC,BCC,0.7,,"The image agent strongly favors BCC, and the clinical information does not contradict this."

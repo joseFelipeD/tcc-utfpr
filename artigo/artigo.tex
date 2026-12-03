@@ -1,0 +1,988 @@
+% !TeX encoding = UTF-8
+% !TeX spellcheck = pt_BR
+% !TeX program = pdflatex
+%% ============================================================================
+%%  Artigo de TCC 2 -- Engenharia de Computação -- UTFPR Câmpus Apucarana
+%%  Baseado no modelo oficial COENC-AP (artigo_simplificado_colunadupla.tex).
+%%  Compilação: pdflatex -> bibtex -> pdflatex -> pdflatex
+%% ============================================================================
+\documentclass[11pt,a4paper]{article}
+
+\newif\ifduascolunas \duascolunastrue
+\newcommand{\idiomaprincipal}{brazilian}
+
+\usepackage[a4paper,top=3cm,left=3cm,bottom=2cm,right=2cm,
+            columnsep=0.7cm,headsep=0.6cm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[english,brazilian]{babel}
+\usepackage{mathptmx}
+\usepackage{microtype}
+\usepackage{amsmath,amssymb}
+\usepackage{icomma}
+\usepackage{booktabs,tabularx,multirow,makecell,array}
+\usepackage[output-decimal-marker={,},group-separator={.}]{siunitx}
+\usepackage[inline]{enumitem}
+\usepackage{caption,subcaption}
+\usepackage{titlesec}
+\usepackage{fancyhdr,lastpage}
+\usepackage{indentfirst}
+\usepackage[hidelinks]{hyperref}
+\usepackage{xurl}
+\usepackage[alf,abnt-opcoes-coenc]{abntex2cite}
+\usepackage[semdicas]{coenc-utfpr}
+
+\setlength{\parindent}{1.25cm}
+\setlength{\parskip}{0pt}
+\setlength{\emergencystretch}{1.5em}
+\setlist{nosep,leftmargin=*}
+
+\titleformat{\section}{\normalfont\normalsize\bfseries}{\thesection}{0.5em}{\MakeUppercase}
+\titleformat{\subsection}{\normalfont\normalsize}{\thesubsection}{0.5em}{\MakeUppercase}
+\titleformat{\subsubsection}{\normalfont\normalsize\bfseries}{\thesubsubsection}{0.5em}{}
+\titleformat{name=\section,numberless}{\normalfont\normalsize\bfseries\filcenter}{}{0pt}{\MakeUppercase}
+\titlespacing*{\section}{0pt}{1.2em}{0.6em}
+\titlespacing*{\subsection}{0pt}{0.9em}{0.5em}
+\titlespacing*{\subsubsection}{0pt}{0.8em}{0.4em}
+
+\captionsetup{labelsep=endash,font=small,justification=centering,
+              skip=4pt,position=top}
+\captionsetup[sub]{font=footnotesize}
+\DeclareCaptionType[fileext=loq]{quadro}[Quadro][Lista de quadros]
+\captionsetup[quadro]{labelsep=endash,font=small,position=top}
+\newcommand{\fonte}[1]{\par\vspace{2pt}{\footnotesize Fonte: #1\par}}
+\newcommand{\nota}[1]{\par{\footnotesize Nota: #1\par}}
+\addto\captionsbrazilian{\renewcommand{\tablename}{Tabela}%
+  \renewcommand{\figurename}{Figura}\renewcommand{\refname}{Referências}}
+
+\pagestyle{fancy}
+\fancyhf{}
+\setlength{\headheight}{14pt}
+\fancyhead[L]{\footnotesize\textit{TCC 2 -- \nomecurso{} -- UTFPR \nomecampus}}
+\fancyhead[R]{\footnotesize \thepage}
+\renewcommand{\headrule}{{\color{utfpramarelo}\hrule height 1pt}}
+\fancypagestyle{primeira}{\fancyhf{}\renewcommand{\headrule}{}%
+  \fancyfoot[R]{\footnotesize \thepage}}
+
+\newcounter{apendice}
+\renewcommand{\theapendice}{\Alph{apendice}}
+\newcommand{\apendice}[1]{\refstepcounter{apendice}%
+  \section*{Apêndice \Alph{apendice} -- #1}}
+
+% Atalhos usados nas tabelas
+\newcommand{\ic}[2]{\scriptsize[#1;\,#2]}
+\newcommand{\dif}{$\Delta$}
+
+%% =========================== DADOS DO TRABALHO ==============================
+\newcommand{\titulo}{Aprendizagem de máquina multimodal leve para apoio ao diagnóstico clínico}
+\newcommand{\tituloingles}{Lightweight multimodal machine learning for clinical diagnosis support}
+\newcommand{\autor}{José Felipe Duarte Antunes Colman}
+\newcommand{\orientador}{Prof. Dr. Daniel Prado de Campos}
+\newcommand{\coorientador}{Prof. Dr. Wagner Endo}
+\newcommand{\datadefesa}{9 de dezembro de 2026}
+
+\hypersetup{pdftitle={Aprendizagem de máquina multimodal leve para apoio ao diagnóstico clínico},
+            pdfauthor={José Felipe Duarte Antunes Colman}}
+
+\begin{document}
+
+\newcommand{\primeirapagina}{%
+  \cabecalhoinstitucional
+  \par\vspace{6pt}
+  \noindent\colorbox{utfprpreto}{\parbox{\dimexpr\linewidth-2\fboxsep}{%
+    \centering\color{white}\footnotesize\bfseries
+    TRABALHO DE CONCLUSÃO DE CURSO 2 \,--\, ARTIGO CIENTÍFICO}}
+  \par\vspace{12pt}
+  \begin{center}
+    {\large\bfseries \titulo\par}
+    \vspace{4pt}
+    {\normalsize\itshape \tituloingles\par}
+    \vspace{10pt}
+    {\normalsize \autor\textsuperscript{*}
+      \quad \orientador\textsuperscript{**}\par}
+    \vspace{3pt}
+    {\footnotesize
+     \textsuperscript{*}Discente do Curso de Bacharelado em \nomecurso,
+       UTFPR, \nomecampus. E-mail: \href{mailto:jcolman@alunos.utfpr.edu.br}{jcolman@alunos.utfpr.edu.br}\\
+     \textsuperscript{**}Orientador. Docente da \nomecoordenacao,
+       UTFPR, \nomecampus. E-mail: \href{mailto:danielcampos@utfpr.edu.br}{danielcampos@utfpr.edu.br}\\
+     Coorientador: \coorientador\par}
+  \end{center}
+  \vspace{6pt}
+  \noindent{\color{utfprcinza}\rule{\linewidth}{0.4pt}}\par\vspace{4pt}
+  \noindent{\small\textbf{Resumo:} Sistemas multimodais de apoio ao diagnóstico
+  costumam depender de modelos de grande porte. Este trabalho desenvolveu e
+  avaliou uma arquitetura multimodal leve, executada em uma GPU de 8~GB, na qual
+  agentes especialistas analisam cada modalidade e um modelo de linguagem de
+  grande porte (LLM) integra suas saídas. Na base PAD-UFES-20, com seis classes
+  de lesões de pele, um agente clínico e um agente visual geraram
+  probabilidades, convertidas em texto estruturado e entregues a LLMs locais de
+  3 a 9 bilhões de parâmetros, sem ajuste fino. A arquitetura foi comparada com
+  os agentes isolados, a fusão simples das probabilidades, uma fusão
+  intermediária e um modelo de visão e linguagem genérico. No teste
+  original, separado por paciente, a melhor configuração com LLM escolhida pela
+  validação (Gemma~2 9B) obteve macro-F1 de 0,696, contra 0,747 da melhor fusão
+  simples, escolhida da mesma forma. Na validação cruzada com as 2.298 imagens,
+  usada como análise de robustez, a integração multimodal superou os agentes
+  isolados em 0,04 a 0,13, e a mesma LLM obteve 0,693, sem diferença
+  significativa em relação à fusão (0,704), que é cerca de mil vezes mais
+  rápida; o modelo de 3 bilhões de parâmetros mostrou-se inadequado. Conclui-se que a integração por LLM local
+  é viável, mas não supera a fusão simples; seu acréscimo é a geração de
+  justificativas textuais, cuja utilidade clínica não foi avaliada.\par}
+  \vspace{4pt}
+  \noindent{\small\textbf{Palavras-chave:} aprendizagem multimodal; modelos de
+  linguagem de grande porte; lesões de pele; apoio ao diagnóstico; sistemas
+  multiagentes.\par}
+  \vspace{8pt}
+  \noindent{\small\selectlanguage{english}\textbf{Abstract:} Multimodal
+  diagnosis support systems often rely on large models. This work developed and
+  evaluated a lightweight multimodal architecture, run on an 8~GB GPU, in which
+  specialist agents analyse each modality and a large language model (LLM)
+  integrates their outputs. On the PAD-UFES-20 dataset, with six skin lesion
+  classes, a clinical agent and an image agent produced probabilities that were
+  converted into structured text and given to local LLMs with 3 to 9 billion
+  parameters, without fine-tuning. The architecture was compared with the
+  isolated agents, simple fusion of the probabilities, an intermediate fusion
+  and a generic vision-language model. On the
+  original patient-level test set, the best LLM configuration selected on
+  validation (Gemma~2 9B) reached a macro-F1 of 0.696, against 0.747 for the
+  best simple fusion selected in the same way. In cross-validation over all
+  2,298 images, used as a robustness analysis, multimodal integration
+  outperformed the isolated agents by 0.04 to 0.13, and the same LLM reached
+  0.693, not significantly different from simple fusion (0.704), which is about
+  a thousand times faster; the 3-billion-parameter model proved inadequate. Local LLM
+  integration is therefore feasible but does not outperform simple fusion; what
+  it adds is a textual justification, whose clinical usefulness was not
+  evaluated.\par}
+  \vspace{4pt}
+  \noindent{\small\selectlanguage{english}\textbf{Keywords:} multimodal
+  learning; large language models; skin lesions; diagnosis support; multi-agent
+  systems.\par}
+  \selectlanguage{\idiomaprincipal}
+  \vspace{6pt}
+  \noindent{\footnotesize Data de defesa: \datadefesa.\par}
+  \noindent{\color{utfprcinza}\rule{\linewidth}{0.4pt}}\par
+  \vspace{10pt}
+}
+
+\ifduascolunas
+  \twocolumn[\begin{minipage}{\textwidth}\primeirapagina\end{minipage}]
+\else
+  \primeirapagina
+\fi
+\thispagestyle{primeira}
+
+%% ============================ 1 INTRODUÇÃO =================================
+\section{Introdução}\label{sec:introducao}
+
+O diagnóstico clínico combina informações de naturezas diferentes, como o
+relato do paciente, o exame físico e exames de imagem, e cada modalidade descreve
+um aspecto distinto do estado do paciente \cite{kumar2024multimodality,jandoubi2025multimodal}.
+Em dermatologia, a aparência da lesão é decisiva, mas a idade, a localização e
+sintomas como sangramento ou crescimento também orientam a decisão. Na base
+PAD-UFES-20, que reúne fotografias de lesões obtidas com celulares e dados
+clínicos dos pacientes, incluir essas informações melhorou significativamente a
+classificação automática \cite{pacheco2020padufes,pacheco2020impact}.
+
+Uma linha recente de trabalhos usa agentes especialistas que descrevem cada
+modalidade em texto e modelos de linguagem de grande porte (\textit{Large
+Language Models} -- LLMs) para integrar essas descrições. O MoMA
+\cite{gao2025moma} segue esse desenho e obteve bons resultados em predição
+clínica, mas emprega vários agentes baseados em LLM, um preditor ajustado com
+LoRA \cite{hu2022lora} e modelos em precisão de 16 bits. Não está claro se uma
+versão leve dessa ideia, com LLMs pequenas, quantizadas, executadas localmente e
+sem ajuste fino, alcança desempenho útil, nem se supera alternativas simples,
+como a média das probabilidades dos especialistas. Sem essa comparação, o ganho
+atribuído à LLM pode ser apenas o ganho de combinar as modalidades.
+
+Este trabalho investiga essa questão na classificação de lesões de pele em seis
+classes da PAD-UFES-20. As contribuições são: (i) uma arquitetura multiagente
+leve, com agentes especialistas treinados, estruturação textual das saídas e
+LLM integradora local com saída validada; (ii) uma avaliação controlada contra
+agentes isolados, fusão simples, fusão intermediária e um modelo de visão e
+linguagem genérico; e (iii) análises de robustez com quatro LLMs, cinco agentes
+visuais, três agentes clínicos e validação cruzada por paciente.
+
+\subsection{Objetivos}\label{sec:objetivos}
+
+O objetivo geral é desenvolver e avaliar um protótipo de arquitetura de
+aprendizagem de máquina multimodal leve para apoio ao diagnóstico clínico, que
+integre por meio de uma LLM as saídas de agentes especialistas em diferentes
+modalidades. Os objetivos específicos são:
+\begin{enumerate}[label=\alph*)]
+  \item identificar trabalhos correlatos que integram dados médicos multimodais
+        em tarefas de diagnóstico;
+  \item selecionar uma base médica multimodal pública e realizar sua análise
+        exploratória e seu pré-processamento;
+  \item implementar os agentes especialistas, a estruturação textual de suas
+        saídas e a integração por LLM;
+  \item avaliar o protótipo em comparação com modelos unimodais e com
+        abordagens multimodais mais pesadas, quanto ao desempenho e ao custo
+        computacional.
+\end{enumerate}
+
+%% ===================== 2 FUNDAMENTAÇÃO TEÓRICA ============================
+\section{Fundamentação teórica}\label{sec:fundamentacao}
+
+\subsection{Estratégias de fusão multimodal}
+
+Um problema central da aprendizagem multimodal é decidir em que ponto as
+modalidades são combinadas \cite{baltrusaitis2019multimodal}. Na fusão inicial,
+as representações de baixo nível são concatenadas antes do aprendizado; na
+intermediária, sub-redes de cada modalidade são treinadas em conjunto; na
+tardia, modelos independentes são treinados e apenas suas decisões ou
+probabilidades são combinadas \cite{kumar2024multimodality}. Dadas as
+probabilidades $\mathbf{p}_c$ de um modelo clínico e $\mathbf{p}_v$ de um modelo
+visual sobre $K$ classes, duas regras usuais de fusão tardia são a média
+ponderada e o produto normalizado:
+\begin{equation}
+  \begin{aligned}
+  \mathbf{p}_{\text{pond}} &= w\,\mathbf{p}_c + (1-w)\,\mathbf{p}_v,\\
+  p_{\text{prod},k} &= \frac{p_{c,k}\,p_{v,k}}{\sum_{j=1}^{K} p_{c,j}\,p_{v,j}},
+  \end{aligned}
+  \label{eq:fusao}
+\end{equation}
+em que $w \in [0,1]$ é o peso do modelo clínico ($w = 0{,}5$ corresponde à média
+simples); a classe predita é a de maior probabilidade combinada.
+
+\subsection{Agentes especialistas}
+
+A classificação de imagens médicas costuma partir de redes pré-treinadas na
+ImageNet \cite{deng2009imagenet} e adaptadas ao domínio, seja como extratoras
+congeladas de características, seja por ajuste fino de toda a rede
+(\textit{fine-tuning}); em dermatologia, uma rede convolucional ajustada
+alcançou desempenho comparável ao de dermatologistas em tarefas selecionadas
+\cite{esteva2017dermatologist}. Foram usadas redes convolucionais (ResNet-50
+\cite{he2016resnet}, EfficientNet-B0 \cite{tan2019efficientnet} e ConvNeXt-Tiny
+\cite{liu2022convnext}) e \textit{Vision Transformers} (ViT
+\cite{dosovitskiy2021vit} e DINOv2, pré-treinado de forma auto-supervisionada
+\cite{oquab2023dinov2}). Para dados clínicos tabulares, predominam conjuntos de
+árvores de decisão: o Random Forest, que combina árvores treinadas em amostras
+\textit{bootstrap} \cite{breiman2001random}, e os métodos de \textit{gradient
+boosting}, que treinam árvores em sequência para corrigir os erros das
+anteriores \cite{chen2016xgboost,ke2017lightgbm,prokhorenkova2018catboost}.
+
+\subsection{Modelos de linguagem como integradores}
+
+LLMs podem resolver tarefas novas a partir de instruções, sem treino adicional
+(\textit{zero-shot}), ou com poucos exemplos no próprio texto de entrada
+(\textit{few-shot}) \cite{brown2020fewshot}; pedir um raciocínio explícito antes
+da resposta (\textit{chain-of-thought}) pode ajudar em tarefas de raciocínio
+\cite{wei2022chain}. Em medicina, LLMs demonstraram conhecimento clínico
+\cite{singhal2023clinical}, embora o acesso a uma LLM não tenha melhorado
+significativamente o raciocínio diagnóstico de médicos em um ensaio
+randomizado \cite{goh2024llm}. Para dados estruturados, as entradas são
+serializadas em texto, estratégia que se mostrou competitiva em classificação
+tabular com poucos exemplos \cite{hegselmann2023tabllm}. A saída pode ser
+restringida a um formato fixo, como JSON, por gramáticas aplicadas durante a
+geração, e a execução em GPUs de consumo é viabilizada por quantização; aqui foi
+usado o formato GGUF do llama.cpp, com pesos de 4 bits do tipo Q4\_K\_M
+\cite{gerganov2026llamacpp}.
+
+\subsection{Métricas e inferência estatística}
+
+Com classes desbalanceadas, a métrica principal foi o macro-F1, média do $F_1$
+das classes:
+\begin{equation}
+  \text{macro-}F_1 = \frac{1}{K}\sum_{k=1}^{K} \frac{2\,P_k R_k}{P_k + R_k},
+  \label{eq:macrof1}
+\end{equation}
+em que $P_k$ e $R_k$ são a precisão e a revocação da classe $k$. Também foram
+usadas a acurácia balanceada (média das revocações) e a AUROC macro, esta apenas
+para métodos que produzem probabilidades. Os intervalos de confiança (IC) de 95\%
+foram estimados por \textit{bootstrap} \cite{efron1993bootstrap}, com
+reamostragem por paciente, já que imagens do mesmo paciente são
+correlacionadas. Para comparar dois métodos, a diferença de macro-F1 foi
+calculada nas mesmas réplicas (\textit{bootstrap} pareado) e considerada
+significativa quando seu IC exclui zero.
+
+%% ===================== 3 TRABALHOS RELACIONADOS ===========================
+\section{Trabalhos relacionados}\label{sec:relacionados}
+
+O Quadro~\ref{qua:relacionados} compara os trabalhos mais próximos, selecionados
+a partir da proposta do TCC~1 e de buscas sobre integração multimodal com LLMs e
+classificação de lesões de pele com metadados.
+
+\begin{quadro*}[t]
+  \caption{Comparação entre trabalhos relacionados.}
+  \label{qua:relacionados}
+  \centering\footnotesize
+  \setlength{\tabcolsep}{4pt}
+  \begin{tabularx}{\textwidth}{|>{\raggedright\arraybackslash}p{2.6cm}|>{\raggedright\arraybackslash}p{3.3cm}|>{\raggedright\arraybackslash}X|>{\raggedright\arraybackslash}X|}
+    \hline
+    \textbf{Trabalho} & \textbf{Dados e tarefa} & \textbf{Integração} &
+    \textbf{Relação com este trabalho}\\ \hline
+    \citeonline{gao2025moma} (MoMA) & Imagens, exames laboratoriais e notas
+      clínicas; dados privados; três tarefas de predição clínica &
+      Especialistas convertem modalidades em texto livre, sem probabilidades
+      numéricas; agregador LLM zero-shot; preditor LLM ajustado com LoRA & Inspiração da arquitetura; aqui não há
+      ajuste fino da LLM, e tudo roda em uma GPU de 8~GB\\ \hline
+    \citeonline{pacheco2020impact} & PAD-UFES-20; seis classes de lesões &
+      Rede convolucional com concatenação de metadados clínicos & Mostra o
+      ganho dos metadados na mesma base; referência para a fusão intermediária
+      (E6)\\ \hline
+    \citeonline{pacheco2021attention} & Imagens de lesões de pele com
+      metadados clínicos & Mecanismo de atenção que combina imagem e metadados &
+      Fusão aprendida mais elaborada; não envolve LLM\\ \hline
+    \citeonline{esteva2017dermatologist} & Imagens clínicas de lesões de pele
+      & Unimodal (rede convolucional) & Mostra a força do agente visual
+      isolado\\ \hline
+    \citeonline{hegselmann2023tabllm} (TabLLM) & Bases tabulares públicas &
+      Serialização de tabelas em texto para LLM & Fundamenta a estruturação
+      textual dos dados clínicos\\ \hline
+    \citeonline{sellergren2025medgemma} (MedGemma) & Modelos médicos de visão e
+      linguagem & Modelo multimodal único de grande porte & Treinado com a
+      PAD-UFES-20; não usado\\ \hline
+    \textbf{Este trabalho} & PAD-UFES-20; seis classes & Agentes treinados,
+      estruturação textual e LLM local zero-shot com saída JSON & Compara LLM,
+      fusão simples, fusão intermediária e modelo de visão e linguagem\\
+    \hline
+  \end{tabularx}
+  \fonte{Elaborado pelo autor (2026).}
+\end{quadro*}
+
+O MoMA \cite{gao2025moma} foi avaliado em dados privados de prontuário
+eletrônico, e, na PAD-UFES-20, a fusão de imagem e metadados foi estudada com
+redes treinadas de ponta a ponta, sem LLM
+\cite{pacheco2020impact,pacheco2021attention}. Falta, portanto, uma avaliação controlada da integração
+por LLM leve em comparação direta com referências simples, com análise
+estatística por paciente e em base pública, que é a lacuna abordada aqui.
+
+%% ======================= 4 MATERIAIS E MÉTODOS =============================
+\section{Materiais e métodos}\label{sec:metodos}
+
+Trata-se de uma pesquisa aplicada e experimental. Modelos, hiperparâmetros,
+épocas, regras de fusão e \textit{prompts} foram escolhidos apenas no conjunto
+de validação; o conjunto de teste não foi usado em nenhuma escolha e só foi
+avaliado depois de todas elas.
+
+\subsection{Base de dados}
+
+A PAD-UFES-20 \cite{pacheco2020padufes} contém 2.298 fotografias de lesões de
+pele de 1.373 pacientes, obtidas com celulares no Programa de Assistência
+Dermatológica e Cirúrgica da Universidade Federal do Espírito Santo, com cerca de
+duas dezenas de atributos clínicos e demográficos. As classes são carcinoma
+basocelular (BCC), ceratose actínica (ACK), nevo (NEV), ceratose seborreica
+(SEK), carcinoma espinocelular (SCC) e melanoma (MEL), com forte desbalanceamento
+(Tabela~\ref{tab:base}). Segundo os autores da base, todos os cânceres de pele
+(BCC, SCC e MEL) foram confirmados por biópsia, enquanto parte das demais
+lesões recebeu apenas diagnóstico clínico por dermatologistas
+\cite{pacheco2020padufes}; nos metadados, isso ocorre em 552 das 730 imagens de
+ACK, 184 das 244 de NEV e 220 das 235 de SEK. Foi preservada a divisão existente, feita por paciente.
+
+\begin{table}[t]
+  \caption{Distribuição das imagens por classe e por conjunto.}
+  \label{tab:base}
+  \centering\footnotesize
+  \begin{tabular}{@{}lrrrr@{}}
+    \toprule
+    Classe & Treino & Validação & Teste & Total\\
+    \midrule
+    BCC & 603 & 121 & 121 & 845\\
+    ACK & 521 & 105 & 104 & 730\\
+    NEV & 174 & 35 & 35 & 244\\
+    SEK & 168 & 33 & 34 & 235\\
+    SCC & 137 & 27 & 28 & 192\\
+    MEL & 37 & 8 & 7 & 52\\
+    \midrule
+    Imagens & 1.640 & 329 & 329 & 2.298\\
+    Pacientes & 978 & 198 & 197 & 1.373\\
+    Lesões & 1.340 & 272 & 279 & 1.891\\
+    \bottomrule
+  \end{tabular}
+  \fonte{Elaborado pelo autor (2026), a partir de \citeonline{pacheco2020padufes}.}
+\end{table}
+
+A análise exploratória revelou dois problemas. O identificador de lesão se
+repete entre pacientes (250 valores aparecem em mais de um), de modo que a chave
+composta paciente--lesão resulta em 1.891 lesões, e não nas 1.641 da contagem
+direta. Além disso, as variáveis clínicas estendidas (tabagismo, fototipo,
+diâmetros e outras) só faltam em lesões não biopsiadas, e o padrão de ausência
+revelaria indiretamente a realização de biópsia, informação associada ao
+rótulo. Por isso, foram usados apenas os atributos completos: idade, região
+anatômica e seis sintomas (coceira, crescimento, dor, mudança, sangramento e
+elevação). Diagnóstico, indicação de biópsia e identificadores nunca foram
+usados como atributos.
+
+\subsection{Ambiente experimental}
+
+Tudo foi executado localmente, sem serviços externos (Tabela~\ref{tab:ambiente}).
+A temperatura da GPU foi monitorada, com pausas automáticas acima de
+\SI{72}{\degreeCelsius}; execuções interrompidas por desligamentos foram
+retomadas, e as falhas de infraestrutura, reprocessadas e registradas.
+
+\begin{table}[t]
+  \caption{Ambiente experimental.}
+  \label{tab:ambiente}
+  \centering\footnotesize
+  \begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}X@{}}
+    \toprule
+    Item & Especificação\\
+    \midrule
+    GPU & NVIDIA GeForce RTX 3060 Ti, 8~GB\\
+    CPU e memória & AMD Ryzen 5 5600X (6 núcleos, 12 \textit{threads}),
+      16~GB de RAM\\
+    Sistema & Windows 11\\
+    Linguagem & Python 3.11.3\\
+    Aprendizado profundo & PyTorch 2.7.1 (CUDA 12.6), torchvision 0.22.1,
+      timm 1.0.15 \cite{paszke2019pytorch,wightman2019timm}\\
+    Modelos tabulares & scikit-learn 1.9.1, XGBoost 2.1.4, LightGBM 4.6.0,
+      CatBoost 1.2.8 \cite{pedregosa2011sklearn}\\
+    Execução das LLMs & llama.cpp, versão b12566 (CUDA 12.4)\\
+    \bottomrule
+  \end{tabularx}
+  \fonte{Elaborado pelo autor (2026).}
+\end{table}
+
+\subsection{Arquitetura proposta}
+
+Na arquitetura (Figura~\ref{fig:arquitetura}), dois agentes independentes
+estimam probabilidades para as seis classes. Essas probabilidades e a ficha
+clínica são convertidas em um texto estruturado, e a LLM integradora devolve o
+diagnóstico em JSON. A fusão simples combina as mesmas probabilidades por uma
+regra aritmética (Equação~\ref{eq:fusao}) e serve de referência.
+
+\begin{figure*}[t]
+  \caption{Arquitetura implementada (linhas contínuas) e fusão simples usada como
+  referência (linhas tracejadas).}
+  \label{fig:arquitetura}
+  \centering
+  \begin{tikzpicture}[
+      caixa/.style={draw=#1!75!black, fill=#1!14, rounded corners=3pt, thick,
+        align=center, font=\footnotesize, inner sep=3pt, minimum height=12mm,
+        text width=25mm, execute at begin node={\hyphenpenalty=10000}},
+      seta/.style={-{Stealth[length=2mm]}, thick, draw=utfprpreto},
+      tracejada/.style={seta, dashed, draw=utfprcinza}]
+    \node[caixa=utfprcinza, text width=24mm] (ficha) at (1.25,1.05)
+      {Ficha clínica\\{\scriptsize idade, região e 6 sintomas}};
+    \node[caixa=utfprcinza, text width=24mm] (foto) at (1.25,-1.05)
+      {Fotografia\\da lesão};
+    \node[caixa=dicaazul, text width=26mm] (clin) at (4.4,1.05)
+      {Agente clínico\\{\scriptsize Random Forest}};
+    \node[caixa=dicaazul, text width=26mm] (vis) at (4.4,-1.05)
+      {Agente visual\\{\scriptsize CNN ou ViT com ajuste fino}};
+    \coordinate (junta) at (6.3,0);
+    \node[caixa=normaverde, text width=28mm] (txt) at (8.15,0)
+      {Estruturação textual\\{\scriptsize ficha e probabilidades}};
+    \node[caixa=utfpramarelo] (llm) at (11.35,0)
+      {LLM integradora\\{\scriptsize local, zero-shot}};
+    \node[caixa=utfprcinza, fill=white, text width=23mm] (saida) at (14.4,0)
+      {Saída JSON\\{\scriptsize classe, confiança e justificativa}};
+    \node[caixa=utfprcinza, dashed, text width=28mm] (fusao) at (11.35,-2.3)
+      {Fusão simples (E4)\\{\scriptsize média, ponderada ou produto}};
+    \node[caixa=utfprcinza, fill=white, dashed, text width=23mm] (ref) at (14.4,-2.3)
+      {Classe de maior\\probabilidade};
+    \node[draw=utfprcinza, dashed, rounded corners=4pt, inner sep=5pt,
+          fit=(ficha)(foto), label={[font=\scriptsize, text=utfprcinza]below:PAD-UFES-20}] {};
+    \draw[seta] (ficha) -- (clin);
+    \draw[seta] (foto) -- (vis);
+    \draw[thick, draw=utfprpreto] (clin.east) -- node[above, font=\scriptsize, pos=0.4]{$\mathbf{p}_c$} (clin.east -| junta) -- (junta);
+    \draw[thick, draw=utfprpreto] (vis.east) -- node[below, font=\scriptsize, pos=0.4]{$\mathbf{p}_v$} (vis.east -| junta) -- (junta);
+    \draw[seta] (junta) -- (txt.west);
+    \draw[seta] (ficha.north) -- ++(0,0.5) -| (txt.north);
+    \draw[seta] (txt) -- (llm);
+    \draw[seta] (llm) -- (saida);
+    \draw[tracejada] (junta) |- (fusao.west);
+    \draw[tracejada] (fusao) -- (ref);
+  \end{tikzpicture}
+  \fonte{Elaborado pelo autor (2026).}
+\end{figure*}
+
+\subsubsection{Agente clínico}
+
+O agente clínico (E1) é um Random Forest \cite{breiman2001random} treinado com
+uma observação por lesão, para que lesões com várias fotografias não pesem mais.
+A idade é numérica, e as variáveis categóricas recebem codificação
+\textit{one-hot} ajustada só no treino, com ``desconhecido'' como categoria
+própria. Uma grade de 36 combinações, avaliada na validação, levou a 500
+árvores, profundidade máxima 8, $\sqrt{d}$ atributos por divisão e pesos de
+classe balanceados. A predição da lesão é replicada para suas imagens. No
+experimento E1c, regressão logística, XGBoost, LightGBM, CatBoost e
+HistGradientBoosting foram comparados sob o mesmo protocolo.
+
+\subsubsection{Agente visual}
+
+As imagens foram redimensionadas para $256 \times 256$, recortadas em
+$224 \times 224$ e normalizadas como na ImageNet. Com a EfficientNet-B0, o E2
+treina uma regressão logística sobre as 1.280 características da rede congelada,
+e o E3 ajusta a rede inteira: duas épocas só na camada de saída e, depois,
+AdamW \cite{loshchilov2019adamw} com taxas de $10^{-4}$ no \textit{backbone} e
+$10^{-3}$ na saída, agenda cosseno, até 40 épocas, entropia cruzada com pesos de
+classe, suavização de rótulos de 0,05 \cite{szegedy2016rethinking} e aumento de
+dados. O treino para quando o macro-F1 de validação não melhora por oito épocas.
+No E7, as duas receitas foram aplicadas também a ResNet-50, ConvNeXt-Tiny,
+ViT-B/16 e DINOv2 ViT-S/14 (taxa de $2\times10^{-5}$ para os transformers), com
+três sementes no ajuste fino. Nenhum desses modelos foi pré-treinado na
+PAD-UFES-20.
+
+\subsubsection{Estruturação textual e LLM integradora}
+
+Para cada imagem, um texto padronizado em inglês apresenta a idade, a região,
+os seis sintomas (sim, não ou desconhecido) e as probabilidades dos dois
+agentes em ordem decrescente (Apêndice~\ref{ap:prompt}). Uma verificação
+automática impede que o texto contenha o diagnóstico, a indicação de biópsia ou
+identificadores. Os sintomas fazem parte dos dados clínicos, e não de uma
+terceira modalidade.
+
+A LLM integradora (E5) recebe um \textit{prompt} de sistema fixo e responde em
+JSON com diagnóstico, confiança e justificativa. A geração é determinística
+(temperatura zero e semente fixa) e restringida por esquema JSON; respostas
+inválidas seriam contadas como erro, nunca substituídas pelo rótulo. A LLM roda
+no \texttt{llama-server} do llama.cpp \cite{gerganov2026llamacpp}, usado no
+lugar do Ollama previsto na proposta por ocupar menos disco e permitir a
+restrição por gramática, e nunca divide a GPU com os agentes visuais, cujas
+predições são calculadas antes. Foram avaliadas quatro LLMs em Q4\_K\_M:
+Llama~3.1 8B (pipeline original) e Llama~3.2 3B \cite{grattafiori2024llama3},
+Qwen2.5 7B \cite{qwen2024qwen25} e Gemma~2 9B \cite{gemma2024gemma2}. O
+\textit{prompt} foi escolhido na validação, com o Llama~3.1 8B, entre resposta
+direta (P1), justificativa antes do diagnóstico (P2) e as duas versões acrescidas
+da revocação por classe de cada agente.
+
+\subsection{Experimentos e avaliação}
+
+O Quadro~\ref{qua:experimentos} resume os experimentos. A fusão intermediária
+(E6) representa a abordagem usual na base \cite{pacheco2020impact}, e o modelo
+de visão e linguagem (E8), a comparação com modelos mais pesados prevista nos
+objetivos. O MedGemma \cite{sellergren2025medgemma} foi descartado porque seu
+relatório técnico (Seção 2.1.1 e Tabela 1) lista a PAD-UFES-20 entre os dados
+de treino; sem divisão
+oficial da base, as imagens de teste provavelmente teriam sido vistas. Pelo
+mesmo motivo, não foram usados modelos dermatológicos pré-treinados sem
+garantia de ausência da base no treino.
+
+\begin{quadro*}[t]
+  \caption{Experimentos realizados.}
+  \label{qua:experimentos}
+  \centering\footnotesize
+  \setlength{\tabcolsep}{4pt}
+  \begin{tabularx}{\textwidth}{|>{\raggedright\arraybackslash}p{2.1cm}|>{\raggedright\arraybackslash}X|}
+    \hline
+    \textbf{Experimento} & \textbf{Descrição}\\ \hline
+    E1 / E1c & Agente clínico (Random Forest); comparação com outros cinco
+      modelos tabulares\\ \hline
+    E2 / E3 & Agente visual EfficientNet-B0 congelado com regressão logística
+      (E2) e com ajuste fino (E3)\\ \hline
+    E4 & Fusão tardia simples (média, ponderada ou produto,
+      Equação~\ref{eq:fusao}), com regra e peso escolhidos na validação\\ \hline
+    E5 & Arquitetura proposta: estruturação textual e LLM integradora
+      zero-shot\\ \hline
+    E5-MoMA & Adaptação inspirada na estrutura de dois estágios do MoMA, e não
+      reprodução do sistema original: uma LLM escreve um resumo unificado
+      (estrutura de \textit{prompt} do MoMA) e outra, zero-shot e sem o ajuste
+      com LoRA do original, classifica a partir do resumo, sozinho (M1) ou com
+      o texto original (M2)\\ \hline
+    E6 & Fusão intermediária: EfficientNet-B0 e rede densa sobre os metadados,
+      concatenadas e treinadas de ponta a ponta\\ \hline
+    E7 & Cinco \textit{backbones} visuais, congelados e com ajuste fino\\ \hline
+    E8 & Modelo de visão e linguagem genérico (Qwen2.5-VL-7B, Q4\_K\_M)
+      \cite{bai2025qwen25vl} com a foto e a ficha clínica, sem agentes\\ \hline
+    Grade de LLMs & Quatro LLMs $\times$ cinco agentes visuais, com o
+      \textit{prompt} P1\\ \hline
+    \textit{Few-shot} & Seis exemplos fixos do treino, um por classe\\ \hline
+    Validação cruzada & Cinco partições por paciente sobre as 2.298 imagens,
+      para os métodos principais\\ \hline
+    Sensibilidade & Grade de LLMs repetida com XGBoost e CatBoost como agente
+      clínico (80 execuções)\\ \hline
+  \end{tabularx}
+  \fonte{Elaborado pelo autor (2026).}
+\end{quadro*}
+
+A unidade principal de avaliação é a imagem, e a métrica principal, o macro-F1
+(Equação~\ref{eq:macrof1}), com ICs de 95\% por 2.000 réplicas de
+\textit{bootstrap} por paciente; também foi feita uma análise por lesão. O custo
+foi medido pelo tempo de treino e de inferência por imagem e pela memória de
+GPU. Na validação cruzada, cerca de 15\% dos pacientes de treino de cada
+partição formaram uma validação interna, usada só para a parada antecipada e
+para o peso da fusão ponderada; as configurações foram as já escolhidas, e cada
+imagem foi predita uma vez fora da amostra, o que estreita os ICs para cerca de
+$\pm0{,}03$. Como essas configurações foram escolhidas na validação original,
+cujas imagens também entram na validação cruzada, esta não é independente da
+seleção e foi tratada como análise de robustez; a avaliação principal é o teste
+original, que não participou de nenhuma escolha. Na análise de sensibilidade, a fusão foi recalculada com o mesmo
+agente clínico usado pela LLM.
+
+%% ===================== 5 RESULTADOS E DISCUSSÃO ===========================
+\section{Resultados e discussão}\label{sec:resultados}
+
+\subsection{Divisão original}
+
+A Tabela~\ref{tab:principal} mostra os resultados no teste da configuração-base,
+com o agente visual EfficientNet-B0 (E3) e, no E5, o Llama~3.1 8B, com as
+variantes escolhidas na validação. As combinações com outros agentes visuais e
+LLMs, incluindo as melhores escolhidas pela validação, estão nas
+Seções~\ref{sec:agentes} e \ref{sec:grade} (Tabela~\ref{tab:grade}). Na escolha do \textit{prompt}, o P1 foi o melhor
+(macro-F1 de validação de 0,689 com o E3). Acrescentar a revocação dos agentes
+reduziu o resultado para 0,441, porque o modelo se ancorou no maior número
+apresentado (revocação de 0,94 do agente clínico em NEV) e passou a prever NEV em
+excesso; o P2 também piorou (0,616).
+
+\begin{table*}[t]
+  \caption{Desempenho da configuração-base no conjunto de teste (329 imagens),
+  por imagem.}
+  \label{tab:principal}
+  \centering\footnotesize
+  \begin{tabular}{@{}llcccc@{}}
+    \toprule
+    Exp. & Descrição & Acurácia & Acur. balanceada & Macro-F1 [IC 95\%] & AUROC\\
+    \midrule
+    E1 & Agente clínico (Random Forest) & 0,635 & 0,579 & 0,565 \ic{0,454}{0,642} & 0,889\\
+    E2 & Visual, EfficientNet-B0 congelada & 0,644 & 0,529 & 0,525 \ic{0,449}{0,607} & 0,874\\
+    E3 & Visual, EfficientNet-B0 com ajuste fino & 0,708 & 0,641 & 0,642 \ic{0,533}{0,719} & 0,896\\
+    E4 & Fusão ponderada E1+E3 ($w = 0{,}6$) & 0,787 & 0,718 & \textbf{0,707} \ic{0,612}{0,775} & 0,936\\
+    E5 & LLM integradora (Llama 3.1 8B), E1+E3 & 0,754 & 0,656 & 0,671 \ic{0,542}{0,746} & --\\
+    E5-MoMA & Dois estágios (M2), E1+E3 & 0,711 & 0,648 & 0,627 \ic{0,528}{0,700} & --\\
+    E6 & Fusão intermediária de ponta a ponta & 0,790 & 0,726 & 0,689 \ic{0,597}{0,756} & 0,927\\
+    E8 & Visão e linguagem (Qwen2.5-VL-7B) & 0,313 & 0,453 & 0,312 \ic{0,241}{0,374} & --\\
+    \bottomrule
+  \end{tabular}
+  \nota{AUROC não se aplica a métodos que não produzem probabilidades.}
+  \fonte{Elaborado pelo autor (2026).}
+\end{table*}
+
+A fusão simples superou o agente visual em 0,065 de macro-F1 (IC [0,001; 0,139])
+e o agente clínico em 0,143 (IC [0,077; 0,214]). A LLM superou o agente clínico
+(+0,106, IC [0,032; 0,184]), ficou acima do visual sem significância (+0,028) e
+abaixo, também sem significância, da fusão simples ($-0{,}037$) e da fusão
+intermediária ($-0{,}019$). A variante em dois estágios ficou abaixo do E5
+($-0{,}043$) e significativamente abaixo da fusão ($-0{,}080$, IC [$-0{,}148$;
+$-0{,}016$]). A análise por lesão manteve a mesma ordenação.
+
+O ajuste fino do agente visual foi decisivo: o E3 superou o E2 em 0,117
+(IC [0,016; 0,205]). SCC foi a classe mais difícil, com $F_1$ entre 0,21 e 0,42,
+confundida principalmente com BCC (16 das 28 imagens no E5). Com sete imagens de
+MEL no teste, cada acerto altera o $F_1$ dessa classe em cerca de 0,1, o que
+impede conclusões sobre ela.
+
+Para entender o comportamento da LLM, foram analisadas as concordâncias entre os
+agentes. Quando eles concordam (55\% das imagens), a LLM repete a resposta comum
+em 99\% dos casos. Nas 147 imagens em que discordam, a LLM segue o agente visual
+em 78\% delas e o clínico em 19\%, enquanto a fusão se divide de forma
+equilibrada (53\% e 44\%). Assim, quando só o agente visual acerta, a LLM acerta
+93\% e a fusão, 78\%; quando só o clínico acerta, a LLM acerta 39\% e a fusão,
+78\%. Na prática, a LLM se comportou como uma média enviesada para a imagem: sua
+resposta coincide com a classe de maior probabilidade média em 90\% das imagens.
+
+\subsection{Agentes visuais e clínicos}\label{sec:agentes}
+
+O ajuste fino superou a extração congelada nos cinco \textit{backbones}, com
+ganhos de 0,08 a 0,14 no teste (Figura~\ref{fig:e7}). Entre as redes ajustadas,
+as diferenças foram pequenas diante da variação entre sementes; a
+ConvNeXt-Tiny teve a melhor validação (0,678 $\pm$ 0,004), e a EfficientNet-B0
+foi a mais leve (4,0 milhões de parâmetros e 0,70~ms por imagem). A fusão
+simples melhorou todos os agentes visuais, e a melhor combinação na validação
+foi o produto com a ConvNeXt-Tiny (0,774 na validação e 0,747 no teste). No
+agente clínico, nenhum dos cinco modelos alternativos diferiu significativamente
+do Random Forest no teste; o XGBoost teve a melhor validação (0,640), mas um dos
+piores testes (0,529), e o Random Forest, mais estável e com a maior AUROC
+(0,889), foi mantido.
+
+\begin{figure}[t]
+  \caption{Macro-F1 no teste por \textit{backbone} e estratégia.}
+  \label{fig:e7}
+  \centering
+  \includegraphics[width=\linewidth]{figuras/fig_backbones.pdf}
+  \nota{Barras de erro: desvio padrão entre três sementes.}
+  \fonte{Elaborado pelo autor (2026).}
+\end{figure}
+
+\subsection{Grade de LLMs e técnicas de \textit{prompt}}\label{sec:grade}
+
+A escolha da LLM pesou tanto quanto a do agente visual
+(Tabela~\ref{tab:grade}). O Gemma~2 9B foi a melhor LLM com todos os agentes
+visuais, superou o agente visual isolado com significância em quatro dos cinco
+casos (+0,062 a +0,122) e, em média, teve o mesmo macro-F1 da fusão simples
+(0,725). O Qwen2.5 7B e
+o Llama~3.1 8B ficaram, em média, 0,05 e 0,06 abaixo da fusão. O Llama~3.2 3B
+ficou abaixo até dos agentes isolados: na validação, em 63 casos em que os dois
+agentes indicavam ACK, respondeu SEK em 43, com justificativas que atribuíam aos
+agentes uma alta probabilidade de SEK que não existia na entrada.
+
+\begin{table}[t]
+  \caption{Macro-F1 no teste por LLM e agente visual.}
+  \label{tab:grade}
+  \centering\footnotesize
+  \setlength{\tabcolsep}{2.6pt}
+  \resizebox{\linewidth}{!}{%
+  \begin{tabular}{@{}lcccccc@{}}
+    \toprule
+    Método & EffNet & ResNet & ConvNeXt & ViT-B & DINOv2 & Média\\
+    \midrule
+    Gemma 2 9B & 0,713 & 0,721 & 0,696 & 0,746 & 0,749 & \textbf{0,725}\\
+    Qwen2.5 7B & 0,696 & 0,651 & 0,667 & 0,702 & 0,656 & 0,674\\
+    Llama 3.1 8B & 0,671 & 0,649 & 0,667 & 0,678 & 0,663 & 0,666\\
+    Llama 3.2 3B & 0,411 & 0,405 & 0,434 & 0,433 & 0,421 & 0,421\\
+    \midrule
+    Fusão E4 & 0,707 & 0,661 & 0,747 & 0,740 & 0,770 & \textbf{0,725}\\
+    Visual isolado & 0,642 & 0,642 & 0,665 & 0,684 & 0,628 & 0,652\\
+    \bottomrule
+  \end{tabular}}
+  \nota{Agente clínico Random Forest; \textit{prompt} P1; agentes visuais com
+  ajuste fino (semente 42); regra da fusão escolhida na validação para cada
+  agente visual.}
+  \fonte{Elaborado pelo autor (2026).}
+\end{table}
+
+Pela validação, a melhor combinação com LLM foi Gemma~2 9B com ConvNeXt-Tiny
+(0,756 na validação e 0,696 no teste), abaixo da melhor fusão escolhida da mesma
+forma, o produto com a ConvNeXt-Tiny. Os valores mais altos da grade no teste (Gemma com DINOv2,
+0,749, e com ViT-B/16, 0,746) não foram escolhidos pela validação e não
+representam o resultado do método.
+
+As técnicas de \textit{prompt} não ajudaram. O P2 foi pior que o P1 também para
+Qwen2.5 7B e Gemma~2 9B ($-0{,}05$ a $-0{,}07$ na validação), o que indica que a
+escolha do P1 não favoreceu apenas o Llama. Os seis exemplos do
+\textit{few-shot} pioraram quatro de seis combinações na validação, e as duas que
+foram ao teste não tiveram ganho significativo (+0,007 e $-0{,}012$). O modelo de
+visão e linguagem (E8) teve o pior resultado (Tabela~\ref{tab:principal}): nunca
+previu ACK e classificou como SEK 86 das 104 imagens dessa classe, ficando abaixo
+até do agente clínico.
+
+\subsection{Validação cruzada}
+
+Na validação cruzada (Figura~\ref{fig:cv} e Tabela~\ref{tab:cv}), com 4.596
+consultas às LLMs e nenhuma resposta inválida, a integração multimodal superou
+os agentes isolados com significância em todos os métodos (+0,04 a +0,13). A
+melhor LLM não diferiu significativamente da fusão simples: a diferença de
+$-0{,}011$ tem IC de [$-0{,}029$; 0,006], o que exclui perdas maiores que 0,03.
+O pipeline original, com o
+Llama~3.1 8B, foi significativamente inferior à fusão ($-0{,}029$). As regras
+sem parâmetro (produto e média) superaram a fusão ponderada, cujo peso ajustado
+em uma validação pequena não generalizou, e a ConvNeXt-Tiny superou a
+EfficientNet-B0, diferença que não era visível no teste original. Os valores
+absolutos ficaram um pouco abaixo dos do teste original (0,704 contra 0,747 na
+melhor fusão), mas a ordenação dos métodos se manteve.
+
+\begin{figure}[t]
+  \caption{Macro-F1 agregado na validação cruzada por paciente.}
+  \label{fig:cv}
+  \centering
+  \includegraphics[width=\linewidth]{figuras/fig_validacao_cruzada.pdf}
+  \nota{2.298 predições fora da amostra; barras de erro: IC 95\%.}
+  \fonte{Elaborado pelo autor (2026).}
+\end{figure}
+
+\begin{table}[t]
+  \caption{Diferenças pareadas de macro-F1 na validação cruzada.}
+  \label{tab:cv}
+  \centering\footnotesize
+  \setlength{\tabcolsep}{3pt}
+  \resizebox{\linewidth}{!}{%
+  \begin{tabular}{@{}lcc@{}}
+    \toprule
+    Comparação & \dif{} macro-F1 & IC 95\%\\
+    \midrule
+    Fusão produto + ConvNeXt $-$ ConvNeXt & +0,071 & [0,047; 0,093]\\
+    Fusão produto + ConvNeXt $-$ clínico & +0,131 & [0,101; 0,162]\\
+    Gemma + ConvNeXt $-$ ConvNeXt & +0,059 & [0,040; 0,080]\\
+    Gemma + ConvNeXt $-$ fusão produto & $-$0,011 & [$-$0,029; 0,006]\\
+    Llama 8B + EffNet $-$ EffNet & +0,043 & [0,028; 0,058]\\
+    Llama 8B + EffNet $-$ fusão ponderada & $-$0,029 & [$-$0,051; $-$0,008]\\
+    ConvNeXt $-$ EfficientNet-B0 & +0,039 & [0,006; 0,072]\\
+    \bottomrule
+  \end{tabular}}
+  \fonte{Elaborado pelo autor (2026).}
+\end{table}
+
+\subsection{Sensibilidade ao agente clínico}
+
+Repetir a grade com XGBoost e CatBoost (80 execuções, sem respostas inválidas
+nem falhas) não alterou as conclusões (Tabela~\ref{tab:sens}). O Gemma~2 9B não teve diferença significativa em
+relação à fusão em nenhuma das dez novas combinações. Sua única vitória
+significativa na grade original, com ResNet-50 e Random Forest (+0,060, IC [0,003;
+0,125]), não se repetiu com XGBoost (+0,044) nem com CatBoost (+0,010). O
+Llama~3.1 8B ficou abaixo da fusão com os três agentes clínicos, e o modelo de
+3B, em todas as 15 combinações. Já a distância entre Gemma e Qwen depende do
+agente clínico: com XGBoost e CatBoost, o Qwen quase alcança o Gemma. Em todas as
+15 combinações de agentes, a fusão teve macro-F1 de validação maior que a melhor
+LLM; escolhendo pela validação, a fusão seria sempre a opção.
+
+\begin{table}[t]
+  \caption{Diferença LLM $-$ fusão simples no teste, por agente clínico.}
+  \label{tab:sens}
+  \centering\footnotesize
+  \setlength{\tabcolsep}{3pt}
+  \begin{tabular}{@{}lccccc@{}}
+    \toprule
+    LLM & RF & XGBoost & CatBoost & Melhor & Pior\\
+    \midrule
+    Gemma 2 9B & +0,000 & +0,008 & $-$0,015 & 1 & 0\\
+    Qwen2.5 7B & $-$0,051 & +0,002 & $-$0,019 & 0 & 2\\
+    Llama 3.1 8B & $-$0,059 & $-$0,026 & $-$0,057 & 0 & 7\\
+    Llama 3.2 3B & $-$0,304 & $-$0,280 & $-$0,306 & 0 & 15\\
+    \bottomrule
+  \end{tabular}
+  \nota{Médias sobre os cinco agentes visuais. Melhor e Pior: combinações, entre
+  15, em que a LLM é significativamente melhor ou pior que a fusão.}
+  \fonte{Elaborado pelo autor (2026).}
+\end{table}
+
+\subsection{Custo computacional}
+
+A LLM multiplica o tempo de inferência por cerca de mil: de 0,45 a 1,1~s por
+imagem, contra cerca de 1~ms da fusão simples, e ocupa de 2,6 a 6,4~GB de memória
+de GPU (Tabela~\ref{tab:custo} e Figura~\ref{fig:custo}). Em troca, produz uma
+justificativa textual e uma confiança declarada para cada caso. Essa confiança
+tem algum valor informativo (média de 0,83 nos acertos e 0,75 nos erros do E5),
+mas não é uma probabilidade calibrada, e as justificativas não foram avaliadas
+clinicamente.
+
+\begin{table}[t]
+  \caption{Custo computacional dos métodos (RTX 3060 Ti).}
+  \label{tab:custo}
+  \centering\footnotesize
+  \setlength{\tabcolsep}{3pt}
+  \resizebox{\linewidth}{!}{%
+  \begin{tabular}{@{}lccc@{}}
+    \toprule
+    Método & Inferência & Treino & Memória GPU\\
+     & (ms/imagem) & (s) & (GB)\\
+    \midrule
+    E4 fusão (E1+E3) & 0,97 & 292 & 1,4\\
+    E6 fusão intermediária & 0,70 & 227 & 1,4\\
+    E5 Llama 3.2 3B & 450 & 292 & 1,4 + 2,6\\
+    E5 Qwen2.5 7B & 740 & 292 & 1,4 + 4,7\\
+    E5 Llama 3.1 8B & 960 & 292 & 1,4 + 5,2\\
+    E5 Gemma 2 9B & 1.090 & 292 & 1,4 + 6,4\\
+    E5-MoMA (Llama 3.1 8B) & 3.150 & 292 & 1,4 + 5,2\\
+    E8 Qwen2.5-VL-7B & 960 & -- & $\approx$6\\
+    \bottomrule
+  \end{tabular}}
+  \nota{O treino das variantes com LLM inclui apenas os agentes (a LLM não é
+  treinada). Na memória, ``+'' separa agente visual e LLM, que não ocupam a GPU
+  ao mesmo tempo. Latências sem as pausas de proteção térmica; E5: médias sobre
+  os cinco agentes visuais; E5-MoMA: com o E3.}
+  \fonte{Elaborado pelo autor (2026).}
+\end{table}
+
+\begin{figure}[t]
+  \caption{Macro-F1 no teste em função do tempo de inferência.}
+  \label{fig:custo}
+  \centering
+  \includegraphics[width=\linewidth]{figuras/fig_custo.pdf}
+  \nota{Métodos com LLM integradora usam o agente visual E3.}
+  \fonte{Elaborado pelo autor (2026).}
+\end{figure}
+
+\subsection{Discussão}
+
+As três fontes de evidência (teste original, validação cruzada e grade de
+sensibilidade) apontam na mesma direção: a integração por LLM leve é viável,
+supera os agentes isolados e, no melhor caso, não tem diferença significativa em
+relação à fusão simples, o que não demonstra equivalência. O ganho
+vem da combinação das modalidades, que a média das probabilidades já captura. A
+análise de concordância sugere um mecanismo: as LLMs dão peso excessivo ao agente
+visual quando os agentes discordam, o que prejudica os casos em que só a ficha
+clínica está certa. A LLM que menos seguiu a imagem (Gemma, 66\% das
+discordâncias) foi a melhor, mas, entre as 15 combinações das LLMs de 7 a 9B, a
+correlação entre esse viés e o ganho sobre a fusão não foi significativa; o
+mecanismo é, portanto, uma hipótese.
+
+A diferença em relação ao MoMA pode ser explicada pelo desenho de cada estudo. O
+MoMA treina o preditor com LoRA, integra notas clínicas extensas, nas quais a LLM
+tem mais a contribuir, e usa modelos em maior precisão. Aqui, a informação
+clínica é curta e estruturada, cenário em que uma regra aritmética sobre
+probabilidades é difícil de superar. A variante em dois estágios, que converte as
+probabilidades em texto livre como no MoMA, mas sem seu preditor treinado, foi a
+pior integração por LLM; sem
+treino do preditor, manter as probabilidades numéricas no texto foi preferível.
+
+\subsection{Limitações}
+
+O teste original é pequeno, sobretudo em MEL e SCC; a validação cruzada atenuou
+o problema, mas cobriu apenas os métodos principais e reutilizou configurações
+escolhidas em parte de suas imagens. Foi usada uma única base, com informação
+clínica curta, e 956 de suas imagens (42\%), todas de ACK, NEV ou SEK, têm
+diagnóstico apenas clínico, sem confirmação por biópsia
+\cite{pacheco2020padufes}, o que é uma possível fonte de ruído nos rótulos. As LLMs têm de 3 a 9 bilhões de parâmetros, todas
+quantizadas em 4 bits e sem ajuste fino. A variante MoMA adaptou apenas a
+estrutura de dois estágios, com preditor zero-shot, e seus resultados não são
+comparáveis aos de \citeonline{gao2025moma}. O \textit{prompt} foi escolhido com o Llama~3.1 8B; nas demais LLMs,
+apenas o P2 foi comparado ao P1, e as variantes com revocação não foram
+testadas. O \textit{prompt} de sistema descreve
+o agente de imagem como rede convolucional e o clínico como Random Forest mesmo
+nas variantes com transformers, XGBoost e CatBoost, para manter a
+comparabilidade. Como as LLMs não produzem probabilidades, não há AUROC para
+elas, e as justificativas não foram avaliadas por especialistas.
+
+%% ============================ 6 CONCLUSÃO ===================================
+\section{Conclusão}\label{sec:conclusao}
+
+Este trabalho desenvolveu e avaliou uma arquitetura multimodal leve para apoio
+ao diagnóstico de lesões de pele, com agentes especialistas treinados,
+estruturação textual de suas saídas e uma LLM local, sem ajuste fino, que produz
+o diagnóstico em formato validado. Os objetivos específicos foram cumpridos: o
+protótipo foi executado em uma GPU de 8~GB, com respostas válidas em todas as
+52.630 consultas de classificação, e comparado com modelos unimodais, fusões e
+um modelo multimodal maior, quanto a desempenho e custo.
+
+A integração multimodal melhorou a classificação, mas a LLM integradora não
+superou a fusão simples das probabilidades. A melhor LLM, o Gemma~2 9B, não
+diferiu significativamente da fusão (0,693 contra 0,704 na validação cruzada),
+com tempo de inferência cerca de mil vezes maior; as demais ficaram abaixo, e o
+modelo de 3B foi inadequado. Nesse cenário, o que a LLM acrescenta não é o
+acerto, mas a capacidade de gerar justificativas textuais, cuja qualidade e
+utilidade clínica não foram avaliadas.
+
+Como trabalhos futuros, propõem-se avaliar as justificativas com
+dermatologistas, treinar o preditor com LoRA como no MoMA, aplicar a arquitetura
+a bases com notas clínicas extensas, testar LLMs maiores ou médicas sem
+contaminação com a base e usar a confiança declarada para sinalizar casos
+duvidosos.
+
+\subsection*{Disponibilidade do código e dos dados}
+
+A base PAD-UFES-20 é pública \cite{pacheco2020padufes}. O código-fonte, as
+configurações, as respostas brutas das LLMs e as predições de todos os
+experimentos estão no repositório do projeto, disponível em
+\url{https://github.com/joseFelipeD/tcc-utfpr} (versão v1.0.0), sob a licença
+MIT.
+
+\bibliography{referencias}
+
+\apendice{Prompt de sistema e exemplo de entrada da LLM integradora}
+\label{ap:prompt}
+
+O Código~\ref{cod:prompt} reproduz o \textit{prompt} de sistema P1, e o
+Código~\ref{cod:entrada}, um exemplo real de entrada da validação. A resposta é
+restrita por esquema JSON a um objeto com \texttt{diagnosis} (uma das seis
+classes), \texttt{confidence} e \texttt{justification}.
+
+\begin{lstlisting}[basicstyle=\ttfamily\scriptsize, numbers=none,
+  breaklines=true, breakindent=0pt, xleftmargin=0pt, framexleftmargin=0pt,
+  caption={Prompt de sistema P1 (texto original em inglês).},
+  label={cod:prompt}]
+You are the integration module of a clinical decision-support system for skin lesions. For one lesion photograph you receive: (1) clinical information from the patient record and (2) the class probabilities produced by two specialist agents: a clinical agent (a Random Forest trained on clinical data only) and an image agent (a convolutional neural network trained on lesion photographs only).
+
+The lesion belongs to exactly one of these six diagnostic classes:
+- ACK: actinic keratosis
+- BCC: basal cell carcinoma
+- MEL: melanoma
+- NEV: melanocytic nevus
+- SCC: squamous cell carcinoma
+- SEK: seborrheic keratosis
+
+Integrate all the evidence and choose the single most likely diagnosis. The agents may disagree and their probabilities may be miscalibrated; weigh them together with the clinical information. Do not invent findings that are not in the input.
+
+Answer only with a JSON object with the keys "diagnosis" (one of ACK, BCC, MEL, NEV, SCC, SEK), "confidence" (a number between 0 and 1) and "justification" (one short sentence).
+\end{lstlisting}
+
+\begin{lstlisting}[basicstyle=\ttfamily\scriptsize, numbers=none,
+  breaklines=true, breakindent=0pt, xleftmargin=0pt, framexleftmargin=0pt,
+  caption={Exemplo de entrada estruturada (validação).},
+  label={cod:entrada}]
+## Clinical information
+- Age: 8 years
+- Anatomical region: arm
+- Itching: no
+- Lesion has grown: no
+- Pain: no
+- Lesion has changed: no
+- Bleeding: no
+- Elevation: no
+
+## Specialist agent outputs (class probabilities, sorted)
+- Clinical agent (Random Forest on clinical data): NEV 0.68, ACK 0.18, SEK 0.09, MEL 0.03, BCC 0.01, SCC 0.01
+- Image agent (EfficientNet-B0, fine-tuned on the lesion photograph): NEV 1.00, MEL 0.00, SEK 0.00, SCC 0.00, BCC 0.00, ACK 0.00
+\end{lstlisting}
+
+\end{document}

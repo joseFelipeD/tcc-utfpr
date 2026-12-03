@@ -1,0 +1,404 @@
+Servidor pronto em 4s
+Estagio 1 (agregador)
+  e5_moma_agregador_e3_validacao.jsonl: 329 pendentes de 329
+  [termico] GPU 75 C >= 72 C; pausando ate 62 C
+  [termico] retomando (53 C, pausa 5s)
+  [termico] GPU 75 C >= 72 C; pausando ate 62 C
+  [termico] retomando (55 C, pausa 5s)
+    25/329 lat=1.99s GPU=81C
+  [termico] GPU 74 C >= 72 C; pausando ate 62 C
+  [termico] retomando (56 C, pausa 5s)
+  [termico] GPU 76 C >= 72 C; pausando ate 62 C
+  [termico] retomando (53 C, pausa 5s)
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (53 C, pausa 5s)
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (53 C, pausa 5s)
+  [termico] GPU 77 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+  [termico] GPU 79 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+  [termico] GPU 77 C >= 72 C; pausando ate 62 C
+  [termico] retomando (53 C, pausa 5s)
+  [termico] GPU 74 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+    50/329 lat=2.16s GPU=81C
+  [termico] GPU 74 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+  [termico] GPU 74 C >= 72 C; pausando ate 62 C
+  [termico] retomando (53 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (53 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (53 C, pausa 5s)
+  [termico] GPU 75 C >= 72 C; pausando ate 62 C
+  [termico] retomando (53 C, pausa 5s)
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (53 C, pausa 5s)
+  [termico] GPU 77 C >= 72 C; pausando ate 62 C
+  [termico] retomando (53 C, pausa 5s)
+  [termico] GPU 77 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+  [termico] GPU 78 C >= 72 C; pausando ate 62 C
+  [termico] retomando (53 C, pausa 5s)
+    75/329 lat=2.20s GPU=72C
+  [termico] GPU 76 C >= 72 C; pausando ate 62 C
+  [termico] retomando (53 C, pausa 5s)
+  [termico] GPU 81 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (55 C, pausa 5s)
+  [termico] GPU 74 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+  [termico] GPU 75 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+  [termico] GPU 77 C >= 72 C; pausando ate 62 C
+  [termico] retomando (53 C, pausa 5s)
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+    100/329 lat=2.30s GPU=78C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+  [termico] GPU 77 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+  [termico] GPU 81 C >= 72 C; pausando ate 62 C
+  [termico] retomando (55 C, pausa 5s)
+  [termico] GPU 76 C >= 72 C; pausando ate 62 C
+  [termico] retomando (53 C, pausa 5s)
+    125/329 lat=1.92s GPU=77C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (53 C, pausa 5s)
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+  [termico] GPU 76 C >= 72 C; pausando ate 62 C
+  [termico] retomando (53 C, pausa 5s)
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (53 C, pausa 5s)
+  [termico] GPU 79 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (53 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+    150/329 lat=2.39s GPU=74C
+  [termico] GPU 81 C >= 72 C; pausando ate 62 C
+  [termico] retomando (55 C, pausa 5s)
+  [termico] GPU 74 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+  [termico] GPU 74 C >= 72 C; pausando ate 62 C
+  [termico] retomando (53 C, pausa 5s)
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+  [termico] GPU 81 C >= 72 C; pausando ate 62 C
+  [termico] retomando (55 C, pausa 5s)
+  [termico] GPU 80 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+    175/329 lat=2.46s GPU=80C
+  [termico] GPU 81 C >= 72 C; pausando ate 62 C
+  [termico] retomando (55 C, pausa 5s)
+  [termico] GPU 79 C >= 72 C; pausando ate 62 C
+  [termico] retomando (55 C, pausa 5s)
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (55 C, pausa 5s)
+  [termico] GPU 77 C >= 72 C; pausando ate 62 C
+  [termico] retomando (55 C, pausa 5s)
+  [termico] GPU 81 C >= 72 C; pausando ate 62 C
+  [termico] retomando (55 C, pausa 5s)
+  [termico] GPU 79 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+    200/329 lat=2.38s GPU=80C
+  [termico] GPU 81 C >= 72 C; pausando ate 62 C
+  [termico] retomando (55 C, pausa 5s)
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (55 C, pausa 5s)
+  [termico] GPU 79 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+  [termico] GPU 79 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+  [termico] GPU 75 C >= 72 C; pausando ate 62 C
+  [termico] retomando (55 C, pausa 5s)
+  [termico] GPU 77 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+  [termico] GPU 77 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+    225/329 lat=2.11s GPU=79C
+  [termico] GPU 79 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+  [termico] GPU 77 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+  [termico] GPU 81 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+  [termico] GPU 75 C >= 72 C; pausando ate 62 C
+  [termico] retomando (55 C, pausa 5s)
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (55 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (55 C, pausa 5s)
+    250/329 lat=2.55s GPU=75C
+  [termico] GPU 74 C >= 72 C; pausando ate 62 C
+  [termico] retomando (56 C, pausa 5s)
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+  [termico] GPU 79 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+  [termico] GPU 81 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (53 C, pausa 5s)
+    275/329 lat=1.92s GPU=78C
+  [termico] GPU 79 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (53 C, pausa 5s)
+  [termico] GPU 78 C >= 72 C; pausando ate 62 C
+  [termico] retomando (53 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (53 C, pausa 5s)
+  [termico] GPU 78 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+  [termico] GPU 79 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+    300/329 lat=2.18s GPU=81C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (55 C, pausa 5s)
+  [termico] GPU 74 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+  [termico] GPU 74 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+  [termico] GPU 74 C >= 72 C; pausando ate 62 C
+  [termico] retomando (53 C, pausa 5s)
+  [termico] GPU 77 C >= 72 C; pausando ate 62 C
+  [termico] retomando (55 C, pausa 5s)
+  [termico] GPU 80 C >= 72 C; pausando ate 62 C
+  [termico] retomando (57 C, pausa 5s)
+  [termico] GPU 78 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+    325/329 lat=1.79s GPU=81C
+  [termico] GPU 75 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+  [termico] GPU 79 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+    329/329 lat=2.59s GPU=74C
+Estagio 2 (preditor M1)
+  e5_llm_MoMA_M1_e3_validacao.jsonl: 329 pendentes de 329
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+  [termico] GPU 78 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+  [termico] GPU 76 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+    25/329 lat=0.87s GPU=76C
+  [termico] GPU 77 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+  [termico] GPU 74 C >= 72 C; pausando ate 62 C
+  [termico] retomando (53 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (53 C, pausa 5s)
+  [termico] GPU 75 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+    50/329 lat=0.77s GPU=72C
+  [termico] GPU 74 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (55 C, pausa 5s)
+    75/329 lat=0.83s GPU=75C
+  [termico] GPU 74 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+  [termico] GPU 76 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+  [termico] GPU 76 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+    100/329 lat=0.79s GPU=73C
+  [termico] GPU 77 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+  [termico] GPU 75 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+    125/329 lat=0.88s GPU=78C
+  [termico] GPU 76 C >= 72 C; pausando ate 62 C
+  [termico] retomando (55 C, pausa 5s)
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (53 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (53 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (53 C, pausa 5s)
+  [termico] GPU 75 C >= 72 C; pausando ate 62 C
+  [termico] retomando (53 C, pausa 5s)
+    150/329 lat=0.83s GPU=75C
+  [termico] GPU 76 C >= 72 C; pausando ate 62 C
+  [termico] retomando (53 C, pausa 5s)
+  [termico] GPU 76 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+  [termico] GPU 74 C >= 72 C; pausando ate 62 C
+  [termico] retomando (53 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+    175/329 lat=0.81s GPU=73C
+  [termico] GPU 77 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+  [termico] GPU 74 C >= 72 C; pausando ate 62 C
+  [termico] retomando (53 C, pausa 5s)
+  [termico] GPU 75 C >= 72 C; pausando ate 62 C
+  [termico] retomando (53 C, pausa 5s)
+    200/329 lat=0.84s GPU=71C
+  [termico] GPU 76 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (53 C, pausa 5s)
+    225/329 lat=0.89s GPU=72C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  [termico] GPU 78 C >= 72 C; pausando ate 62 C
+  [termico] retomando (55 C, pausa 5s)
+    250/329 lat=1.18s GPU=70C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (53 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  [termico] GPU 75 C >= 72 C; pausando ate 62 C
+  [termico] retomando (53 C, pausa 5s)
+    275/329 lat=0.87s GPU=73C
+  [termico] GPU 74 C >= 72 C; pausando ate 62 C
+  [termico] retomando (53 C, pausa 5s)
+  [termico] GPU 74 C >= 72 C; pausando ate 62 C
+  [termico] retomando (53 C, pausa 5s)
+  [termico] GPU 76 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+    300/329 lat=0.79s GPU=74C
+  [termico] GPU 80 C >= 72 C; pausando ate 62 C
+  [termico] retomando (55 C, pausa 5s)
+  [termico] GPU 75 C >= 72 C; pausando ate 62 C
+  [termico] retomando (53 C, pausa 5s)
+    325/329 lat=0.71s GPU=73C
+  [termico] GPU 74 C >= 72 C; pausando ate 62 C
+  [termico] retomando (53 C, pausa 5s)
+    329/329 lat=0.82s GPU=71C
+Estagio 2 (preditor M2)
+  e5_llm_MoMA_M2_e3_validacao.jsonl: 329 pendentes de 329
+  [termico] GPU 74 C >= 72 C; pausando ate 62 C
+  [termico] retomando (53 C, pausa 5s)
+  [termico] GPU 74 C >= 72 C; pausando ate 62 C
+  [termico] retomando (53 C, pausa 5s)
+  [termico] GPU 74 C >= 72 C; pausando ate 62 C
+  [termico] retomando (53 C, pausa 5s)
+    25/329 lat=0.88s GPU=75C
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (53 C, pausa 5s)
+  [termico] GPU 75 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+  [termico] GPU 76 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+    50/329 lat=0.88s GPU=71C
+  [termico] GPU 74 C >= 72 C; pausando ate 62 C
+  [termico] retomando (53 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (53 C, pausa 5s)
+  [termico] GPU 75 C >= 72 C; pausando ate 62 C
+  [termico] retomando (53 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+    75/329 lat=0.90s GPU=69C
+  [termico] GPU 75 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+  [termico] GPU 78 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+    100/329 lat=1.00s GPU=74C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (53 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (53 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (53 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (53 C, pausa 5s)
+    125/329 lat=1.20s GPU=72C
+  [termico] GPU 74 C >= 72 C; pausando ate 62 C
+  [termico] retomando (53 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (53 C, pausa 5s)
+  [termico] GPU 75 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (53 C, pausa 5s)
+    150/329 lat=1.10s GPU=69C
+  [termico] GPU 76 C >= 72 C; pausando ate 62 C
+  [termico] retomando (53 C, pausa 5s)
+  [termico] GPU 77 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+    175/329 lat=0.95s GPU=75C
+  [termico] GPU 76 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (53 C, pausa 5s)
+  [termico] GPU 74 C >= 72 C; pausando ate 62 C
+  [termico] retomando (53 C, pausa 5s)
+    200/329 lat=1.01s GPU=77C
+  [termico] GPU 75 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+  [termico] GPU 78 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+  [termico] GPU 75 C >= 72 C; pausando ate 62 C
+  [termico] retomando (53 C, pausa 5s)
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (53 C, pausa 5s)
+    225/329 lat=1.04s GPU=70C
+  [termico] GPU 74 C >= 72 C; pausando ate 62 C
+  [termico] retomando (53 C, pausa 5s)
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (53 C, pausa 5s)
+  [termico] GPU 76 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+    250/329 lat=0.91s GPU=72C
+  [termico] GPU 76 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (53 C, pausa 5s)
+  [termico] GPU 74 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (53 C, pausa 5s)
+    275/329 lat=1.23s GPU=68C
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (53 C, pausa 5s)
+  [termico] GPU 74 C >= 72 C; pausando ate 62 C
+  [termico] retomando (53 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (53 C, pausa 5s)
+  [termico] GPU 75 C >= 72 C; pausando ate 62 C
+  [termico] retomando (53 C, pausa 5s)
+    300/329 lat=0.93s GPU=70C
+  [termico] GPU 77 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+  [termico] GPU 77 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+    325/329 lat=0.82s GPU=73C
+    329/329 lat=0.90s GPU=75C
+[M1] VAL imagem: acc=0.726 bacc=0.727 macroF1=0.690 | F1/classe: ACK=0.82 BCC=0.75 MEL=0.82 NEV=0.91 SCC=0.24 SEK=0.60
+[M1] Invalidas: 0; latencia media total 3.10s; predicoes: {'BCC': 101, 'ACK': 94, 'SEK': 54, 'NEV': 40, 'SCC': 31, 'MEL': 9}
+[M2] VAL imagem: acc=0.745 bacc=0.707 macroF1=0.693 | F1/classe: ACK=0.81 BCC=0.79 MEL=0.80 NEV=0.91 SCC=0.23 SEK=0.62
+[M2] Invalidas: 0; latencia media total 3.18s; predicoes: {'BCC': 110, 'ACK': 99, 'SEK': 47, 'NEV': 40, 'SCC': 26, 'MEL': 7}
+MOMA FIM 0

@@ -1,0 +1,241 @@
+{
+  "experimento": "E5",
+  "tag": "e5_llm_P1_direto_e2",
+  "divisao": "validacao",
+  "visual": "e2_visual_congelado",
+  "prompt": "P1_direto",
+  "inclui_desempenho_validacao": false,
+  "gramatica_json": true,
+  "modelo": "Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf",
+  "n_casos": 329,
+  "n_invalidas": 0,
+  "taxa_invalidas": 0.0,
+  "erros": {},
+  "latencia_media_s": 0.9877953568388889,
+  "latencia_mediana_s": 0.983189599999605,
+  "tokens_prompt_medio": 452.0,
+  "tokens_saida_medio": 66.62613981762918,
+  "execucao": {
+    "tempo_carga_modelo_s": 3.5307207107543945,
+    "memoria_gpu_antes_mib": 1119.3828125,
+    "memoria_gpu_com_llm_mib": 6298.23828125,
+    "memoria_gpu_llm_mib": 5178.85546875,
+    "termico": {
+      "temp_max_gpu_c": 81,
+      "n_pausas_termicas": 41,
+      "tempo_pausado_s": 205.2,
+      "limite_c": 72,
+      "retoma_c": 62,
+      "pausa_fixa_s": 0.5
+    },
+    "falhas_infraestrutura_reprocessadas": 0
+  },
+  "ambiente": {
+    "data_hora": "2026-11-21 14:27:19",
+    "python": "3.11.3 (tags/v3.11.3:f3909b8, Apr  4 2023, 23:49:59) [MSC v.1934 64 bit (AMD64)]",
+    "plataforma": "Windows-10-10.0.26200-SP0",
+    "processador": "AMD64 Family 25 Model 33 Stepping 0, AuthenticAMD",
+    "numpy": "2.4.6",
+    "pandas": "3.1.1",
+    "sklearn": "1.9.1",
+    "torch": "2.7.1+cu126",
+    "torchvision": "0.22.1+cu126",
+    "PIL": "13.0.0",
+    "gpu": "NVIDIA GeForce RTX 3060 Ti",
+    "cuda": "12.6",
+    "cudnn": 90701,
+    "ram_total_gb": 15.9
+  },
+  "metricas_validacao": {
+    "imagem": {
+      "n": 329,
+      "acuracia": 0.7173252279635258,
+      "acuracia_balanceada": 0.6154772836591018,
+      "macro_f1": 0.6101126408286809,
+      "f1_ponderado": 0.7150527396850671,
+      "por_classe": {
+        "ACK": {
+          "precisao": 0.8369565217391305,
+          "revocacao": 0.7333333333333333,
+          "f1": 0.7817258883248731,
+          "suporte": 105
+        },
+        "BCC": {
+          "precisao": 0.7890625,
+          "revocacao": 0.8347107438016529,
+          "f1": 0.8112449799196787,
+          "suporte": 121
+        },
+        "MEL": {
+          "precisao": 0.5714285714285714,
+          "revocacao": 0.5,
+          "f1": 0.5333333333333333,
+          "suporte": 8
+        },
+        "NEV": {
+          "precisao": 0.7317073170731707,
+          "revocacao": 0.8571428571428571,
+          "f1": 0.7894736842105263,
+          "suporte": 35
+        },
+        "SCC": {
+          "precisao": 0.2727272727272727,
+          "revocacao": 0.2222222222222222,
+          "f1": 0.24489795918367346,
+          "suporte": 27
+        },
+        "SEK": {
+          "precisao": 0.46153846153846156,
+          "revocacao": 0.5454545454545454,
+          "f1": 0.5,
+          "suporte": 33
+        }
+      },
+      "matriz_confusao": [
+        [
+          77,
+          12,
+          0,
+          1,
+          8,
+          7
+        ],
+        [
+          8,
+          101,
+          0,
+          0,
+          7,
+          5
+        ],
+        [
+          0,
+          0,
+          4,
+          1,
+          0,
+          3
+        ],
+        [
+          0,
+          0,
+          1,
+          30,
+          0,
+          4
+        ],
+        [
+          3,
+          15,
+          0,
+          1,
+          6,
+          2
+        ],
+        [
+          4,
+          0,
+          2,
+          8,
+          1,
+          18
+        ]
+      ]
+    },
+    "lesao": {
+      "n": 272,
+      "acuracia": 0.7058823529411765,
+      "acuracia_balanceada": 0.5757019217331947,
+      "macro_f1": 0.5733075389232533,
+      "f1_ponderado": 0.7058259138943347,
+      "por_classe": {
+        "ACK": {
+          "precisao": 0.8625,
+          "revocacao": 0.71875,
+          "f1": 0.7840909090909091,
+          "suporte": 96
+        },
+        "BCC": {
+          "precisao": 0.7669902912621359,
+          "revocacao": 0.8404255319148937,
+          "f1": 0.8020304568527918,
+          "suporte": 94
+        },
+        "MEL": {
+          "precisao": 0.5,
+          "revocacao": 0.3333333333333333,
+          "f1": 0.4,
+          "suporte": 6
+        },
+        "NEV": {
+          "precisao": 0.7142857142857143,
+          "revocacao": 0.8620689655172413,
+          "f1": 0.78125,
+          "suporte": 29
+        },
+        "SCC": {
+          "precisao": 0.25,
+          "revocacao": 0.23809523809523808,
+          "f1": 0.24390243902439024,
+          "suporte": 21
+        },
+        "SEK": {
+          "precisao": 0.4,
+          "revocacao": 0.46153846153846156,
+          "f1": 0.42857142857142855,
+          "suporte": 26
+        }
+      },
+      "matriz_confusao": [
+        [
+          69,
+          11,
+          0,
+          1,
+          8,
+          7
+        ],
+        [
+          6,
+          79,
+          0,
+          0,
+          6,
+          3
+        ],
+        [
+          0,
+          0,
+          2,
+          1,
+          0,
+          3
+        ],
+        [
+          0,
+          0,
+          0,
+          25,
+          0,
+          4
+        ],
+        [
+          1,
+          13,
+          0,
+          1,
+          5,
+          1
+        ],
+        [
+          4,
+          0,
+          2,
+          7,
+          1,
+          12
+        ]
+      ]
+    }
+  }
+}

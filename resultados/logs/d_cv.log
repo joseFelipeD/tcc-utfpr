@@ -1,0 +1,913 @@
+=== aguardando E8 (2026-11-22 04:00:30)
+=== agentes fold 0 (2026-11-22 04:18:32)
+fold 0: treino 1575 | validacao interna 263 | externa 460 imagens
+ep 01 f1 perda=1.8061 val macroF1=0.355
+ep 02 f1 perda=1.5800 val macroF1=0.446
+ep 03 f2 perda=1.4222 val macroF1=0.517
+ep 04 f2 perda=1.1980 val macroF1=0.545
+ep 05 f2 perda=1.1397 val macroF1=0.579
+ep 06 f2 perda=1.0561 val macroF1=0.573
+ep 07 f2 perda=0.9451 val macroF1=0.575
+ep 08 f2 perda=0.9321 val macroF1=0.593
+ep 09 f2 perda=0.8758 val macroF1=0.585
+ep 10 f2 perda=0.8670 val macroF1=0.559
+ep 11 f2 perda=0.8221 val macroF1=0.579
+ep 12 f2 perda=0.7991 val macroF1=0.558
+ep 13 f2 perda=0.7770 val macroF1=0.584
+ep 14 f2 perda=0.7276 val macroF1=0.593
+ep 15 f2 perda=0.7072 val macroF1=0.623
+ep 16 f2 perda=0.7071 val macroF1=0.603
+ep 17 f2 perda=0.7072 val macroF1=0.571
+ep 18 f2 perda=0.7011 val macroF1=0.615
+ep 19 f2 perda=0.6589 val macroF1=0.594
+ep 20 f2 perda=0.6509 val macroF1=0.604
+ep 21 f2 perda=0.6544 val macroF1=0.596
+ep 22 f2 perda=0.6303 val macroF1=0.622
+ep 23 f2 perda=0.6490 val macroF1=0.610
+  effnet: melhor epoca 15 | externa macroF1=0.569
+ep 01 f1 perda=1.7959 val macroF1=0.387
+ep 02 f1 perda=1.4891 val macroF1=0.453
+ep 03 f2 perda=1.3674 val macroF1=0.504
+ep 04 f2 perda=1.0530 val macroF1=0.596
+ep 05 f2 perda=0.9348 val macroF1=0.574
+ep 06 f2 perda=0.8133 val macroF1=0.591
+ep 07 f2 perda=0.7491 val macroF1=0.583
+ep 08 f2 perda=0.6901 val macroF1=0.635
+ep 09 f2 perda=0.6657 val macroF1=0.613
+ep 10 f2 perda=0.6185 val macroF1=0.656
+ep 11 f2 perda=0.5987 val macroF1=0.515
+ep 12 f2 perda=0.5899 val macroF1=0.610
+ep 13 f2 perda=0.5591 val macroF1=0.624
+ep 14 f2 perda=0.5511 val macroF1=0.641
+ep 15 f2 perda=0.5349 val macroF1=0.640
+ep 16 f2 perda=0.5234 val macroF1=0.636
+ep 17 f2 perda=0.5212 val macroF1=0.632
+ep 18 f2 perda=0.5268 val macroF1=0.590
+  convnext: melhor epoca 10 | externa macroF1=0.591
+fold 0 concluido
+=== agentes fold 1 (2026-11-22 04:26:17)
+fold 1: treino 1575 | validacao interna 263 | externa 460 imagens
+ep 01 f1 perda=1.7911 val macroF1=0.411
+ep 02 f1 perda=1.5900 val macroF1=0.441
+ep 03 f2 perda=1.4636 val macroF1=0.527
+ep 04 f2 perda=1.2781 val macroF1=0.562
+ep 05 f2 perda=1.1867 val macroF1=0.579
+ep 06 f2 perda=1.0835 val macroF1=0.591
+ep 07 f2 perda=1.0279 val macroF1=0.640
+ep 08 f2 perda=0.9569 val macroF1=0.557
+ep 09 f2 perda=0.9223 val macroF1=0.599
+ep 10 f2 perda=0.9109 val macroF1=0.557
+ep 11 f2 perda=0.8587 val macroF1=0.558
+ep 12 f2 perda=0.8046 val macroF1=0.570
+ep 13 f2 perda=0.7982 val macroF1=0.584
+ep 14 f2 perda=0.7685 val macroF1=0.588
+ep 15 f2 perda=0.7648 val macroF1=0.621
+  effnet: melhor epoca 7 | externa macroF1=0.569
+=== retomada apos reinicio pelo Windows Update (2026-11-22 11:52:32)
+=== aguardando E8 (2026-11-22 11:52:32)
+=== agentes fold 1 (2026-11-22 11:53:03)
+fold 1: treino 1575 | validacao interna 263 | externa 460 imagens
+ep 01 f1 perda=1.7911 val macroF1=0.411
+ep 02 f1 perda=1.5900 val macroF1=0.441
+ep 03 f2 perda=1.4636 val macroF1=0.527
+ep 04 f2 perda=1.2781 val macroF1=0.562
+ep 05 f2 perda=1.1867 val macroF1=0.579
+ep 06 f2 perda=1.0835 val macroF1=0.591
+ep 07 f2 perda=1.0279 val macroF1=0.640
+ep 08 f2 perda=0.9569 val macroF1=0.557
+ep 09 f2 perda=0.9223 val macroF1=0.599
+ep 10 f2 perda=0.9109 val macroF1=0.557
+ep 11 f2 perda=0.8587 val macroF1=0.558
+ep 12 f2 perda=0.8046 val macroF1=0.570
+ep 13 f2 perda=0.7982 val macroF1=0.584
+ep 14 f2 perda=0.7685 val macroF1=0.588
+ep 15 f2 perda=0.7648 val macroF1=0.621
+  effnet: melhor epoca 7 | externa macroF1=0.569
+ep 01 f1 perda=1.7268 val macroF1=0.359
+ep 02 f1 perda=1.4850 val macroF1=0.412
+ep 03 f2 perda=1.3745 val macroF1=0.516
+ep 04 f2 perda=1.1580 val macroF1=0.611
+ep 05 f2 perda=1.0093 val macroF1=0.681
+ep 06 f2 perda=0.8511 val macroF1=0.665
+ep 07 f2 perda=0.7948 val macroF1=0.690
+ep 08 f2 perda=0.7222 val macroF1=0.673
+ep 09 f2 perda=0.6757 val macroF1=0.645
+ep 10 f2 perda=0.6487 val macroF1=0.674
+ep 11 f2 perda=0.6146 val macroF1=0.693
+ep 12 f2 perda=0.5737 val macroF1=0.620
+ep 13 f2 perda=0.5865 val macroF1=0.666
+ep 14 f2 perda=0.5568 val macroF1=0.681
+ep 15 f2 perda=0.5524 val macroF1=0.662
+ep 16 f2 perda=0.5450 val macroF1=0.713
+ep 17 f2 perda=0.5340 val macroF1=0.667
+ep 18 f2 perda=0.5244 val macroF1=0.662
+ep 19 f2 perda=0.5293 val macroF1=0.634
+ep 20 f2 perda=0.5234 val macroF1=0.636
+ep 21 f2 perda=0.5130 val macroF1=0.670
+ep 22 f2 perda=0.5093 val macroF1=0.638
+ep 23 f2 perda=0.5088 val macroF1=0.666
+ep 24 f2 perda=0.5052 val macroF1=0.690
+  convnext: melhor epoca 16 | externa macroF1=0.686
+fold 1 concluido
+=== agentes fold 2 (2026-11-22 12:00:54)
+fold 2: treino 1575 | validacao interna 264 | externa 459 imagens
+ep 01 f1 perda=1.8218 val macroF1=0.404
+ep 02 f1 perda=1.6039 val macroF1=0.443
+ep 03 f2 perda=1.4885 val macroF1=0.482
+ep 04 f2 perda=1.2761 val macroF1=0.569
+ep 05 f2 perda=1.1457 val macroF1=0.547
+ep 06 f2 perda=1.0756 val macroF1=0.591
+ep 07 f2 perda=0.9916 val macroF1=0.587
+ep 08 f2 perda=0.9633 val macroF1=0.587
+ep 09 f2 perda=0.9402 val macroF1=0.599
+ep 10 f2 perda=0.8623 val macroF1=0.631
+ep 11 f2 perda=0.8250 val macroF1=0.594
+ep 12 f2 perda=0.8071 val macroF1=0.624
+ep 13 f2 perda=0.7663 val macroF1=0.590
+ep 14 f2 perda=0.7558 val macroF1=0.587
+ep 15 f2 perda=0.7306 val macroF1=0.622
+ep 16 f2 perda=0.7335 val macroF1=0.636
+ep 17 f2 perda=0.7340 val macroF1=0.632
+ep 18 f2 perda=0.6940 val macroF1=0.671
+ep 19 f2 perda=0.7081 val macroF1=0.596
+ep 20 f2 perda=0.6832 val macroF1=0.603
+ep 21 f2 perda=0.6597 val macroF1=0.651
+ep 22 f2 perda=0.6660 val macroF1=0.619
+ep 23 f2 perda=0.6483 val macroF1=0.645
+ep 24 f2 perda=0.6467 val macroF1=0.638
+ep 25 f2 perda=0.6459 val macroF1=0.643
+ep 26 f2 perda=0.6379 val macroF1=0.647
+  effnet: melhor epoca 18 | externa macroF1=0.577
+ep 01 f1 perda=1.7586 val macroF1=0.450
+ep 02 f1 perda=1.5026 val macroF1=0.471
+ep 03 f2 perda=1.3613 val macroF1=0.614
+ep 04 f2 perda=1.1182 val macroF1=0.627
+ep 05 f2 perda=0.9734 val macroF1=0.574
+ep 06 f2 perda=0.8815 val macroF1=0.653
+ep 07 f2 perda=0.8220 val macroF1=0.626
+ep 08 f2 perda=0.7458 val macroF1=0.585
+ep 09 f2 perda=0.6898 val macroF1=0.660
+ep 10 f2 perda=0.6405 val macroF1=0.650
+ep 11 f2 perda=0.6107 val macroF1=0.591
+ep 12 f2 perda=0.5958 val macroF1=0.661
+ep 13 f2 perda=0.5788 val macroF1=0.634
+ep 14 f2 perda=0.5539 val macroF1=0.637
+ep 15 f2 perda=0.5363 val macroF1=0.593
+ep 16 f2 perda=0.5327 val macroF1=0.638
+ep 17 f2 perda=0.5288 val macroF1=0.675
+ep 18 f2 perda=0.5355 val macroF1=0.667
+ep 19 f2 perda=0.5243 val macroF1=0.630
+ep 20 f2 perda=0.5216 val macroF1=0.641
+ep 21 f2 perda=0.5196 val macroF1=0.669
+ep 22 f2 perda=0.5176 val macroF1=0.652
+ep 23 f2 perda=0.5037 val macroF1=0.672
+ep 24 f2 perda=0.4986 val macroF1=0.661
+ep 25 f2 perda=0.5010 val macroF1=0.692
+ep 26 f2 perda=0.5002 val macroF1=0.686
+ep 27 f2 perda=0.4875 val macroF1=0.635
+ep 28 f2 perda=0.4909 val macroF1=0.670
+ep 29 f2 perda=0.4931 val macroF1=0.636
+ep 30 f2 perda=0.4910 val macroF1=0.624
+ep 31 f2 perda=0.4885 val macroF1=0.641
+ep 32 f2 perda=0.4793 val macroF1=0.662
+ep 33 f2 perda=0.4851 val macroF1=0.678
+  convnext: melhor epoca 25 | externa macroF1=0.585
+fold 2 concluido
+=== agentes fold 3 (2026-11-22 12:11:56)
+fold 3: treino 1576 | validacao interna 262 | externa 460 imagens
+ep 01 f1 perda=1.8106 val macroF1=0.378
+ep 02 f1 perda=1.6229 val macroF1=0.465
+ep 03 f2 perda=1.5102 val macroF1=0.483
+ep 04 f2 perda=1.2537 val macroF1=0.485
+ep 05 f2 perda=1.1603 val macroF1=0.561
+ep 06 f2 perda=1.1043 val macroF1=0.596
+ep 07 f2 perda=1.0191 val macroF1=0.620
+ep 08 f2 perda=0.9539 val macroF1=0.602
+ep 09 f2 perda=0.9360 val macroF1=0.619
+ep 10 f2 perda=0.8927 val macroF1=0.552
+ep 11 f2 perda=0.8308 val macroF1=0.673
+ep 12 f2 perda=0.8075 val macroF1=0.657
+ep 13 f2 perda=0.8148 val macroF1=0.643
+ep 14 f2 perda=0.7710 val macroF1=0.655
+ep 15 f2 perda=0.7423 val macroF1=0.618
+ep 16 f2 perda=0.7407 val macroF1=0.636
+ep 17 f2 perda=0.7278 val macroF1=0.642
+ep 18 f2 perda=0.7036 val macroF1=0.662
+ep 19 f2 perda=0.6820 val macroF1=0.655
+  effnet: melhor epoca 11 | externa macroF1=0.633
+ep 01 f1 perda=1.7822 val macroF1=0.323
+ep 02 f1 perda=1.5327 val macroF1=0.474
+ep 03 f2 perda=1.4018 val macroF1=0.574
+ep 04 f2 perda=1.1466 val macroF1=0.582
+ep 05 f2 perda=1.0034 val macroF1=0.605
+ep 06 f2 perda=0.8846 val macroF1=0.613
+ep 07 f2 perda=0.8003 val macroF1=0.579
+ep 08 f2 perda=0.7360 val macroF1=0.596
+ep 09 f2 perda=0.6909 val macroF1=0.646
+ep 10 f2 perda=0.6305 val macroF1=0.621
+ep 11 f2 perda=0.6311 val macroF1=0.608
+ep 12 f2 perda=0.6337 val macroF1=0.663
+ep 13 f2 perda=0.5693 val macroF1=0.639
+ep 14 f2 perda=0.5632 val macroF1=0.610
+ep 15 f2 perda=0.5386 val macroF1=0.626
+ep 16 f2 perda=0.5365 val macroF1=0.631
+ep 17 f2 perda=0.5318 val macroF1=0.638
+ep 18 f2 perda=0.5195 val macroF1=0.611
+ep 19 f2 perda=0.5218 val macroF1=0.602
+ep 20 f2 perda=0.5300 val macroF1=0.610
+  convnext: melhor epoca 12 | externa macroF1=0.665
+fold 3 concluido
+=== agentes fold 4 (2026-11-22 12:19:30)
+fold 4: treino 1576 | validacao interna 263 | externa 459 imagens
+ep 01 f1 perda=1.8178 val macroF1=0.354
+ep 02 f1 perda=1.6280 val macroF1=0.356
+ep 03 f2 perda=1.4678 val macroF1=0.479
+ep 04 f2 perda=1.2528 val macroF1=0.488
+ep 05 f2 perda=1.1665 val macroF1=0.569
+ep 06 f2 perda=1.0939 val macroF1=0.569
+ep 07 f2 perda=1.0155 val macroF1=0.606
+ep 08 f2 perda=0.9363 val macroF1=0.557
+ep 09 f2 perda=0.9090 val macroF1=0.603
+ep 10 f2 perda=0.8795 val macroF1=0.594
+ep 11 f2 perda=0.8557 val macroF1=0.611
+ep 12 f2 perda=0.8007 val macroF1=0.630
+ep 13 f2 perda=0.7988 val macroF1=0.584
+ep 14 f2 perda=0.7885 val macroF1=0.610
+ep 15 f2 perda=0.7545 val macroF1=0.599
+ep 16 f2 perda=0.7254 val macroF1=0.605
+ep 17 f2 perda=0.7062 val macroF1=0.599
+ep 18 f2 perda=0.6829 val macroF1=0.597
+ep 19 f2 perda=0.6680 val macroF1=0.568
+ep 20 f2 perda=0.6570 val macroF1=0.611
+  effnet: melhor epoca 12 | externa macroF1=0.607
+ep 01 f1 perda=1.7638 val macroF1=0.355
+ep 02 f1 perda=1.5027 val macroF1=0.419
+ep 03 f2 perda=1.3851 val macroF1=0.477
+ep 04 f2 perda=1.1514 val macroF1=0.535
+ep 05 f2 perda=0.9564 val macroF1=0.632
+ep 06 f2 perda=0.8766 val macroF1=0.714
+ep 07 f2 perda=0.8046 val macroF1=0.695
+ep 08 f2 perda=0.7022 val macroF1=0.666
+ep 09 f2 perda=0.6907 val macroF1=0.670
+ep 10 f2 perda=0.6537 val macroF1=0.725
+ep 11 f2 perda=0.6158 val macroF1=0.693
+ep 12 f2 perda=0.5895 val macroF1=0.699
+ep 13 f2 perda=0.5828 val macroF1=0.709
+ep 14 f2 perda=0.5699 val macroF1=0.731
+ep 15 f2 perda=0.5316 val macroF1=0.704
+ep 16 f2 perda=0.5378 val macroF1=0.693
+ep 17 f2 perda=0.5253 val macroF1=0.698
+ep 18 f2 perda=0.5176 val macroF1=0.739
+ep 19 f2 perda=0.5077 val macroF1=0.723
+ep 20 f2 perda=0.5046 val macroF1=0.723
+ep 21 f2 perda=0.5019 val macroF1=0.734
+ep 22 f2 perda=0.4996 val macroF1=0.724
+ep 23 f2 perda=0.5001 val macroF1=0.742
+ep 24 f2 perda=0.4949 val macroF1=0.747
+ep 25 f2 perda=0.4920 val macroF1=0.750
+ep 26 f2 perda=0.4963 val macroF1=0.746
+ep 27 f2 perda=0.4882 val macroF1=0.736
+ep 28 f2 perda=0.4899 val macroF1=0.717
+ep 29 f2 perda=0.4890 val macroF1=0.730
+ep 30 f2 perda=0.4853 val macroF1=0.732
+ep 31 f2 perda=0.4877 val macroF1=0.739
+ep 32 f2 perda=0.4841 val macroF1=0.748
+ep 33 f2 perda=0.4776 val macroF1=0.735
+  convnext: melhor epoca 25 | externa macroF1=0.638
+fold 4 concluido
+=== llm gemma2_9b convnext fold 0 (2026-11-22 09:29:20)
+f0_llm_gemma2_9b_convnext: 460 casos, 460 pendentes
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  50/460 lat=1.10s GPU=71C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  100/460 lat=1.09s GPU=73C
+  [termico] GPU 74 C >= 72 C; pausando ate 62 C
+  [termico] retomando (53 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  150/460 lat=1.12s GPU=70C
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  200/460 lat=1.05s GPU=72C
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  250/460 lat=1.09s GPU=72C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (53 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  300/460 lat=0.95s GPU=71C
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (53 C, pausa 5s)
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (53 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  350/460 lat=1.30s GPU=66C
+  [termico] GPU 74 C >= 72 C; pausando ate 62 C
+  [termico] retomando (53 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  400/460 lat=1.02s GPU=70C
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (53 C, pausa 5s)
+  [termico] GPU 74 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  450/460 lat=1.14s GPU=72C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  460/460 lat=1.19s GPU=70C
+f0_llm_gemma2_9b_convnext: invalidas 0
+=== llm gemma2_9b convnext fold 1 (2026-11-22 09:44:51)
+f1_llm_gemma2_9b_convnext: 460 casos, 460 pendentes
+  50/460 lat=1.11s GPU=74C
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (53 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  100/460 lat=1.03s GPU=69C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  150/460 lat=1.03s GPU=70C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  [termico] GPU 74 C >= 72 C; pausando ate 62 C
+  [termico] retomando (53 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  200/460 lat=1.16s GPU=70C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  250/460 lat=1.23s GPU=66C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (53 C, pausa 5s)
+  300/460 lat=1.09s GPU=70C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  350/460 lat=1.18s GPU=72C
+  [termico] GPU 74 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  400/460 lat=1.08s GPU=70C
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  [termico] GPU 74 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  450/460 lat=1.09s GPU=72C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  460/460 lat=1.12s GPU=70C
+f1_llm_gemma2_9b_convnext: invalidas 0
+=== llm gemma2_9b convnext fold 2 (2026-11-22 10:00:02)
+f2_llm_gemma2_9b_convnext: 459 casos, 459 pendentes
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  50/459 lat=1.02s GPU=72C
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (53 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  100/459 lat=1.11s GPU=69C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  150/459 lat=1.03s GPU=72C
+  [termico] GPU 74 C >= 72 C; pausando ate 62 C
+  [termico] retomando (53 C, pausa 5s)
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  200/459 lat=1.01s GPU=71C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (53 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  250/459 lat=1.16s GPU=71C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  [termico] GPU 74 C >= 72 C; pausando ate 62 C
+  [termico] retomando (53 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (53 C, pausa 5s)
+  300/459 lat=1.00s GPU=69C
+  [termico] GPU 74 C >= 72 C; pausando ate 62 C
+  [termico] retomando (53 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (53 C, pausa 5s)
+  350/459 lat=1.07s GPU=71C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (53 C, pausa 5s)
+  400/459 lat=1.04s GPU=72C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  [termico] GPU 75 C >= 72 C; pausando ate 62 C
+  [termico] retomando (53 C, pausa 5s)
+  450/459 lat=1.05s GPU=69C
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  459/459 lat=1.09s GPU=68C
+f2_llm_gemma2_9b_convnext: invalidas 0
+=== llm gemma2_9b convnext fold 3 (2026-11-22 10:15:10)
+f3_llm_gemma2_9b_convnext: 460 casos, 460 pendentes
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  50/460 lat=1.07s GPU=71C
+  [termico] GPU 74 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  100/460 lat=1.08s GPU=70C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  150/460 lat=1.08s GPU=69C
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (53 C, pausa 5s)
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (53 C, pausa 5s)
+  200/460 lat=1.04s GPU=70C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  250/460 lat=1.06s GPU=72C
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (53 C, pausa 5s)
+  [termico] GPU 74 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  300/460 lat=1.12s GPU=70C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  350/460 lat=1.18s GPU=73C
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (53 C, pausa 5s)
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  400/460 lat=1.12s GPU=72C
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  450/460 lat=1.10s GPU=71C
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  460/460 lat=1.09s GPU=70C
+f3_llm_gemma2_9b_convnext: invalidas 0
+=== llm gemma2_9b convnext fold 4 (2026-11-22 10:30:26)
+f4_llm_gemma2_9b_convnext: 459 casos, 459 pendentes
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  50/459 lat=1.12s GPU=72C
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (53 C, pausa 5s)
+  [termico] GPU 74 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  100/459 lat=1.04s GPU=72C
+  [termico] GPU 74 C >= 72 C; pausando ate 62 C
+  [termico] retomando (53 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  [termico] GPU 74 C >= 72 C; pausando ate 62 C
+  [termico] retomando (53 C, pausa 5s)
+  150/459 lat=1.09s GPU=72C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  200/459 lat=1.18s GPU=67C
+  [termico] GPU 74 C >= 72 C; pausando ate 62 C
+  [termico] retomando (53 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  250/459 lat=1.14s GPU=73C
+  [termico] GPU 74 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  300/459 lat=0.98s GPU=70C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (53 C, pausa 5s)
+  350/459 lat=1.04s GPU=69C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  400/459 lat=1.04s GPU=72C
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  [termico] GPU 74 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  450/459 lat=1.25s GPU=69C
+  459/459 lat=1.09s GPU=72C
+f4_llm_gemma2_9b_convnext: invalidas 0
+=== llm llama31_8b effnet fold 0 (2026-11-22 10:45:36)
+f0_llm_llama31_8b_effnet: 460 casos, 460 pendentes
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  50/460 lat=0.75s GPU=71C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (53 C, pausa 5s)
+  [termico] GPU 74 C >= 72 C; pausando ate 62 C
+  [termico] retomando (53 C, pausa 5s)
+  100/460 lat=0.76s GPU=71C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  150/460 lat=0.75s GPU=69C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (53 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (53 C, pausa 5s)
+  200/460 lat=0.95s GPU=71C
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  250/460 lat=0.72s GPU=69C
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (53 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (53 C, pausa 5s)
+  300/460 lat=1.24s GPU=71C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (53 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  350/460 lat=0.72s GPU=70C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  400/460 lat=0.80s GPU=68C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  450/460 lat=1.03s GPU=72C
+  460/460 lat=0.75s GPU=73C
+f0_llm_llama31_8b_effnet: invalidas 0
+=== llm llama31_8b effnet fold 1 (2026-11-22 10:59:13)
+f1_llm_llama31_8b_effnet: 460 casos, 460 pendentes
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  50/460 lat=1.02s GPU=69C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  100/460 lat=1.32s GPU=69C
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (53 C, pausa 5s)
+  150/460 lat=0.76s GPU=69C
+  [termico] GPU 74 C >= 72 C; pausando ate 62 C
+  [termico] retomando (53 C, pausa 5s)
+  [termico] GPU 74 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  200/460 lat=0.94s GPU=70C
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  250/460 lat=0.73s GPU=68C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  300/460 lat=0.82s GPU=69C
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  350/460 lat=0.74s GPU=72C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  [termico] GPU 74 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  400/460 lat=0.95s GPU=70C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (53 C, pausa 5s)
+  450/460 lat=1.07s GPU=72C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  460/460 lat=1.18s GPU=72C
+f1_llm_llama31_8b_effnet: invalidas 0
+=== llm llama31_8b effnet fold 2 (2026-11-22 11:12:36)
+f2_llm_llama31_8b_effnet: 459 casos, 459 pendentes
+  50/459 lat=0.73s GPU=73C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (53 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  100/459 lat=1.43s GPU=66C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  150/459 lat=1.06s GPU=69C
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (53 C, pausa 5s)
+  200/459 lat=1.29s GPU=67C
+  [termico] GPU 75 C >= 72 C; pausando ate 62 C
+  [termico] retomando (53 C, pausa 5s)
+  250/459 lat=0.72s GPU=71C
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  300/459 lat=1.03s GPU=73C
+  [termico] GPU 74 C >= 72 C; pausando ate 62 C
+  [termico] retomando (53 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (53 C, pausa 5s)
+  350/459 lat=0.73s GPU=71C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (53 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  400/459 lat=1.26s GPU=71C
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (53 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  450/459 lat=0.89s GPU=70C
+  459/459 lat=0.74s GPU=72C
+f2_llm_llama31_8b_effnet: invalidas 0
+=== llm llama31_8b effnet fold 3 (2026-11-22 11:25:55)
+f3_llm_llama31_8b_effnet: 460 casos, 460 pendentes
+  50/460 lat=0.92s GPU=72C
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  100/460 lat=1.08s GPU=70C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  150/460 lat=1.12s GPU=68C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  200/460 lat=0.75s GPU=68C
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  250/460 lat=0.67s GPU=71C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (53 C, pausa 5s)
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (53 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  300/460 lat=0.86s GPU=70C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  350/460 lat=0.95s GPU=70C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  400/460 lat=0.93s GPU=74C
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  [termico] GPU 74 C >= 72 C; pausando ate 62 C
+  [termico] retomando (53 C, pausa 5s)
+  450/460 lat=1.06s GPU=69C
+  460/460 lat=1.01s GPU=72C
+f3_llm_llama31_8b_effnet: invalidas 0
+=== llm llama31_8b effnet fold 4 (2026-11-22 11:39:18)
+f4_llm_llama31_8b_effnet: 459 casos, 459 pendentes
+  50/459 lat=1.11s GPU=73C
+  [termico] GPU 74 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  100/459 lat=0.97s GPU=74C
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  150/459 lat=0.93s GPU=71C
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  200/459 lat=1.29s GPU=72C
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (53 C, pausa 5s)
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  250/459 lat=1.28s GPU=73C
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (53 C, pausa 5s)
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  300/459 lat=0.98s GPU=73C
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  [termico] GPU 74 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  350/459 lat=0.93s GPU=71C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  400/459 lat=1.08s GPU=69C
+  [termico] GPU 74 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  450/459 lat=0.70s GPU=71C
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  459/459 lat=1.21s GPU=67C
+f4_llm_llama31_8b_effnet: invalidas 0
+# Etapa D: validacao cruzada por paciente (5 particoes; 2.298 imagens fora da amostra)
+
+| Metodo | Macro-F1 agregado [IC 95%] | Macro-F1 por particao (media ± dp) | Acur. balanc. | F1 SCC | F1 MEL | Invalidas |
+|---|---:|---:|---:|---:|---:|---:|
+| E4 produto + ConvNeXt | 0.704 [0.673; 0.731] | 0.706 ± 0.012 | 0.724 | 0.42 | 0.58 | 0 |
+| E4 media + ConvNeXt | 0.700 [0.670; 0.726] | 0.698 ± 0.019 | 0.711 | 0.40 | 0.64 | 0 |
+| E5 Gemma 2 9B + ConvNeXt | 0.693 [0.662; 0.719] | 0.690 ± 0.033 | 0.697 | 0.40 | 0.62 | 0 |
+| E4 produto + EfficientNet | 0.692 [0.662; 0.720] | 0.690 ± 0.017 | 0.701 | 0.33 | 0.64 | 0 |
+| E4 media + EfficientNet | 0.674 [0.643; 0.702] | 0.673 ± 0.015 | 0.685 | 0.33 | 0.60 | 0 |
+| E4 ponderada + ConvNeXt | 0.669 [0.637; 0.697] | 0.666 ± 0.042 | 0.682 | 0.39 | 0.56 | 0 |
+| E4 ponderada + EfficientNet | 0.666 [0.635; 0.694] | 0.664 ± 0.030 | 0.677 | 0.30 | 0.63 | 0 |
+| E5 Llama 3.1 8B + EfficientNet | 0.637 [0.605; 0.667] | 0.638 ± 0.025 | 0.654 | 0.27 | 0.53 | 0 |
+| Visual ConvNeXt-Tiny (FT) | 0.633 [0.602; 0.661] | 0.633 ± 0.044 | 0.656 | 0.34 | 0.49 | 0 |
+| Visual EfficientNet-B0 (FT) | 0.594 [0.561; 0.624] | 0.591 ± 0.028 | 0.612 | 0.27 | 0.48 | 0 |
+| E1 Clinico (RF) | 0.573 [0.541; 0.602] | 0.571 ± 0.015 | 0.616 | 0.27 | 0.43 | 0 |
+
+## Diferencas pareadas (agregado, bootstrap por paciente)
+
+| comparacao                                                   |    dif | ic95             |   P(dif<=0) |
+|:-------------------------------------------------------------|-------:|:-----------------|------------:|
+| E4 ponderada + EfficientNet - Visual EfficientNet-B0 (FT)    |  0.072 | [0.049; 0.097]   |       0.000 |
+| E4 ponderada + EfficientNet - E1 Clinico (RF)                |  0.093 | [0.065; 0.121]   |       0.000 |
+| E4 produto + ConvNeXt - Visual ConvNeXt-Tiny (FT)            |  0.071 | [0.047; 0.093]   |       0.000 |
+| E4 produto + ConvNeXt - E1 Clinico (RF)                      |  0.131 | [0.101; 0.162]   |       0.000 |
+| E5 Llama 3.1 8B + EfficientNet - Visual EfficientNet-B0 (FT) |  0.043 | [0.028; 0.058]   |       0.000 |
+| E5 Llama 3.1 8B + EfficientNet - E4 ponderada + EfficientNet | -0.029 | [-0.051; -0.008] |       0.997 |
+| E5 Gemma 2 9B + ConvNeXt - Visual ConvNeXt-Tiny (FT)         |  0.059 | [0.040; 0.080]   |       0.000 |
+| E5 Gemma 2 9B + ConvNeXt - E4 produto + ConvNeXt             | -0.011 | [-0.029; 0.006]  |       0.893 |
+| Visual ConvNeXt-Tiny (FT) - Visual EfficientNet-B0 (FT)      |  0.039 | [0.006; 0.072]   |       0.014 |
+D CONCLUIDO

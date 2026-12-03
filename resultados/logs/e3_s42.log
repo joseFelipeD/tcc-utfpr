@@ -1,0 +1,35 @@
+ep 01 f1 perda=1.7974 val macroF1=0.435 bacc=0.449 AUROC=0.800 (9.1s) *
+ep 02 f1 perda=1.6100 val macroF1=0.446 bacc=0.484 AUROC=0.811 (8.5s) *
+ep 03 f2 perda=1.4699 val macroF1=0.521 bacc=0.564 AUROC=0.853 (10.2s) *
+ep 04 f2 perda=1.2532 val macroF1=0.570 bacc=0.612 AUROC=0.878 (10.8s) *
+ep 05 f2 perda=1.1417 val macroF1=0.585 bacc=0.610 AUROC=0.872 (9.9s) *
+ep 06 f2 perda=1.0697 val macroF1=0.590 bacc=0.621 AUROC=0.874 (10.2s) *
+ep 07 f2 perda=1.0027 val macroF1=0.557 bacc=0.600 AUROC=0.883 (10.7s)
+ep 08 f2 perda=0.9403 val macroF1=0.583 bacc=0.608 AUROC=0.879 (9.1s)
+ep 09 f2 perda=0.9209 val macroF1=0.584 bacc=0.610 AUROC=0.871 (8.8s)
+ep 10 f2 perda=0.8774 val macroF1=0.564 bacc=0.581 AUROC=0.869 (8.9s)
+ep 11 f2 perda=0.8227 val macroF1=0.566 bacc=0.580 AUROC=0.857 (8.7s)
+ep 12 f2 perda=0.8028 val macroF1=0.577 bacc=0.602 AUROC=0.883 (9.2s)
+ep 13 f2 perda=0.8159 val macroF1=0.612 bacc=0.615 AUROC=0.867 (9.0s) *
+ep 14 f2 perda=0.7565 val macroF1=0.602 bacc=0.612 AUROC=0.889 (9.2s)
+ep 15 f2 perda=0.7274 val macroF1=0.633 bacc=0.631 AUROC=0.884 (8.8s) *
+ep 16 f2 perda=0.7478 val macroF1=0.632 bacc=0.631 AUROC=0.877 (9.1s)
+ep 17 f2 perda=0.6947 val macroF1=0.609 bacc=0.621 AUROC=0.886 (9.0s)
+ep 18 f2 perda=0.6905 val macroF1=0.622 bacc=0.628 AUROC=0.886 (9.6s)
+ep 19 f2 perda=0.6737 val macroF1=0.616 bacc=0.614 AUROC=0.886 (9.0s)
+ep 20 f2 perda=0.6476 val macroF1=0.595 bacc=0.599 AUROC=0.886 (9.3s)
+ep 21 f2 perda=0.6510 val macroF1=0.642 bacc=0.651 AUROC=0.882 (9.0s) *
+ep 22 f2 perda=0.6379 val macroF1=0.655 bacc=0.663 AUROC=0.873 (9.1s) *
+ep 23 f2 perda=0.6309 val macroF1=0.646 bacc=0.654 AUROC=0.881 (9.3s)
+ep 24 f2 perda=0.6322 val macroF1=0.646 bacc=0.647 AUROC=0.878 (8.9s)
+ep 25 f2 perda=0.6249 val macroF1=0.624 bacc=0.622 AUROC=0.878 (8.9s)
+ep 26 f2 perda=0.6437 val macroF1=0.626 bacc=0.629 AUROC=0.880 (9.5s)
+ep 27 f2 perda=0.6063 val macroF1=0.605 bacc=0.612 AUROC=0.881 (10.2s)
+ep 28 f2 perda=0.6217 val macroF1=0.639 bacc=0.639 AUROC=0.879 (9.6s)
+ep 29 f2 perda=0.6045 val macroF1=0.635 bacc=0.638 AUROC=0.883 (9.4s)
+ep 30 f2 perda=0.6164 val macroF1=0.639 bacc=0.632 AUROC=0.879 (9.7s)
+Early stopping na epoca 30 (melhor: 22)
+
+Treino 291s, melhor epoca 22, pico GPU treino 1459 MiB, latencia lote1 14.96 ms
+VAL imagem: acc=0.708 bacc=0.663 macroF1=0.655 AUROC=0.873 | F1/classe: ACK=0.76 BCC=0.75 MEL=0.57 NEV=0.80 SCC=0.29 SEK=0.76
+VAL lesao : acc=0.721 bacc=0.667 macroF1=0.658 AUROC=0.872 | F1/classe: ACK=0.77 BCC=0.76 MEL=0.55 NEV=0.84 SCC=0.30 SEK=0.73

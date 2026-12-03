@@ -1,0 +1,13 @@
+Treino: 1640 imagens / 1340 lesoes
+
+[base] melhores parametros (val macro-F1=0.624): {'n_estimators': 500, 'max_depth': 8, 'min_samples_leaf': 1, 'max_features': 'sqrt', 'class_weight': 'balanced_subsample'}
+  treino 1.10s | inferencia 0.269 ms/img
+  VAL imagem: acc=0.696 bacc=0.657 macroF1=0.624 AUROC=0.885 | F1/classe: ACK=0.78 BCC=0.77 MEL=0.71 NEV=0.86 SCC=0.17 SEK=0.46
+  VAL lesao : acc=0.702 bacc=0.641 macroF1=0.611 AUROC=0.892 | F1/classe: ACK=0.80 BCC=0.78 MEL=0.62 NEV=0.84 SCC=0.21 SEK=0.43
+  top-8 importancias: num__age=0.232, cat__itch_False=0.070, cat__changed_False=0.069, cat__itch_True=0.068, cat__grew_False=0.056, cat__changed_True=0.054, cat__elevation_True=0.049, cat__elevation_False=0.049
+
+[estendido] melhores parametros (val macro-F1=0.638): {'n_estimators': 500, 'max_depth': 16, 'min_samples_leaf': 3, 'max_features': 'sqrt', 'class_weight': 'balanced_subsample'}
+  treino 1.08s | inferencia 0.285 ms/img
+  VAL imagem: acc=0.745 bacc=0.636 macroF1=0.638 AUROC=0.914 | F1/classe: ACK=0.78 BCC=0.81 MEL=0.53 NEV=0.81 SCC=0.21 SEK=0.69
+  VAL lesao : acc=0.739 bacc=0.625 macroF1=0.618 AUROC=0.917 | F1/classe: ACK=0.78 BCC=0.81 MEL=0.50 NEV=0.79 SCC=0.21 SEK=0.62
+  top-8 importancias: num__age=0.133, cat__itch_True=0.059, cat__itch_False=0.058, num__diameter_1=0.042, cat__elevation_False=0.042, cat__elevation_True=0.038, num__diameter_2=0.038, cat__grew_False=0.027

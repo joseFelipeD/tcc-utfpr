@@ -1,0 +1,38 @@
+             id  principal  acuracia  acuracia_balanceada  macro_f1  ic_inf  ic_sup  auroc_macro
+             E1       True     0.635                0.579     0.565   0.454   0.642        0.889
+            E1b       True     0.705                0.597     0.618   0.488   0.693        0.924
+             E2       True     0.644                0.529     0.525   0.449   0.607        0.874
+             E3       True     0.708                0.641     0.642   0.533   0.719        0.896
+             E6       True     0.790                0.726     0.689   0.597   0.756        0.927
+    E4-media-e2      False     0.729                0.633     0.644   0.544   0.720        0.923
+E4-ponderada-e2      False     0.684                0.606     0.597   0.483   0.674        0.908
+  E4-produto-e2       True     0.742                0.622     0.638   0.535   0.716        0.928
+    E4-media-e3      False     0.799                0.715     0.724   0.605   0.801        0.937
+E4-ponderada-e3       True     0.787                0.718     0.707   0.612   0.775        0.936
+  E4-produto-e3      False     0.809                0.738     0.727   0.632   0.797        0.937
+E5-P1_direto_e2       True     0.711                0.599     0.593   0.503   0.681          NaN
+E5-P1_direto_e3       True     0.754                0.656     0.671   0.542   0.746          NaN
+  E5-MoMA_M1_e3      False     0.693                0.690     0.626   0.530   0.692          NaN
+  E5-MoMA_M2_e3       True     0.711                0.648     0.627   0.528   0.700          NaN
+
+                       comparacao  dif_macro_f1  ic95_inf  ic95_sup  p_bootstrap_dif<=0
+             E5-P1_direto_e2 - E1         0.029    -0.059     0.120               0.260
+             E5-P1_direto_e2 - E2         0.068     0.012     0.139               0.006
+             E5-P1_direto_e2 - E6        -0.096    -0.191     0.019               0.954
+  E5-P1_direto_e2 - E4-produto-e2        -0.045    -0.106     0.015               0.923
+             E5-P1_direto_e3 - E1         0.106     0.032     0.184               0.001
+             E5-P1_direto_e3 - E3         0.028    -0.012     0.075               0.085
+             E5-P1_direto_e3 - E6        -0.019    -0.129     0.080               0.639
+E5-P1_direto_e3 - E4-ponderada-e3        -0.037    -0.118     0.038               0.847
+               E5-MoMA_M2_e3 - E1         0.063    -0.003     0.130               0.030
+               E5-MoMA_M2_e3 - E3        -0.015    -0.066     0.032               0.702
+               E5-MoMA_M2_e3 - E6        -0.062    -0.146     0.014               0.938
+  E5-MoMA_M2_e3 - E4-ponderada-e3        -0.080    -0.148    -0.016               0.995
+  E5-MoMA_M2_e3 - E5-P1_direto_e3        -0.043    -0.108     0.010               0.938
+               E4-produto-e2 - E1         0.074     0.013     0.145               0.007
+               E4-produto-e2 - E2         0.113     0.030     0.194               0.003
+               E4-produto-e2 - E6        -0.051    -0.139     0.050               0.859
+             E4-ponderada-e3 - E1         0.143     0.077     0.214               0.000
+             E4-ponderada-e3 - E3         0.065     0.001     0.139               0.024
+             E4-ponderada-e3 - E6         0.018    -0.043     0.080               0.275
+                          E3 - E2         0.117     0.016     0.205               0.008

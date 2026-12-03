@@ -1,0 +1,268 @@
+{
+  "experimento": "E3",
+  "semente": 123,
+  "configuracao": {
+    "lote": 32,
+    "epocas_aquecimento": 2,
+    "epocas_max": 40,
+    "paciencia": 8,
+    "lr_cabeca": 0.001,
+    "lr_backbone": 0.0001,
+    "weight_decay": 0.0001,
+    "dropout": 0.3,
+    "suavizacao_rotulos": 0.05,
+    "amp": true
+  },
+  "pesos_classe": {
+    "ACK": 0.5246,
+    "BCC": 0.4533,
+    "MEL": 7.3874,
+    "NEV": 1.5709,
+    "SCC": 1.9951,
+    "SEK": 1.627
+  },
+  "melhor_epoca": 17,
+  "epocas_executadas": 25,
+  "tempo_treino_total_s": 254.03602970000065,
+  "tempo_medio_epoca_s": 9.809350912000081,
+  "memoria_gpu_pico_mib_treino": 1459.27587890625,
+  "memoria_gpu_pico_mib_inferencia": 454.810546875,
+  "tempo_inferencia_por_imagem_ms_lote64": 0.7073060790315079,
+  "latencia_inferencia_ms_lote1": 15.242470000011963,
+  "n_parametros": 4015234,
+  "termico": {
+    "temp_max_gpu_c": 57,
+    "n_pausas_termicas": 0,
+    "tempo_pausado_s": 0.0,
+    "limite_c": 72,
+    "retoma_c": 62,
+    "pausa_fixa_s": 0.0
+  },
+  "obs_tempo": "tempo_treino_total_s inclui eventuais pausas termicas (ver termico.tempo_pausado_s)",
+  "metricas_validacao": {
+    "imagem": {
+      "n": 329,
+      "acuracia": 0.729483282674772,
+      "acuracia_balanceada": 0.658671126852945,
+      "macro_f1": 0.6480441513070421,
+      "f1_ponderado": 0.7332460165163033,
+      "por_classe": {
+        "ACK": {
+          "precisao": 0.7830188679245284,
+          "revocacao": 0.7904761904761904,
+          "f1": 0.7867298578199052,
+          "suporte": 105
+        },
+        "BCC": {
+          "precisao": 0.8108108108108109,
+          "revocacao": 0.743801652892562,
+          "f1": 0.7758620689655172,
+          "suporte": 121
+        },
+        "MEL": {
+          "precisao": 0.4444444444444444,
+          "revocacao": 0.5,
+          "f1": 0.47058823529411764,
+          "suporte": 8
+        },
+        "NEV": {
+          "precisao": 0.75,
+          "revocacao": 0.8571428571428571,
+          "f1": 0.8,
+          "suporte": 35
+        },
+        "SCC": {
+          "precisao": 0.28125,
+          "revocacao": 0.3333333333333333,
+          "f1": 0.3050847457627119,
+          "suporte": 27
+        },
+        "SEK": {
+          "precisao": 0.7741935483870968,
+          "revocacao": 0.7272727272727273,
+          "f1": 0.75,
+          "suporte": 33
+        }
+      },
+      "matriz_confusao": [
+        [
+          83,
+          11,
+          0,
+          1,
+          9,
+          1
+        ],
+        [
+          10,
+          90,
+          1,
+          4,
+          14,
+          2
+        ],
+        [
+          0,
+          0,
+          4,
+          3,
+          0,
+          1
+        ],
+        [
+          2,
+          0,
+          0,
+          30,
+          0,
+          3
+        ],
+        [
+          7,
+          10,
+          1,
+          0,
+          9,
+          0
+        ],
+        [
+          4,
+          0,
+          3,
+          2,
+          0,
+          24
+        ]
+      ],
+      "auroc_macro_ovr": 0.8741041126509704,
+      "auroc_por_classe": {
+        "ACK": 0.9116496598639455,
+        "BCC": 0.9106007628734901,
+        "MEL": 0.7807632398753894,
+        "NEV": 0.9745383867832847,
+        "SCC": 0.7044395388766249,
+        "SEK": 0.9626330876330876
+      }
+    },
+    "lesao": {
+      "n": 272,
+      "acuracia": 0.7352941176470589,
+      "acuracia_balanceada": 0.6489560461955913,
+      "macro_f1": 0.6410853006397504,
+      "f1_ponderado": 0.7398680036126289,
+      "por_classe": {
+        "ACK": {
+          "precisao": 0.8172043010752689,
+          "revocacao": 0.7916666666666666,
+          "f1": 0.8042328042328042,
+          "suporte": 96
+        },
+        "BCC": {
+          "precisao": 0.7912087912087912,
+          "revocacao": 0.7659574468085106,
+          "f1": 0.7783783783783784,
+          "suporte": 94
+        },
+        "MEL": {
+          "precisao": 0.42857142857142855,
+          "revocacao": 0.5,
+          "f1": 0.46153846153846156,
+          "suporte": 6
+        },
+        "NEV": {
+          "precisao": 0.7878787878787878,
+          "revocacao": 0.896551724137931,
+          "f1": 0.8387096774193549,
+          "suporte": 29
+        },
+        "SCC": {
+          "precisao": 0.23076923076923078,
+          "revocacao": 0.2857142857142857,
+          "f1": 0.2553191489361702,
+          "suporte": 21
+        },
+        "SEK": {
+          "precisao": 0.7727272727272727,
+          "revocacao": 0.6538461538461539,
+          "f1": 0.7083333333333334,
+          "suporte": 26
+        }
+      },
+      "matriz_confusao": [
+        [
+          76,
+          10,
+          0,
+          0,
+          9,
+          1
+        ],
+        [
+          7,
+          72,
+          0,
+          3,
+          11,
+          1
+        ],
+        [
+          0,
+          0,
+          3,
+          2,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          26,
+          0,
+          2
+        ],
+        [
+          5,
+          9,
+          1,
+          0,
+          6,
+          0
+        ],
+        [
+          4,
+          0,
+          3,
+          2,
+          0,
+          17
+        ]
+      ],
+      "auroc_macro_ovr": 0.866854878531111,
+      "auroc_por_classe": {
+        "ACK": 0.9189749053030303,
+        "BCC": 0.9188979201530002,
+        "MEL": 0.7218045112781956,
+        "NEV": 0.9824038597984959,
+        "SCC": 0.7015746537658888,
+        "SEK": 0.9574734208880551
+      }
+    }
+  },
+  "ambiente": {
+    "data_hora": "2026-11-21 17:16:08",
+    "python": "3.11.3 (tags/v3.11.3:f3909b8, Apr  4 2023, 23:49:59) [MSC v.1934 64 bit (AMD64)]",
+    "plataforma": "Windows-10-10.0.26200-SP0",
+    "processador": "AMD64 Family 25 Model 33 Stepping 0, AuthenticAMD",
+    "numpy": "2.4.6",
+    "pandas": "3.1.1",
+    "sklearn": "1.9.1",
+    "torch": "2.7.1+cu126",
+    "torchvision": "0.22.1+cu126",
+    "PIL": "13.0.0",
+    "gpu": "NVIDIA GeForce RTX 3060 Ti",
+    "cuda": "12.6",
+    "cudnn": 90701,
+    "ram_total_gb": 15.9
+  }
+}

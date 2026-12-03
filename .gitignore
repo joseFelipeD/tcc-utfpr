@@ -1,0 +1,40 @@
+# Ambiente e caches
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Base PAD-UFES-20 (baixar da fonte original; ver README)
+dados/
+# Arquivos com os metadados clínicos completos da base (regenerados pelos scripts)
+resultados/metadata_validado.csv
+resultados/treino.csv
+resultados/validacao.csv
+resultados/teste.csv
+
+# Modelos treinados, pesos e LLMs (vários GB)
+modelos/
+*.gguf
+*.pt
+*.pth
+*.joblib
+*.npz
+*.safetensors
+
+# Ferramentas binárias (llama.cpp, Tectonic)
+ferramentas/
+artigo/ferramentas/
+
+# Material de apoio que não faz parte do código
+Artigo_de_TCC___Template_COENC/
+documentacao/referencias/
+
+# Arquivos intermediários do artigo
+artigo/versoes/
+artigo/overleaf/
+artigo/*.log
+artigo/*.blg
+artigo/*.aux
+artigo/*.bbl
+artigo/*.out
+artigo/*.synctex.gz

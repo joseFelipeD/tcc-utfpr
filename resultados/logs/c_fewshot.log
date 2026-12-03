@@ -1,0 +1,258 @@
+=== preparar exemplos e3 (2026-11-22 02:48:10)
+Exemplos: ['PAT_1432_1497_328.png', 'PAT_875_1670_121.png', 'PAT_270_417_728.png', 'PAT_793_1512_327.png', 'PAT_974_1842_574.png', 'PAT_1122_479_664.png']; pacientes excluidos do treino dos agentes: 6 (17 imagens)
+ep 01 f1 perda=1.8296 val macroF1=0.401
+ep 02 f1 perda=1.6082 val macroF1=0.431
+ep 03 f2 perda=1.5101 val macroF1=0.469
+ep 04 f2 perda=1.2474 val macroF1=0.529
+ep 05 f2 perda=1.1532 val macroF1=0.507
+ep 06 f2 perda=1.0792 val macroF1=0.542
+ep 07 f2 perda=0.9976 val macroF1=0.563
+ep 08 f2 perda=0.9735 val macroF1=0.545
+ep 09 f2 perda=0.9305 val macroF1=0.560
+ep 10 f2 perda=0.8998 val macroF1=0.526
+ep 11 f2 perda=0.8787 val macroF1=0.566
+ep 12 f2 perda=0.8343 val macroF1=0.531
+ep 13 f2 perda=0.8089 val macroF1=0.549
+ep 14 f2 perda=0.7652 val macroF1=0.585
+ep 15 f2 perda=0.7543 val macroF1=0.596
+ep 16 f2 perda=0.7413 val macroF1=0.603
+ep 17 f2 perda=0.7128 val macroF1=0.591
+ep 18 f2 perda=0.7101 val macroF1=0.570
+ep 19 f2 perda=0.6975 val macroF1=0.649
+ep 20 f2 perda=0.6921 val macroF1=0.607
+ep 21 f2 perda=0.6770 val macroF1=0.625
+ep 22 f2 perda=0.6574 val macroF1=0.600
+ep 23 f2 perda=0.6547 val macroF1=0.589
+ep 24 f2 perda=0.6569 val macroF1=0.567
+ep 25 f2 perda=0.6477 val macroF1=0.571
+ep 26 f2 perda=0.6484 val macroF1=0.600
+ep 27 f2 perda=0.6539 val macroF1=0.573
+Agentes dos exemplos: clinico ['ACK', 'BCC', 'MEL', 'ACK', 'SCC', 'SEK'] | visual ['ACK', 'BCC', 'SEK', 'NEV', 'ACK', 'SEK'] | verdade ['ACK', 'BCC', 'MEL', 'NEV', 'SCC', 'SEK']
+checkpoint do agente dos exemplos: v_efficientnet_b0_ft_s4242.pt
+=== preparar exemplos convnext (2026-11-22 02:53:03)
+Exemplos: ['PAT_1432_1497_328.png', 'PAT_875_1670_121.png', 'PAT_270_417_728.png', 'PAT_793_1512_327.png', 'PAT_974_1842_574.png', 'PAT_1122_479_664.png']; pacientes excluidos do treino dos agentes: 6 (17 imagens)
+ep 01 f1 perda=1.7826 val macroF1=0.425
+ep 02 f1 perda=1.4927 val macroF1=0.496
+ep 03 f2 perda=1.3368 val macroF1=0.546
+ep 04 f2 perda=1.0862 val macroF1=0.558
+ep 05 f2 perda=0.9584 val macroF1=0.619
+ep 06 f2 perda=0.8813 val macroF1=0.643
+ep 07 f2 perda=0.7655 val macroF1=0.578
+ep 08 f2 perda=0.7465 val macroF1=0.623
+ep 09 f2 perda=0.6827 val macroF1=0.640
+ep 10 f2 perda=0.6370 val macroF1=0.626
+ep 11 f2 perda=0.6237 val macroF1=0.628
+ep 12 f2 perda=0.5921 val macroF1=0.650
+ep 13 f2 perda=0.5954 val macroF1=0.615
+ep 14 f2 perda=0.5755 val macroF1=0.642
+ep 15 f2 perda=0.5583 val macroF1=0.629
+ep 16 f2 perda=0.5423 val macroF1=0.652
+ep 17 f2 perda=0.5351 val macroF1=0.633
+ep 18 f2 perda=0.5260 val macroF1=0.644
+ep 19 f2 perda=0.5208 val macroF1=0.633
+ep 20 f2 perda=0.5213 val macroF1=0.650
+ep 21 f2 perda=0.5220 val macroF1=0.651
+ep 22 f2 perda=0.5245 val macroF1=0.706
+ep 23 f2 perda=0.5161 val macroF1=0.661
+ep 24 f2 perda=0.5116 val macroF1=0.662
+ep 25 f2 perda=0.5104 val macroF1=0.643
+ep 26 f2 perda=0.5045 val macroF1=0.650
+ep 27 f2 perda=0.5000 val macroF1=0.657
+ep 28 f2 perda=0.4991 val macroF1=0.649
+ep 29 f2 perda=0.4956 val macroF1=0.649
+ep 30 f2 perda=0.4995 val macroF1=0.627
+Agentes dos exemplos: clinico ['ACK', 'BCC', 'MEL', 'ACK', 'SCC', 'SEK'] | visual ['ACK', 'BCC', 'MEL', 'NEV', 'ACK', 'SEK'] | verdade ['ACK', 'BCC', 'MEL', 'NEV', 'SCC', 'SEK']
+checkpoint do agente dos exemplos: v_convnext_tiny_ft_s4242.pt
+=== teste rapido gemma few-shot (2026-11-22 02:59:15)
+e5_gemma2_9b_P1_direto_e3_fs6_lim3 [validacao]: 3 casos, 3 pendentes
+Servidor pronto em 7s; VRAM do LLM ~ 6337.79296875 MiB
+  3/3 lat=0.86s GPU=54C
+VAL imagem: acc=1.000 bacc=1.000 macroF1=0.167 | F1/classe: ACK=0.00 BCC=1.00 MEL=0.00 NEV=0.00 SCC=0.00 SEK=0.00
+Invalidas: 0; latencia media 1.1973689333341706
+Distribuicao das predicoes: {'BCC': 3}
+=== gemma2_9b e3 fewshot validacao (2026-11-22 03:00:07)
+e5_gemma2_9b_P1_direto_e3_fs6 [validacao]: 329 casos, 329 pendentes
+Servidor pronto em 4s; VRAM do LLM ~ 6424.85546875 MiB
+  25/329 lat=0.84s GPU=64C
+  50/329 lat=0.84s GPU=66C
+  75/329 lat=0.86s GPU=68C
+  100/329 lat=0.84s GPU=69C
+  125/329 lat=0.87s GPU=64C
+  150/329 lat=0.87s GPU=67C
+  175/329 lat=0.83s GPU=64C
+  200/329 lat=0.84s GPU=68C
+  225/329 lat=0.91s GPU=69C
+  250/329 lat=0.84s GPU=68C
+  275/329 lat=0.88s GPU=68C
+  300/329 lat=0.87s GPU=68C
+  325/329 lat=0.83s GPU=66C
+  329/329 lat=0.85s GPU=64C
+VAL imagem: acc=0.799 bacc=0.721 macroF1=0.717 | F1/classe: ACK=0.84 BCC=0.85 MEL=0.62 NEV=0.89 SCC=0.40 SEK=0.70
+Invalidas: 0; latencia media 0.8589829410334805
+Distribuicao das predicoes: {'BCC': 127, 'ACK': 100, 'NEV': 44, 'SEK': 27, 'SCC': 23, 'MEL': 8}
+=== gemma2_9b convnext fewshot validacao (2026-11-22 03:08:17)
+e5_gemma2_9b_P1_direto_convnext_fs6 [validacao]: 329 casos, 329 pendentes
+Servidor pronto em 4s; VRAM do LLM ~ 6424.85546875 MiB
+  25/329 lat=0.85s GPU=64C
+  50/329 lat=0.87s GPU=66C
+  75/329 lat=0.86s GPU=68C
+  100/329 lat=0.85s GPU=69C
+  125/329 lat=0.86s GPU=66C
+  150/329 lat=0.87s GPU=69C
+  175/329 lat=0.89s GPU=68C
+  200/329 lat=0.83s GPU=69C
+  225/329 lat=0.85s GPU=68C
+  250/329 lat=0.86s GPU=67C
+  275/329 lat=0.89s GPU=63C
+  300/329 lat=0.85s GPU=68C
+  325/329 lat=0.86s GPU=68C
+  329/329 lat=0.86s GPU=68C
+VAL imagem: acc=0.812 bacc=0.710 macroF1=0.705 | F1/classe: ACK=0.84 BCC=0.88 MEL=0.42 NEV=0.89 SCC=0.48 SEK=0.72
+Invalidas: 0; latencia media 0.8600247066872181
+Distribuicao das predicoes: {'BCC': 127, 'ACK': 104, 'NEV': 37, 'SEK': 31, 'SCC': 19, 'MEL': 11}
+=== qwen25_7b e3 fewshot validacao (2026-11-22 03:16:26)
+e5_qwen25_7b_P1_direto_e3_fs6 [validacao]: 329 casos, 329 pendentes
+Servidor pronto em 5s; VRAM do LLM ~ 4678.85546875 MiB
+  25/329 lat=0.44s GPU=64C
+  50/329 lat=0.43s GPU=66C
+  75/329 lat=0.48s GPU=68C
+  100/329 lat=0.44s GPU=58C
+  125/329 lat=0.53s GPU=68C
+  150/329 lat=0.43s GPU=69C
+  175/329 lat=0.50s GPU=66C
+  200/329 lat=0.54s GPU=69C
+  225/329 lat=0.43s GPU=68C
+  250/329 lat=0.42s GPU=62C
+  275/329 lat=0.44s GPU=59C
+  300/329 lat=0.50s GPU=69C
+  325/329 lat=0.50s GPU=59C
+  329/329 lat=0.44s GPU=59C
+VAL imagem: acc=0.790 bacc=0.719 macroF1=0.725 | F1/classe: ACK=0.82 BCC=0.85 MEL=0.71 NEV=0.87 SCC=0.36 SEK=0.74
+Invalidas: 0; latencia media 0.46902328875418475
+Distribuicao das predicoes: {'BCC': 127, 'ACK': 98, 'NEV': 43, 'SEK': 32, 'SCC': 23, 'MEL': 6}
+=== qwen25_7b convnext fewshot validacao (2026-11-22 03:22:27)
+e5_qwen25_7b_P1_direto_convnext_fs6 [validacao]: 329 casos, 329 pendentes
+Servidor pronto em 4s; VRAM do LLM ~ 4678.85546875 MiB
+  25/329 lat=0.43s GPU=62C
+  50/329 lat=0.44s GPU=67C
+  75/329 lat=0.55s GPU=68C
+  100/329 lat=0.43s GPU=66C
+  125/329 lat=0.43s GPU=69C
+  150/329 lat=0.44s GPU=59C
+  175/329 lat=0.44s GPU=67C
+  200/329 lat=0.43s GPU=59C
+  225/329 lat=0.44s GPU=68C
+  250/329 lat=0.42s GPU=68C
+  275/329 lat=0.43s GPU=67C
+  300/329 lat=0.49s GPU=60C
+  325/329 lat=0.44s GPU=64C
+  329/329 lat=0.47s GPU=68C
+VAL imagem: acc=0.793 bacc=0.675 macroF1=0.681 | F1/classe: ACK=0.83 BCC=0.87 MEL=0.40 NEV=0.83 SCC=0.48 SEK=0.68
+Invalidas: 0; latencia media 0.45997496565371665
+Distribuicao das predicoes: {'BCC': 126, 'ACK': 105, 'NEV': 37, 'SEK': 35, 'SCC': 19, 'MEL': 7}
+=== llama31_8b e3 fewshot validacao (2026-11-22 03:28:24)
+e5_llm_P1_direto_e3_fs6 [validacao]: 329 casos, 329 pendentes
+Servidor pronto em 6s; VRAM do LLM ~ 5178.85546875 MiB
+  25/329 lat=0.46s GPU=55C
+  50/329 lat=0.52s GPU=63C
+  75/329 lat=0.46s GPU=68C
+  100/329 lat=0.46s GPU=62C
+  125/329 lat=0.46s GPU=59C
+  150/329 lat=0.46s GPU=59C
+  175/329 lat=0.46s GPU=68C
+  200/329 lat=0.46s GPU=65C
+  225/329 lat=0.46s GPU=59C
+  250/329 lat=0.45s GPU=69C
+  275/329 lat=0.46s GPU=59C
+  300/329 lat=0.45s GPU=59C
+  325/329 lat=0.44s GPU=67C
+  329/329 lat=0.46s GPU=69C
+VAL imagem: acc=0.778 bacc=0.751 macroF1=0.718 | F1/classe: ACK=0.83 BCC=0.82 MEL=0.67 NEV=0.91 SCC=0.34 SEK=0.75
+Invalidas: 0; latencia media 0.4729800753799298
+Distribuicao das predicoes: {'BCC': 117, 'ACK': 101, 'NEV': 40, 'SCC': 32, 'SEK': 26, 'MEL': 13}
+=== llama31_8b convnext fewshot validacao (2026-11-22 03:34:28)
+e5_llm_P1_direto_convnext_fs6 [validacao]: 329 casos, 329 pendentes
+Servidor pronto em 4s; VRAM do LLM ~ 5178.85546875 MiB
+  25/329 lat=0.46s GPU=64C
+  50/329 lat=0.46s GPU=61C
+  75/329 lat=0.58s GPU=69C
+  100/329 lat=0.46s GPU=66C
+  125/329 lat=0.47s GPU=59C
+  150/329 lat=0.52s GPU=68C
+  175/329 lat=0.46s GPU=66C
+  200/329 lat=0.46s GPU=69C
+  225/329 lat=0.46s GPU=66C
+  250/329 lat=0.44s GPU=68C
+  275/329 lat=0.47s GPU=69C
+  300/329 lat=0.44s GPU=66C
+  325/329 lat=0.45s GPU=68C
+  329/329 lat=0.46s GPU=59C
+VAL imagem: acc=0.784 bacc=0.705 macroF1=0.695 | F1/classe: ACK=0.80 BCC=0.85 MEL=0.45 NEV=0.86 SCC=0.47 SEK=0.75
+Invalidas: 0; latencia media 0.46926057902720736
+Distribuicao das predicoes: {'BCC': 134, 'ACK': 100, 'NEV': 35, 'SEK': 26, 'SCC': 20, 'MEL': 14}
+DECISAO gemma2_9b e3: zero-shot 0.740 x few-shot 0.717 -> nao vai ao teste
+DECISAO gemma2_9b convnext: zero-shot 0.756 x few-shot 0.705 -> nao vai ao teste
+DECISAO qwen25_7b e3: zero-shot 0.723 x few-shot 0.725 -> TESTE
+DECISAO qwen25_7b convnext: zero-shot 0.729 x few-shot 0.681 -> nao vai ao teste
+DECISAO llama31_8b e3: zero-shot 0.689 x few-shot 0.718 -> TESTE
+DECISAO llama31_8b convnext: zero-shot 0.712 x few-shot 0.695 -> nao vai ao teste
+=== qwen25_7b e3 fewshot teste (2026-11-22 03:40:29)
+usage: e5_llm_integradora.py [-h]
+                             [--visual {e2,e3,resnet50,convnext,vitb16,dinov2}]
+                             [--prompt {P1_direto,P2_raciocinio}]
+                             [--desempenho] [--divisao {validacao,teste}]
+                             [--limite LIMITE] [--sem-gramatica]
+                             [--llm {llama31_8b,qwen25_7b,llama32_3b,gemma2_9b}]
+                             [--pausa PAUSA] [--fewshot]
+e5_llm_integradora.py: error: argument --visual: invalid choice: 'e3\r' (choose from 'e2', 'e3', 'resnet50', 'convnext', 'vitb16', 'dinov2')
+FALHA: qwen25_7b e3 fewshot teste
+=== llama31_8b e3 fewshot teste (2026-11-22 03:41:02)
+usage: e5_llm_integradora.py [-h]
+                             [--visual {e2,e3,resnet50,convnext,vitb16,dinov2}]
+                             [--prompt {P1_direto,P2_raciocinio}]
+                             [--desempenho] [--divisao {validacao,teste}]
+                             [--limite LIMITE] [--sem-gramatica]
+                             [--llm {llama31_8b,qwen25_7b,llama32_3b,gemma2_9b}]
+                             [--pausa PAUSA] [--fewshot]
+e5_llm_integradora.py: error: argument --visual: invalid choice: 'e3\r' (choose from 'e2', 'e3', 'resnet50', 'convnext', 'vitb16', 'dinov2')
+FALHA: llama31_8b e3 fewshot teste
+C CONCLUIDO
+=== qwen25_7b e3 fewshot teste (reexecucao apos falha de CRLF) (2026-11-22 03:41:48)
+e5_qwen25_7b_P1_direto_e3_fs6 [teste]: 329 casos, 329 pendentes
+Servidor pronto em 5s; VRAM do LLM ~ 4678.85546875 MiB
+  25/329 lat=0.43s GPU=57C
+  50/329 lat=0.42s GPU=66C
+  75/329 lat=0.51s GPU=67C
+  100/329 lat=0.50s GPU=68C
+  125/329 lat=0.55s GPU=69C
+  150/329 lat=0.43s GPU=65C
+  175/329 lat=0.43s GPU=59C
+  200/329 lat=0.43s GPU=68C
+  225/329 lat=0.56s GPU=68C
+  250/329 lat=0.44s GPU=67C
+  275/329 lat=0.51s GPU=59C
+  300/329 lat=0.46s GPU=68C
+  325/329 lat=0.42s GPU=67C
+  329/329 lat=0.50s GPU=69C
+Invalidas: 0; latencia media 0.4721164407295829
+Distribuicao das predicoes: {'BCC': 128, 'ACK': 98, 'NEV': 47, 'SEK': 32, 'SCC': 19, 'MEL': 5}
+=== llama31_8b e3 fewshot teste (reexecucao apos falha de CRLF) (2026-11-22 03:47:50)
+e5_llm_P1_direto_e3_fs6 [teste]: 329 casos, 329 pendentes
+Servidor pronto em 6s; VRAM do LLM ~ 5178.85546875 MiB
+  25/329 lat=0.46s GPU=64C
+  50/329 lat=0.45s GPU=66C
+  75/329 lat=0.46s GPU=58C
+  100/329 lat=0.55s GPU=69C
+  125/329 lat=0.52s GPU=67C
+  150/329 lat=0.46s GPU=67C
+  175/329 lat=0.46s GPU=68C
+  200/329 lat=0.48s GPU=68C
+  225/329 lat=0.55s GPU=69C
+  250/329 lat=0.46s GPU=59C
+  275/329 lat=0.50s GPU=63C
+  300/329 lat=0.45s GPU=66C
+  325/329 lat=0.44s GPU=69C
+  329/329 lat=0.47s GPU=64C
+Invalidas: 0; latencia media 0.47278693221895324
+Distribuicao das predicoes: {'BCC': 132, 'ACK': 98, 'NEV': 38, 'SEK': 27, 'SCC': 22, 'MEL': 12}
+C TESTE CONCLUIDO

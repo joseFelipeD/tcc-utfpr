@@ -1,0 +1,5 @@
+=== v_resnet50_ft_s7 (19:32:47)
+ep 01 f1 perda=1.8481 val macroF1=0.416
+ep 02 f1 perda=1.6414 val macroF1=0.458
+ep 03 f2 perda=1.4588 val macroF1=0.513
+FALHA: v_resnet50_ft_s7

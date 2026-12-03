@@ -1,0 +1,13 @@
+E5 / grade                     registros= 17108 invalidas=   0 duplicados=0
+E5-MoMA preditor               registros=  1316 invalidas=   0 duplicados=0
+E8                             registros=   658 invalidas=   0 duplicados=0
+agregador (não classifica)     registros=   663 invalidas=   0 duplicados=0
+arquivado                      registros=    16 invalidas=   6 duplicados=0
+few-shot                       registros=  2632 invalidas=   0 duplicados=0
+sensibilidade                  registros= 26320 invalidas=   0 duplicados=0
+teste curto (lim)              registros=    31 invalidas=   0 duplicados=0
+validacao cruzada              registros=  4596 invalidas=   0 duplicados=0
+classificação (sem arquivados/agregador/lim): 52630 inválidas: 0
+com teste curto: 52661
+ATENCAO ('arquivado', 'llm_brutos/arquivo_moma_prompt_v1_truncado/e5_moma_agregador_e3_lim5_validacao.jsonl', 5, 5, 0)
+ATENCAO ('arquivado', 'llm_brutos/arquivo_moma_prompt_v1_truncado/e5_moma_agregador_e3_validacao.jsonl', 1, 1, 0)

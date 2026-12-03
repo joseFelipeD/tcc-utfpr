@@ -1,0 +1,4 @@
+img_id,patient_id,lesao_id,y_true,pred,confianca,erro,justificativa
+PAT_636_1204_521.png,PAT_636,PAT_636_1204,BCC,BCC,0.9,,Reference case with confirmed diagnosis.
+PAT_741_1401_619.png,PAT_741,PAT_741_1401,BCC,BCC,0.9,,Reference case with confirmed diagnosis.
+PAT_79_120_532.png,PAT_79,PAT_79_120,BCC,BCC,0.9,,Reference case with confirmed diagnosis.

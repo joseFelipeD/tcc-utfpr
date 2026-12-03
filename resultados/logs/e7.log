@@ -1,0 +1,539 @@
+=== --backbone resnet50 --estrategia congelado (2026-11-21 19:22:52)
+[v_resnet50_congelado] C=0.0003 VAL: acc=0.590 bacc=0.491 macroF1=0.490 AUROC=0.845 | F1/classe: ACK=0.64 BCC=0.65 MEL=0.24 NEV=0.72 SCC=0.18 SEK=0.52
+=== --backbone convnext_tiny --estrategia congelado (2026-11-21 19:23:37)
+[v_convnext_tiny_congelado] C=0.003 VAL: acc=0.635 bacc=0.584 macroF1=0.561 AUROC=0.887 | F1/classe: ACK=0.69 BCC=0.69 MEL=0.35 NEV=0.76 SCC=0.27 SEK=0.59
+=== --backbone vit_b_16 --estrategia congelado (2026-11-21 19:24:19)
+[v_vit_b_16_congelado] C=0.003 VAL: acc=0.632 bacc=0.558 macroF1=0.544 AUROC=0.872 | F1/classe: ACK=0.73 BCC=0.65 MEL=0.25 NEV=0.74 SCC=0.24 SEK=0.66
+=== --backbone dinov2_vits14 --estrategia congelado (2026-11-21 19:25:05)
+[v_dinov2_vits14_congelado] C=0.03 VAL: acc=0.641 bacc=0.594 macroF1=0.582 AUROC=0.852 | F1/classe: ACK=0.71 BCC=0.65 MEL=0.33 NEV=0.83 SCC=0.24 SEK=0.73
+=== --backbone resnet50 --estrategia ft --semente 42 (2026-11-21 19:25:48)
+ep 01 f1 perda=1.8106 val macroF1=0.362 (8.6s) *
+ep 02 f1 perda=1.5964 val macroF1=0.439 (8.1s) *
+ep 03 f2 perda=1.4525 val macroF1=0.511 (10.2s) *
+ep 04 f2 perda=1.1917 val macroF1=0.524 (10.0s) *
+ep 05 f2 perda=1.0789 val macroF1=0.511 (9.9s)
+ep 06 f2 perda=0.9993 val macroF1=0.560 (10.0s) *
+ep 07 f2 perda=0.8979 val macroF1=0.590 (9.8s) *
+ep 08 f2 perda=0.8536 val macroF1=0.541 (9.9s)
+ep 09 f2 perda=0.7855 val macroF1=0.556 (9.9s)
+ep 10 f2 perda=0.7662 val macroF1=0.563 (10.1s)
+ep 11 f2 perda=0.7313 val macroF1=0.559 (10.0s)
+ep 12 f2 perda=0.7107 val macroF1=0.593 (10.3s) *
+ep 13 f2 perda=0.6626 val macroF1=0.551 (10.4s)
+ep 14 f2 perda=0.6707 val macroF1=0.590 (9.9s)
+ep 15 f2 perda=0.6215 val macroF1=0.630 (9.8s) *
+ep 16 f2 perda=0.6129 val macroF1=0.562 (9.9s)
+ep 17 f2 perda=0.5894 val macroF1=0.578 (10.2s)
+ep 18 f2 perda=0.5975 val macroF1=0.606 (9.8s)
+ep 19 f2 perda=0.5651 val macroF1=0.638 (10.0s) *
+ep 20 f2 perda=0.5659 val macroF1=0.608 (10.1s)
+ep 21 f2 perda=0.5537 val macroF1=0.575 (9.9s)
+ep 22 f2 perda=0.5418 val macroF1=0.618 (10.1s)
+ep 23 f2 perda=0.5433 val macroF1=0.604 (9.9s)
+ep 24 f2 perda=0.5394 val macroF1=0.622 (10.1s)
+ep 25 f2 perda=0.5260 val macroF1=0.594 (9.9s)
+ep 26 f2 perda=0.5384 val macroF1=0.595 (10.1s)
+ep 27 f2 perda=0.5252 val macroF1=0.608 (10.2s)
+Early stopping na epoca 27 (melhor: 19)
+[v_resnet50_ft_s42] treino 279s melhor ep 19 pico 1720 MiB | VAL: acc=0.723 bacc=0.629 macroF1=0.638 AUROC=0.850 | F1/classe: ACK=0.75 BCC=0.80 MEL=0.57 NEV=0.73 SCC=0.27 SEK=0.72
+=== --backbone convnext_tiny --estrategia ft --semente 42 (2026-11-21 19:31:05)
+ep 01 f1 perda=1.7513 val macroF1=0.431
+ep 02 f1 perda=1.4861 val macroF1=0.494
+ep 03 f2 perda=1.3473 val macroF1=0.479
+ep 04 f2 perda=1.0918 val macroF1=0.620
+ep 05 f2 perda=0.9794 val macroF1=0.607
+ep 06 f2 perda=0.8766 val macroF1=0.608
+ep 07 f2 perda=0.7801 val macroF1=0.658
+ep 08 f2 perda=0.7213 val macroF1=0.637
+ep 09 f2 perda=0.7135 val macroF1=0.666
+ep 10 f2 perda=0.6485 val macroF1=0.632
+ep 11 f2 perda=0.5979 val macroF1=0.650
+ep 12 f2 perda=0.5867 val macroF1=0.639
+ep 13 f2 perda=0.5771 val macroF1=0.625
+ep 14 f2 perda=0.5568 val macroF1=0.634
+ep 15 f2 perda=0.5374 val macroF1=0.677
+ep 16 f2 perda=0.5459 val macroF1=0.670
+ep 17 f2 perda=0.5275 val macroF1=0.630
+ep 18 f2 perda=0.5220 val macroF1=0.670
+ep 19 f2 perda=0.5105 val macroF1=0.676
+ep 20 f2 perda=0.5051 val macroF1=0.676
+ep 21 f2 perda=0.5069 val macroF1=0.624
+ep 22 f2 perda=0.5018 val macroF1=0.634
+ep 23 f2 perda=0.5049 val macroF1=0.657
+[v_convnext_tiny_ft_s42] VAL imagem: acc=0.772 bacc=0.668 macroF1=0.677 AUROC=0.878 | F1/classe: ACK=0.78 BCC=0.83 MEL=0.40 NEV=0.86 SCC=0.45 SEK=0.74
+=== --backbone vit_b_16 --estrategia ft --semente 42 (2026-11-21 19:36:31)
+ep 01 f1 perda=1.7314 val macroF1=0.471
+ep 02 f1 perda=1.4331 val macroF1=0.505
+ep 03 f2 perda=1.3267 val macroF1=0.508
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (53 C, pausa 5s)
+ep 04 f2 perda=1.0816 val macroF1=0.568
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+ep 05 f2 perda=0.9852 val macroF1=0.565
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+ep 06 f2 perda=0.9203 val macroF1=0.591
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+ep 07 f2 perda=0.8326 val macroF1=0.565
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+ep 08 f2 perda=0.7698 val macroF1=0.570
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+ep 09 f2 perda=0.7272 val macroF1=0.604
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+ep 10 f2 perda=0.6919 val macroF1=0.619
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+ep 11 f2 perda=0.6545 val macroF1=0.599
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+ep 12 f2 perda=0.6309 val macroF1=0.597
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+ep 13 f2 perda=0.6214 val macroF1=0.620
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (53 C, pausa 5s)
+ep 14 f2 perda=0.5879 val macroF1=0.600
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+ep 15 f2 perda=0.5704 val macroF1=0.594
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+ep 16 f2 perda=0.5612 val macroF1=0.614
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (53 C, pausa 5s)
+ep 17 f2 perda=0.5562 val macroF1=0.613
+  [termico] GPU 75 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+ep 18 f2 perda=0.5531 val macroF1=0.625
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+ep 19 f2 perda=0.5621 val macroF1=0.597
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+ep 20 f2 perda=0.5299 val macroF1=0.605
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+ep 21 f2 perda=0.5321 val macroF1=0.602
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+ep 22 f2 perda=0.5271 val macroF1=0.631
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+ep 23 f2 perda=0.5301 val macroF1=0.634
+  [termico] GPU 74 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+ep 24 f2 perda=0.5233 val macroF1=0.629
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+ep 25 f2 perda=0.5096 val macroF1=0.621
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+ep 26 f2 perda=0.5222 val macroF1=0.620
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+ep 27 f2 perda=0.5084 val macroF1=0.632
+  [termico] GPU 75 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+ep 28 f2 perda=0.5147 val macroF1=0.612
+  [termico] GPU 74 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+ep 29 f2 perda=0.5074 val macroF1=0.648
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+ep 30 f2 perda=0.5056 val macroF1=0.629
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+ep 31 f2 perda=0.5108 val macroF1=0.639
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+ep 32 f2 perda=0.5017 val macroF1=0.628
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+ep 33 f2 perda=0.5004 val macroF1=0.624
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+ep 34 f2 perda=0.5057 val macroF1=0.626
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+ep 35 f2 perda=0.5042 val macroF1=0.628
+  [termico] GPU 74 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+ep 36 f2 perda=0.5023 val macroF1=0.630
+  [termico] GPU 74 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+ep 37 f2 perda=0.5060 val macroF1=0.625
+[v_vit_b_16_ft_s42] VAL imagem: acc=0.733 bacc=0.656 macroF1=0.648 AUROC=0.855 | F1/classe: ACK=0.76 BCC=0.80 MEL=0.44 NEV=0.82 SCC=0.32 SEK=0.75
+=== --backbone dinov2_vits14 --estrategia ft --semente 42 (2026-11-21 19:53:47)
+ep 01 f1 perda=2.1511 val macroF1=0.358
+ep 02 f1 perda=1.7487 val macroF1=0.484
+ep 03 f2 perda=1.8296 val macroF1=0.323
+ep 04 f2 perda=1.4418 val macroF1=0.526
+ep 05 f2 perda=1.3165 val macroF1=0.512
+ep 06 f2 perda=1.2273 val macroF1=0.618
+ep 07 f2 perda=1.0846 val macroF1=0.563
+ep 08 f2 perda=1.0193 val macroF1=0.568
+ep 09 f2 perda=0.9893 val macroF1=0.532
+ep 10 f2 perda=0.9625 val macroF1=0.569
+ep 11 f2 perda=0.9148 val macroF1=0.572
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+ep 12 f2 perda=0.9636 val macroF1=0.605
+ep 13 f2 perda=0.8174 val macroF1=0.560
+ep 14 f2 perda=0.7754 val macroF1=0.602
+[v_dinov2_vits14_ft_s42] VAL imagem: acc=0.723 bacc=0.636 macroF1=0.618 AUROC=0.912 | F1/classe: ACK=0.79 BCC=0.78 MEL=0.50 NEV=0.70 SCC=0.26 SEK=0.69
+=== --backbone resnet50 --estrategia ft --semente 7 (2026-11-21 19:57:04)
+ep 01 f1 perda=1.8481 val macroF1=0.416
+ep 02 f1 perda=1.6414 val macroF1=0.458
+ep 03 f2 perda=1.4588 val macroF1=0.513
+ep 04 f2 perda=1.2449 val macroF1=0.525
+ep 05 f2 perda=1.0692 val macroF1=0.560
+ep 06 f2 perda=0.9936 val macroF1=0.564
+ep 07 f2 perda=0.8976 val macroF1=0.642
+ep 08 f2 perda=0.8445 val macroF1=0.558
+ep 09 f2 perda=0.7977 val macroF1=0.550
+ep 10 f2 perda=0.7427 val macroF1=0.575
+ep 11 f2 perda=0.7162 val macroF1=0.580
+ep 12 f2 perda=0.6672 val macroF1=0.567
+ep 13 f2 perda=0.6344 val macroF1=0.612
+ep 14 f2 perda=0.6348 val macroF1=0.563
+ep 15 f2 perda=0.6059 val macroF1=0.588
+[v_resnet50_ft_s7] VAL imagem: acc=0.687 bacc=0.663 macroF1=0.642 AUROC=0.887 | F1/classe: ACK=0.74 BCC=0.73 MEL=0.63 NEV=0.75 SCC=0.25 SEK=0.75
+=== --backbone convnext_tiny --estrategia ft --semente 7 (2026-11-21 20:00:32)
+ep 01 f1 perda=1.7800 val macroF1=0.423
+ep 02 f1 perda=1.5144 val macroF1=0.452
+ep 03 f2 perda=1.3212 val macroF1=0.575
+ep 04 f2 perda=1.0985 val macroF1=0.537
+ep 05 f2 perda=0.9777 val macroF1=0.621
+ep 06 f2 perda=0.8399 val macroF1=0.556
+ep 07 f2 perda=0.7920 val macroF1=0.627
+ep 08 f2 perda=0.6935 val macroF1=0.628
+ep 09 f2 perda=0.6798 val macroF1=0.613
+ep 10 f2 perda=0.6340 val macroF1=0.606
+ep 11 f2 perda=0.6076 val macroF1=0.602
+ep 12 f2 perda=0.5758 val macroF1=0.634
+ep 13 f2 perda=0.5579 val macroF1=0.647
+ep 14 f2 perda=0.5565 val macroF1=0.620
+ep 15 f2 perda=0.5425 val macroF1=0.625
+ep 16 f2 perda=0.5277 val macroF1=0.621
+ep 17 f2 perda=0.5327 val macroF1=0.657
+ep 18 f2 perda=0.5227 val macroF1=0.623
+ep 19 f2 perda=0.5179 val macroF1=0.646
+ep 20 f2 perda=0.5070 val macroF1=0.633
+ep 21 f2 perda=0.5064 val macroF1=0.666
+ep 22 f2 perda=0.5004 val macroF1=0.642
+ep 23 f2 perda=0.4970 val macroF1=0.646
+ep 24 f2 perda=0.4992 val macroF1=0.650
+ep 25 f2 perda=0.5010 val macroF1=0.676
+ep 26 f2 perda=0.5016 val macroF1=0.654
+ep 27 f2 perda=0.4903 val macroF1=0.635
+ep 28 f2 perda=0.4921 val macroF1=0.641
+ep 29 f2 perda=0.4920 val macroF1=0.636
+ep 30 f2 perda=0.4869 val macroF1=0.635
+ep 31 f2 perda=0.4841 val macroF1=0.639
+ep 32 f2 perda=0.4957 val macroF1=0.646
+ep 33 f2 perda=0.4816 val macroF1=0.648
+[v_convnext_tiny_ft_s7] VAL imagem: acc=0.772 bacc=0.669 macroF1=0.676 AUROC=0.868 | F1/classe: ACK=0.76 BCC=0.84 MEL=0.50 NEV=0.86 SCC=0.34 SEK=0.76
+=== --backbone vit_b_16 --estrategia ft --semente 7 (2026-11-21 20:07:21)
+ep 01 f1 perda=1.7694 val macroF1=0.466
+ep 02 f1 perda=1.4646 val macroF1=0.504
+ep 03 f2 perda=1.3279 val macroF1=0.619
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+ep 04 f2 perda=1.1102 val macroF1=0.583
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+ep 05 f2 perda=0.9735 val macroF1=0.581
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+ep 06 f2 perda=0.8987 val macroF1=0.507
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (55 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+ep 07 f2 perda=0.8766 val macroF1=0.608
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+ep 08 f2 perda=0.7899 val macroF1=0.618
+  [termico] GPU 75 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (55 C, pausa 5s)
+ep 09 f2 perda=0.7141 val macroF1=0.625
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+ep 10 f2 perda=0.6845 val macroF1=0.658
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+ep 11 f2 perda=0.6665 val macroF1=0.610
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+ep 12 f2 perda=0.6257 val macroF1=0.581
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+ep 13 f2 perda=0.6000 val macroF1=0.604
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+ep 14 f2 perda=0.5718 val macroF1=0.600
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (56 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+ep 15 f2 perda=0.5793 val macroF1=0.611
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+ep 16 f2 perda=0.5633 val macroF1=0.622
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+ep 17 f2 perda=0.5522 val macroF1=0.639
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+ep 18 f2 perda=0.5482 val macroF1=0.610
+[v_vit_b_16_ft_s7] VAL imagem: acc=0.711 bacc=0.671 macroF1=0.658 AUROC=0.878 | F1/classe: ACK=0.73 BCC=0.78 MEL=0.50 NEV=0.83 SCC=0.33 SEK=0.78
+=== --backbone dinov2_vits14 --estrategia ft --semente 7 (2026-11-21 20:16:01)
+ep 01 f1 perda=2.2064 val macroF1=0.449
+ep 02 f1 perda=1.6634 val macroF1=0.520
+ep 03 f2 perda=2.0267 val macroF1=0.473
+ep 04 f2 perda=1.4605 val macroF1=0.499
+ep 05 f2 perda=1.2596 val macroF1=0.616
+ep 06 f2 perda=1.2584 val macroF1=0.452
+ep 07 f2 perda=1.1093 val macroF1=0.526
+ep 08 f2 perda=1.1118 val macroF1=0.509
+ep 09 f2 perda=1.0042 val macroF1=0.616
+ep 10 f2 perda=0.9782 val macroF1=0.617
+ep 11 f2 perda=0.8647 val macroF1=0.573
+ep 12 f2 perda=0.9002 val macroF1=0.562
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+ep 13 f2 perda=0.8002 val macroF1=0.656
+ep 14 f2 perda=0.7617 val macroF1=0.635
+ep 15 f2 perda=0.7421 val macroF1=0.567
+ep 16 f2 perda=0.6859 val macroF1=0.583
+ep 17 f2 perda=0.6672 val macroF1=0.590
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (55 C, pausa 5s)
+ep 18 f2 perda=0.6372 val macroF1=0.589
+ep 19 f2 perda=0.6286 val macroF1=0.606
+ep 20 f2 perda=0.6255 val macroF1=0.562
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+ep 21 f2 perda=0.5895 val macroF1=0.596
+[v_dinov2_vits14_ft_s7] VAL imagem: acc=0.736 bacc=0.672 macroF1=0.656 AUROC=0.926 | F1/classe: ACK=0.78 BCC=0.80 MEL=0.57 NEV=0.74 SCC=0.37 SEK=0.68
+=== --backbone resnet50 --estrategia ft --semente 123 (2026-11-21 20:20:53)
+ep 01 f1 perda=1.8364 val macroF1=0.348
+ep 02 f1 perda=1.6098 val macroF1=0.479
+ep 03 f2 perda=1.4592 val macroF1=0.495
+ep 04 f2 perda=1.2018 val macroF1=0.564
+ep 05 f2 perda=1.0625 val macroF1=0.552
+ep 06 f2 perda=1.0035 val macroF1=0.579
+ep 07 f2 perda=0.9252 val macroF1=0.615
+ep 08 f2 perda=0.8617 val macroF1=0.577
+ep 09 f2 perda=0.7892 val macroF1=0.611
+ep 10 f2 perda=0.7578 val macroF1=0.587
+ep 11 f2 perda=0.7222 val macroF1=0.591
+ep 12 f2 perda=0.6944 val macroF1=0.592
+ep 13 f2 perda=0.6468 val macroF1=0.601
+ep 14 f2 perda=0.6335 val macroF1=0.601
+ep 15 f2 perda=0.6104 val macroF1=0.623
+ep 16 f2 perda=0.5986 val macroF1=0.607
+ep 17 f2 perda=0.5759 val macroF1=0.639
+ep 18 f2 perda=0.5702 val macroF1=0.630
+ep 19 f2 perda=0.5717 val macroF1=0.629
+ep 20 f2 perda=0.5629 val macroF1=0.624
+ep 21 f2 perda=0.5477 val macroF1=0.595
+ep 22 f2 perda=0.5560 val macroF1=0.653
+ep 23 f2 perda=0.5633 val macroF1=0.609
+ep 24 f2 perda=0.5390 val macroF1=0.595
+ep 25 f2 perda=0.5203 val macroF1=0.635
+ep 26 f2 perda=0.5366 val macroF1=0.632
+ep 27 f2 perda=0.5316 val macroF1=0.619
+ep 28 f2 perda=0.5234 val macroF1=0.629
+ep 29 f2 perda=0.5168 val macroF1=0.644
+ep 30 f2 perda=0.5209 val macroF1=0.624
+[v_resnet50_ft_s123] VAL imagem: acc=0.714 bacc=0.647 macroF1=0.653 AUROC=0.876 | F1/classe: ACK=0.74 BCC=0.75 MEL=0.57 NEV=0.81 SCC=0.31 SEK=0.73
+=== --backbone convnext_tiny --estrategia ft --semente 123 (2026-11-21 20:26:42)
+ep 01 f1 perda=1.7672 val macroF1=0.413
+ep 02 f1 perda=1.5090 val macroF1=0.490
+ep 03 f2 perda=1.2996 val macroF1=0.530
+ep 04 f2 perda=1.1501 val macroF1=0.564
+ep 05 f2 perda=0.9610 val macroF1=0.614
+ep 06 f2 perda=0.8389 val macroF1=0.647
+ep 07 f2 perda=0.7991 val macroF1=0.643
+ep 08 f2 perda=0.7142 val macroF1=0.660
+ep 09 f2 perda=0.6511 val macroF1=0.662
+ep 10 f2 perda=0.6213 val macroF1=0.659
+ep 11 f2 perda=0.5885 val macroF1=0.679
+ep 12 f2 perda=0.5914 val macroF1=0.635
+ep 13 f2 perda=0.5542 val macroF1=0.682
+ep 14 f2 perda=0.5387 val macroF1=0.644
+ep 15 f2 perda=0.5357 val macroF1=0.639
+ep 16 f2 perda=0.5299 val macroF1=0.674
+ep 17 f2 perda=0.5163 val macroF1=0.666
+ep 18 f2 perda=0.5296 val macroF1=0.649
+ep 19 f2 perda=0.5238 val macroF1=0.668
+ep 20 f2 perda=0.5193 val macroF1=0.675
+ep 21 f2 perda=0.5184 val macroF1=0.670
+[v_convnext_tiny_ft_s123] VAL imagem: acc=0.748 bacc=0.671 macroF1=0.682 AUROC=0.880 | F1/classe: ACK=0.76 BCC=0.80 MEL=0.57 NEV=0.83 SCC=0.37 SEK=0.76
+=== --backbone vit_b_16 --estrategia ft --semente 123 (2026-11-21 20:31:16)
+ep 01 f1 perda=1.7383 val macroF1=0.444
+ep 02 f1 perda=1.4337 val macroF1=0.489
+ep 03 f2 perda=1.2746 val macroF1=0.523
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+ep 04 f2 perda=1.1069 val macroF1=0.530
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+ep 05 f2 perda=0.9961 val macroF1=0.559
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+ep 06 f2 perda=0.9152 val macroF1=0.584
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+ep 07 f2 perda=0.8456 val macroF1=0.599
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+ep 08 f2 perda=0.7566 val macroF1=0.600
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+ep 09 f2 perda=0.6959 val macroF1=0.626
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (53 C, pausa 5s)
+ep 10 f2 perda=0.6907 val macroF1=0.625
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (53 C, pausa 5s)
+ep 11 f2 perda=0.6611 val macroF1=0.573
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (53 C, pausa 5s)
+ep 12 f2 perda=0.6458 val macroF1=0.590
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (53 C, pausa 5s)
+ep 13 f2 perda=0.5919 val macroF1=0.584
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (53 C, pausa 5s)
+ep 14 f2 perda=0.5826 val macroF1=0.568
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (53 C, pausa 5s)
+ep 15 f2 perda=0.5738 val macroF1=0.600
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (53 C, pausa 5s)
+ep 16 f2 perda=0.5680 val macroF1=0.590
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (53 C, pausa 5s)
+ep 17 f2 perda=0.5478 val macroF1=0.608
+[v_vit_b_16_ft_s123] VAL imagem: acc=0.711 bacc=0.637 macroF1=0.626 AUROC=0.866 | F1/classe: ACK=0.76 BCC=0.77 MEL=0.42 NEV=0.82 SCC=0.24 SEK=0.75
+=== --backbone dinov2_vits14 --estrategia ft --semente 123 (2026-11-21 20:38:43)
+ep 01 f1 perda=2.2045 val macroF1=0.399
+ep 02 f1 perda=1.7035 val macroF1=0.457
+ep 03 f2 perda=1.7770 val macroF1=0.338
+ep 04 f2 perda=1.4934 val macroF1=0.516
+ep 05 f2 perda=1.2900 val macroF1=0.512
+ep 06 f2 perda=1.1915 val macroF1=0.548
+ep 07 f2 perda=1.1522 val macroF1=0.576
+ep 08 f2 perda=1.0364 val macroF1=0.565
+ep 09 f2 perda=0.9940 val macroF1=0.573
+ep 10 f2 perda=0.9416 val macroF1=0.603
+ep 11 f2 perda=0.8308 val macroF1=0.612
+ep 12 f2 perda=0.8533 val macroF1=0.619
+ep 13 f2 perda=0.8420 val macroF1=0.568
+ep 14 f2 perda=0.7732 val macroF1=0.597
+ep 15 f2 perda=0.7093 val macroF1=0.559
+ep 16 f2 perda=0.7465 val macroF1=0.583
+ep 17 f2 perda=0.7316 val macroF1=0.620
+ep 18 f2 perda=0.6488 val macroF1=0.557
+ep 19 f2 perda=0.6154 val macroF1=0.596
+ep 20 f2 perda=0.5939 val macroF1=0.561
+ep 21 f2 perda=0.5885 val macroF1=0.598
+ep 22 f2 perda=0.5693 val macroF1=0.592
+ep 23 f2 perda=0.5420 val macroF1=0.616
+ep 24 f2 perda=0.5204 val macroF1=0.613
+ep 25 f2 perda=0.5133 val macroF1=0.597
+[v_dinov2_vits14_ft_s123] VAL imagem: acc=0.687 bacc=0.644 macroF1=0.620 AUROC=0.863 | F1/classe: ACK=0.75 BCC=0.73 MEL=0.42 NEV=0.71 SCC=0.34 SEK=0.77
+E7 CONCLUIDO

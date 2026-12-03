@@ -1,0 +1,6 @@
+img_id,patient_id,lesao_id,y_true,pred,confianca,erro,justificativa
+PAT_636_1204_521.png,PAT_636,PAT_636_1204,BCC,SCC,0.9,,"The lesion is elevated, painful, and has changed, which are common characteristics of squamous cell carcinoma."
+PAT_741_1401_619.png,PAT_741,PAT_741_1401,BCC,SEK,0.8,,"The lesion appears as a raised, slightly scaly, and slightly pigmented area, which is characteristic of seborrheic keratosis."
+PAT_79_120_532.png,PAT_79,PAT_79_120,BCC,SEK,0.9,,"The lesion appears as a flat, slightly raised, warty lesion with a fine scale, which is characteristic of seborrheic keratosis."
+PAT_1582_2574_34.png,PAT_1582,PAT_1582_2574,SEK,SEK,0.9,,"The lesion appears as a raised, warty growth, which is characteristic of seborrheic keratosis."
+PAT_1074_322_662.png,PAT_1074,PAT_1074_322,ACK,SEK,0.8,,"The lesion appears as a flat, slightly raised, warty lesion with a rough surface, which is characteristic of seborrheic keratosis."

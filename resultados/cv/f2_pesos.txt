@@ -1,0 +1,2 @@
+effnet w_clinico=0.25
+convnext w_clinico=0.35

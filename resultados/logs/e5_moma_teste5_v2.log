@@ -1,0 +1,16 @@
+Servidor pronto em 4s
+Estagio 1 (agregador)
+  e5_moma_agregador_e3_lim5_validacao.jsonl: 5 pendentes de 5
+    5/5 lat=2.05s GPU=70C
+Estagio 2 (preditor M1)
+  e5_llm_MoMA_M1_e3_lim5_validacao.jsonl: 5 pendentes de 5
+    5/5 lat=0.82s GPU=71C
+Estagio 2 (preditor M2)
+  e5_llm_MoMA_M2_e3_lim5_validacao.jsonl: 5 pendentes de 5
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+    5/5 lat=0.97s GPU=68C
+[M1] VAL imagem: acc=0.800 bacc=0.889 macroF1=0.467 | F1/classe: ACK=1.00 BCC=0.80 MEL=0.00 NEV=0.00 SCC=0.00 SEK=1.00
+[M1] Invalidas: 0; latencia media total 2.95s; predicoes: {'BCC': 2, 'SCC': 1, 'SEK': 1, 'ACK': 1}
+[M2] VAL imagem: acc=1.000 bacc=1.000 macroF1=0.500 | F1/classe: ACK=1.00 BCC=1.00 MEL=0.00 NEV=0.00 SCC=0.00 SEK=1.00
+[M2] Invalidas: 0; latencia media total 2.99s; predicoes: {'BCC': 3, 'SEK': 1, 'ACK': 1}

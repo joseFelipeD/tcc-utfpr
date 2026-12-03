@@ -1,0 +1,1224 @@
+=== --llm llama31_8b --visual e3 --prompt P1_direto --divisao validacao (2026-11-21 20:54:26)
+e5_llm_P1_direto_e3 [validacao]: 329 casos, 0 pendentes
+VAL imagem: acc=0.760 bacc=0.694 macroF1=0.689 | F1/classe: ACK=0.81 BCC=0.80 MEL=0.57 NEV=0.88 SCC=0.33 SEK=0.74
+Invalidas: 0; latencia media 0.9799221577497518
+Distribuicao das predicoes: {'BCC': 120, 'ACK': 92, 'NEV': 42, 'SEK': 35, 'SCC': 34, 'MEL': 6}
+=== --llm llama31_8b --visual e3 --prompt P1_direto --divisao teste (2026-11-21 20:55:03)
+e5_llm_P1_direto_e3 [teste]: 329 casos, 0 pendentes
+Invalidas: 0; latencia media 0.9891526896656291
+Distribuicao das predicoes: {'BCC': 132, 'ACK': 96, 'NEV': 42, 'SEK': 36, 'SCC': 19, 'MEL': 4}
+=== --llm llama31_8b --visual convnext --prompt P1_direto --divisao validacao (2026-11-21 20:55:40)
+e5_llm_P1_direto_convnext [validacao]: 329 casos, 329 pendentes
+Servidor pronto em 6s; VRAM do LLM ~ 5178.73046875 MiB
+  25/329 lat=0.73s GPU=67C
+  50/329 lat=0.66s GPU=71C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  75/329 lat=0.92s GPU=72C
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  100/329 lat=0.77s GPU=72C
+  [termico] GPU 74 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  125/329 lat=0.89s GPU=73C
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  150/329 lat=0.71s GPU=72C
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  175/329 lat=0.91s GPU=73C
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  200/329 lat=1.20s GPU=71C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  225/329 lat=0.81s GPU=68C
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  250/329 lat=1.21s GPU=67C
+  275/329 lat=1.03s GPU=74C
+  [termico] GPU 75 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (51 C, pausa 5s)
+  300/329 lat=0.67s GPU=71C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (51 C, pausa 5s)
+  [termico] GPU 74 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  325/329 lat=0.97s GPU=65C
+  329/329 lat=0.78s GPU=70C
+VAL imagem: acc=0.799 bacc=0.706 macroF1=0.712 | F1/classe: ACK=0.83 BCC=0.85 MEL=0.53 NEV=0.89 SCC=0.43 SEK=0.74
+Invalidas: 0; latencia media 0.9231900155015303
+Distribuicao das predicoes: {'BCC': 136, 'ACK': 95, 'NEV': 37, 'SEK': 35, 'SCC': 19, 'MEL': 7}
+=== --llm llama31_8b --visual convnext --prompt P1_direto --divisao teste (2026-11-21 21:05:22)
+e5_llm_P1_direto_convnext [teste]: 329 casos, 329 pendentes
+Servidor pronto em 4s; VRAM do LLM ~ 5178.54296875 MiB
+  25/329 lat=0.85s GPU=69C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  50/329 lat=1.02s GPU=70C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  75/329 lat=0.86s GPU=71C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  100/329 lat=0.94s GPU=73C
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  125/329 lat=0.92s GPU=72C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (51 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (51 C, pausa 5s)
+  150/329 lat=0.92s GPU=71C
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (51 C, pausa 5s)
+  175/329 lat=0.71s GPU=67C
+  200/329 lat=0.81s GPU=74C
+  [termico] GPU 74 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  225/329 lat=0.74s GPU=70C
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  250/329 lat=1.11s GPU=74C
+  [termico] GPU 75 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (51 C, pausa 5s)
+  275/329 lat=1.00s GPU=71C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  300/329 lat=1.03s GPU=70C
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  325/329 lat=0.75s GPU=73C
+  329/329 lat=0.68s GPU=72C
+Invalidas: 0; latencia media 0.9331908057750914
+Distribuicao das predicoes: {'BCC': 145, 'ACK': 90, 'NEV': 36, 'SEK': 34, 'SCC': 17, 'MEL': 7}
+=== --llm llama31_8b --visual resnet50 --prompt P1_direto --divisao validacao (2026-11-21 21:15:15)
+e5_llm_P1_direto_resnet50 [validacao]: 329 casos, 329 pendentes
+Servidor pronto em 4s; VRAM do LLM ~ 5178.85546875 MiB
+  25/329 lat=0.97s GPU=70C
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  50/329 lat=1.03s GPU=71C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  75/329 lat=0.74s GPU=68C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  100/329 lat=0.77s GPU=71C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  125/329 lat=0.93s GPU=71C
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  150/329 lat=0.75s GPU=73C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  175/329 lat=0.97s GPU=72C
+  [termico] GPU 74 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  200/329 lat=0.94s GPU=72C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  [termico] GPU 74 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  225/329 lat=0.96s GPU=70C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  250/329 lat=1.11s GPU=66C
+  275/329 lat=0.94s GPU=74C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (53 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (51 C, pausa 5s)
+  300/329 lat=0.69s GPU=72C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  [termico] GPU 74 C >= 72 C; pausando ate 62 C
+  [termico] retomando (53 C, pausa 5s)
+  325/329 lat=1.21s GPU=67C
+  329/329 lat=1.01s GPU=71C
+VAL imagem: acc=0.772 bacc=0.667 macroF1=0.672 | F1/classe: ACK=0.81 BCC=0.83 MEL=0.57 NEV=0.82 SCC=0.25 SEK=0.75
+Invalidas: 0; latencia media 0.9609646088145073
+Distribuicao das predicoes: {'BCC': 132, 'ACK': 103, 'SEK': 42, 'NEV': 33, 'SCC': 13, 'MEL': 6}
+=== --llm llama31_8b --visual resnet50 --prompt P1_direto --divisao teste (2026-11-21 21:25:29)
+e5_llm_P1_direto_resnet50 [teste]: 329 casos, 329 pendentes
+Servidor pronto em 4s; VRAM do LLM ~ 5178.60546875 MiB
+  25/329 lat=0.82s GPU=68C
+  50/329 lat=0.74s GPU=73C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  75/329 lat=0.83s GPU=73C
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  100/329 lat=0.74s GPU=70C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  125/329 lat=0.81s GPU=70C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  150/329 lat=1.05s GPU=66C
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  175/329 lat=1.04s GPU=70C
+  200/329 lat=1.23s GPU=74C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (51 C, pausa 5s)
+  225/329 lat=0.98s GPU=68C
+  250/329 lat=1.01s GPU=75C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  [termico] GPU 74 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  275/329 lat=1.20s GPU=66C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  300/329 lat=0.98s GPU=69C
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  325/329 lat=0.83s GPU=72C
+  329/329 lat=1.07s GPU=73C
+Invalidas: 0; latencia media 0.9573731133738203
+Distribuicao das predicoes: {'BCC': 135, 'ACK': 93, 'NEV': 44, 'SEK': 36, 'SCC': 12, 'MEL': 9}
+=== --llm llama31_8b --visual vitb16 --prompt P1_direto --divisao validacao (2026-11-21 21:35:21)
+e5_llm_P1_direto_vitb16 [validacao]: 329 casos, 329 pendentes
+Servidor pronto em 4s; VRAM do LLM ~ 5178.85546875 MiB
+  25/329 lat=1.16s GPU=70C
+  [termico] GPU 74 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  50/329 lat=1.02s GPU=72C
+  [termico] GPU 74 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  75/329 lat=0.94s GPU=71C
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  100/329 lat=0.77s GPU=71C
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  125/329 lat=1.07s GPU=73C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  150/329 lat=0.89s GPU=73C
+  [termico] GPU 74 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (51 C, pausa 5s)
+  175/329 lat=0.87s GPU=71C
+  [termico] GPU 74 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  200/329 lat=1.37s GPU=72C
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  225/329 lat=1.16s GPU=71C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (51 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  250/329 lat=0.93s GPU=71C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  275/329 lat=0.83s GPU=71C
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  300/329 lat=0.68s GPU=71C
+  [termico] GPU 74 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (51 C, pausa 5s)
+  325/329 lat=1.17s GPU=68C
+  329/329 lat=0.78s GPU=70C
+VAL imagem: acc=0.778 bacc=0.710 macroF1=0.712 | F1/classe: ACK=0.80 BCC=0.84 MEL=0.67 NEV=0.89 SCC=0.33 SEK=0.74
+Invalidas: 0; latencia media 0.9551550003038687
+Distribuicao das predicoes: {'BCC': 127, 'ACK': 97, 'NEV': 39, 'SEK': 32, 'SCC': 27, 'MEL': 7}
+=== --llm llama31_8b --visual vitb16 --prompt P1_direto --divisao teste (2026-11-21 21:45:22)
+e5_llm_P1_direto_vitb16 [teste]: 329 casos, 329 pendentes
+Servidor pronto em 4s; VRAM do LLM ~ 5178.79296875 MiB
+  25/329 lat=1.33s GPU=70C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (51 C, pausa 5s)
+  50/329 lat=1.04s GPU=71C
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  75/329 lat=0.98s GPU=72C
+  [termico] GPU 74 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  100/329 lat=0.74s GPU=72C
+  [termico] GPU 75 C >= 72 C; pausando ate 62 C
+  [termico] retomando (53 C, pausa 5s)
+  125/329 lat=0.81s GPU=71C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  150/329 lat=0.89s GPU=72C
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (51 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  175/329 lat=0.79s GPU=69C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  200/329 lat=0.82s GPU=70C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  225/329 lat=1.17s GPU=74C
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  250/329 lat=1.04s GPU=71C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (51 C, pausa 5s)
+  275/329 lat=0.89s GPU=72C
+  [termico] GPU 74 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  [termico] GPU 74 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  300/329 lat=0.99s GPU=70C
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  325/329 lat=0.93s GPU=71C
+  329/329 lat=0.97s GPU=72C
+Invalidas: 0; latencia media 0.9541397389059062
+Distribuicao das predicoes: {'BCC': 133, 'ACK': 87, 'NEV': 38, 'SEK': 36, 'SCC': 21, 'MEL': 14}
+=== --llm llama31_8b --visual dinov2 --prompt P1_direto --divisao validacao (2026-11-21 21:55:23)
+e5_llm_P1_direto_dinov2 [validacao]: 329 casos, 329 pendentes
+Servidor pronto em 6s; VRAM do LLM ~ 5168.01171875 MiB
+  25/329 lat=0.94s GPU=70C
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (53 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  50/329 lat=1.31s GPU=68C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+  75/329 lat=0.73s GPU=70C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+  100/329 lat=1.30s GPU=72C
+  [termico] GPU 74 C >= 72 C; pausando ate 62 C
+  [termico] retomando (55 C, pausa 5s)
+  125/329 lat=1.02s GPU=70C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+  150/329 lat=0.92s GPU=68C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+  175/329 lat=0.95s GPU=69C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+  200/329 lat=1.07s GPU=68C
+  225/329 lat=1.03s GPU=71C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+  250/329 lat=0.90s GPU=71C
+  275/329 lat=0.80s GPU=71C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+  300/329 lat=0.95s GPU=71C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+  325/329 lat=0.87s GPU=70C
+  329/329 lat=0.78s GPU=71C
+VAL imagem: acc=0.754 bacc=0.682 macroF1=0.647 | F1/classe: ACK=0.82 BCC=0.79 MEL=0.63 NEV=0.81 SCC=0.11 SEK=0.71
+Invalidas: 0; latencia media 0.9607164036475673
+Distribuicao das predicoes: {'BCC': 137, 'ACK': 94, 'SEK': 40, 'NEV': 39, 'MEL': 11, 'SCC': 8}
+=== --llm llama31_8b --visual dinov2 --prompt P1_direto --divisao teste (2026-11-21 22:05:09)
+e5_llm_P1_direto_dinov2 [teste]: 329 casos, 329 pendentes
+Servidor pronto em 4s; VRAM do LLM ~ 5178.85546875 MiB
+  25/329 lat=1.21s GPU=67C
+  50/329 lat=0.77s GPU=70C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (51 C, pausa 5s)
+  75/329 lat=0.81s GPU=68C
+  100/329 lat=1.01s GPU=71C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (51 C, pausa 5s)
+  125/329 lat=0.80s GPU=70C
+  150/329 lat=0.88s GPU=71C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (51 C, pausa 5s)
+  175/329 lat=1.42s GPU=71C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (51 C, pausa 5s)
+  200/329 lat=0.86s GPU=68C
+  225/329 lat=0.75s GPU=71C
+  250/329 lat=0.97s GPU=71C
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (51 C, pausa 5s)
+  275/329 lat=1.03s GPU=71C
+  300/329 lat=1.27s GPU=72C
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (51 C, pausa 5s)
+  325/329 lat=1.06s GPU=71C
+  329/329 lat=0.98s GPU=71C
+Invalidas: 0; latencia media 0.9658833878417534
+Distribuicao das predicoes: {'BCC': 143, 'ACK': 96, 'SEK': 44, 'NEV': 39, 'MEL': 5, 'SCC': 2}
+=== --llm qwen25_7b --visual e3 --prompt P1_direto --divisao validacao (2026-11-21 22:14:23)
+e5_qwen25_7b_P1_direto_e3 [validacao]: 329 casos, 329 pendentes
+Servidor pronto em 6s; VRAM do LLM ~ 4678.85546875 MiB
+  25/329 lat=0.78s GPU=64C
+  50/329 lat=0.75s GPU=69C
+  75/329 lat=0.72s GPU=69C
+  100/329 lat=0.79s GPU=70C
+  125/329 lat=0.82s GPU=71C
+  150/329 lat=0.65s GPU=70C
+  175/329 lat=0.72s GPU=70C
+  200/329 lat=0.76s GPU=70C
+  225/329 lat=0.80s GPU=70C
+  250/329 lat=0.68s GPU=70C
+  275/329 lat=0.85s GPU=71C
+  300/329 lat=0.81s GPU=71C
+  325/329 lat=0.73s GPU=70C
+  329/329 lat=0.60s GPU=69C
+VAL imagem: acc=0.802 bacc=0.719 macroF1=0.723 | F1/classe: ACK=0.84 BCC=0.86 MEL=0.71 NEV=0.88 SCC=0.33 SEK=0.71
+Invalidas: 0; latencia media 0.7422799142854478
+Distribuicao das predicoes: {'BCC': 129, 'ACK': 100, 'NEV': 42, 'SEK': 37, 'SCC': 15, 'MEL': 6}
+=== --llm qwen25_7b --visual e3 --prompt P1_direto --divisao teste (2026-11-21 22:21:56)
+e5_qwen25_7b_P1_direto_e3 [teste]: 329 casos, 329 pendentes
+Servidor pronto em 4s; VRAM do LLM ~ 4676.04296875 MiB
+  25/329 lat=0.67s GPU=66C
+  50/329 lat=0.56s GPU=65C
+  75/329 lat=0.61s GPU=67C
+  100/329 lat=0.84s GPU=71C
+  125/329 lat=0.91s GPU=71C
+  150/329 lat=0.76s GPU=70C
+  175/329 lat=0.77s GPU=71C
+  200/329 lat=0.64s GPU=70C
+  225/329 lat=0.80s GPU=69C
+  250/329 lat=0.74s GPU=70C
+  275/329 lat=0.80s GPU=71C
+  300/329 lat=0.77s GPU=71C
+  325/329 lat=0.70s GPU=70C
+  329/329 lat=0.72s GPU=71C
+Invalidas: 0; latencia media 0.7391412106386535
+Distribuicao das predicoes: {'BCC': 122, 'ACK': 109, 'NEV': 46, 'SEK': 33, 'SCC': 15, 'MEL': 4}
+=== --llm qwen25_7b --visual convnext --prompt P1_direto --divisao validacao (2026-11-21 22:29:25)
+e5_qwen25_7b_P1_direto_convnext [validacao]: 329 casos, 329 pendentes
+Servidor pronto em 4s; VRAM do LLM ~ 4678.85546875 MiB
+  25/329 lat=0.89s GPU=66C
+  50/329 lat=0.87s GPU=68C
+  75/329 lat=0.76s GPU=67C
+  100/329 lat=0.79s GPU=71C
+  125/329 lat=0.77s GPU=71C
+  150/329 lat=0.58s GPU=69C
+  175/329 lat=0.72s GPU=70C
+  200/329 lat=0.75s GPU=68C
+  225/329 lat=0.81s GPU=70C
+  250/329 lat=0.62s GPU=69C
+  275/329 lat=0.72s GPU=70C
+  300/329 lat=0.82s GPU=71C
+  325/329 lat=0.65s GPU=70C
+  329/329 lat=0.60s GPU=68C
+VAL imagem: acc=0.824 bacc=0.707 macroF1=0.729 | F1/classe: ACK=0.85 BCC=0.87 MEL=0.50 NEV=0.90 SCC=0.50 SEK=0.75
+Invalidas: 0; latencia media 0.7363110082064781
+Distribuicao das predicoes: {'BCC': 132, 'ACK': 104, 'NEV': 38, 'SEK': 34, 'SCC': 17, 'MEL': 4}
+=== --llm qwen25_7b --visual convnext --prompt P1_direto --divisao teste (2026-11-21 22:36:53)
+e5_qwen25_7b_P1_direto_convnext [teste]: 329 casos, 329 pendentes
+Servidor pronto em 4s; VRAM do LLM ~ 4678.48046875 MiB
+  25/329 lat=0.67s GPU=66C
+  50/329 lat=0.55s GPU=68C
+  75/329 lat=0.76s GPU=69C
+  100/329 lat=0.84s GPU=70C
+  125/329 lat=0.70s GPU=70C
+  150/329 lat=0.88s GPU=71C
+  175/329 lat=0.61s GPU=68C
+  200/329 lat=0.69s GPU=70C
+  225/329 lat=0.82s GPU=70C
+  250/329 lat=0.74s GPU=70C
+  275/329 lat=0.65s GPU=70C
+  300/329 lat=0.77s GPU=68C
+  325/329 lat=0.70s GPU=70C
+  329/329 lat=0.85s GPU=70C
+Invalidas: 0; latencia media 0.7277643480243502
+Distribuicao das predicoes: {'BCC': 130, 'ACK': 104, 'SEK': 40, 'NEV': 35, 'SCC': 13, 'MEL': 7}
+=== --llm qwen25_7b --visual resnet50 --prompt P1_direto --divisao validacao (2026-11-21 22:44:18)
+e5_qwen25_7b_P1_direto_resnet50 [validacao]: 329 casos, 329 pendentes
+Servidor pronto em 4s; VRAM do LLM ~ 4678.85546875 MiB
+  25/329 lat=0.75s GPU=64C
+  50/329 lat=0.74s GPU=69C
+  75/329 lat=0.73s GPU=69C
+  100/329 lat=0.76s GPU=71C
+  125/329 lat=0.62s GPU=70C
+  150/329 lat=0.70s GPU=70C
+  175/329 lat=0.74s GPU=71C
+  200/329 lat=0.71s GPU=70C
+  225/329 lat=0.80s GPU=71C
+  250/329 lat=0.61s GPU=70C
+  275/329 lat=0.75s GPU=70C
+  300/329 lat=0.61s GPU=61C
+  325/329 lat=0.80s GPU=70C
+  329/329 lat=0.87s GPU=70C
+VAL imagem: acc=0.781 bacc=0.669 macroF1=0.673 | F1/classe: ACK=0.82 BCC=0.85 MEL=0.57 NEV=0.81 SCC=0.29 SEK=0.71
+Invalidas: 0; latencia media 0.742941305471214
+Distribuicao das predicoes: {'BCC': 122, 'ACK': 115, 'SEK': 46, 'NEV': 32, 'SCC': 8, 'MEL': 6}
+=== --llm qwen25_7b --visual resnet50 --prompt P1_direto --divisao teste (2026-11-21 22:51:48)
+e5_qwen25_7b_P1_direto_resnet50 [teste]: 329 casos, 329 pendentes
+Servidor pronto em 4s; VRAM do LLM ~ 4678.79296875 MiB
+  25/329 lat=0.62s GPU=65C
+  50/329 lat=0.67s GPU=69C
+  75/329 lat=0.60s GPU=68C
+  100/329 lat=0.91s GPU=70C
+  125/329 lat=0.70s GPU=70C
+  150/329 lat=0.82s GPU=71C
+  175/329 lat=0.64s GPU=69C
+  200/329 lat=0.61s GPU=69C
+  225/329 lat=0.79s GPU=69C
+  250/329 lat=0.78s GPU=69C
+  275/329 lat=0.78s GPU=71C
+  300/329 lat=0.65s GPU=65C
+  325/329 lat=0.70s GPU=69C
+  329/329 lat=0.81s GPU=70C
+Invalidas: 0; latencia media 0.7376088626139118
+Distribuicao das predicoes: {'BCC': 126, 'ACK': 110, 'SEK': 40, 'NEV': 38, 'SCC': 8, 'MEL': 7}
+=== --llm qwen25_7b --visual vitb16 --prompt P1_direto --divisao validacao (2026-11-21 22:59:18)
+e5_qwen25_7b_P1_direto_vitb16 [validacao]: 329 casos, 329 pendentes
+Servidor pronto em 4s; VRAM do LLM ~ 4678.85546875 MiB
+  25/329 lat=0.71s GPU=65C
+  50/329 lat=0.73s GPU=69C
+  75/329 lat=0.71s GPU=69C
+  100/329 lat=0.74s GPU=68C
+  125/329 lat=0.76s GPU=71C
+  150/329 lat=0.67s GPU=68C
+  175/329 lat=0.72s GPU=70C
+  200/329 lat=0.76s GPU=70C
+  225/329 lat=0.75s GPU=70C
+  250/329 lat=0.61s GPU=69C
+  275/329 lat=0.85s GPU=70C
+  300/329 lat=0.84s GPU=70C
+  325/329 lat=0.66s GPU=69C
+  329/329 lat=0.60s GPU=70C
+VAL imagem: acc=0.784 bacc=0.690 macroF1=0.693 | F1/classe: ACK=0.82 BCC=0.83 MEL=0.53 NEV=0.88 SCC=0.35 SEK=0.75
+Invalidas: 0; latencia media 0.7332201091185225
+Distribuicao das predicoes: {'BCC': 124, 'ACK': 108, 'NEV': 40, 'SEK': 31, 'SCC': 19, 'MEL': 7}
+=== --llm qwen25_7b --visual vitb16 --prompt P1_direto --divisao teste (2026-11-21 23:06:45)
+e5_qwen25_7b_P1_direto_vitb16 [teste]: 329 casos, 329 pendentes
+Servidor pronto em 4s; VRAM do LLM ~ 4678.85546875 MiB
+  25/329 lat=0.73s GPU=65C
+  50/329 lat=0.55s GPU=68C
+  75/329 lat=0.72s GPU=69C
+  100/329 lat=0.83s GPU=69C
+  125/329 lat=0.70s GPU=68C
+  150/329 lat=0.79s GPU=70C
+  175/329 lat=0.61s GPU=70C
+  200/329 lat=0.61s GPU=68C
+  225/329 lat=0.84s GPU=70C
+  250/329 lat=0.73s GPU=70C
+  275/329 lat=0.70s GPU=69C
+  300/329 lat=0.76s GPU=70C
+  325/329 lat=0.76s GPU=70C
+  329/329 lat=0.82s GPU=71C
+Invalidas: 0; latencia media 0.734353943769023
+Distribuicao das predicoes: {'BCC': 121, 'ACK': 107, 'NEV': 41, 'SEK': 34, 'SCC': 17, 'MEL': 9}
+=== --llm qwen25_7b --visual dinov2 --prompt P1_direto --divisao validacao (2026-11-21 23:14:13)
+e5_qwen25_7b_P1_direto_dinov2 [validacao]: 329 casos, 329 pendentes
+Servidor pronto em 4s; VRAM do LLM ~ 4678.85546875 MiB
+  25/329 lat=0.75s GPU=66C
+  50/329 lat=0.77s GPU=69C
+  75/329 lat=0.72s GPU=69C
+  100/329 lat=0.73s GPU=71C
+  125/329 lat=0.80s GPU=71C
+  150/329 lat=0.65s GPU=70C
+  175/329 lat=0.72s GPU=69C
+  200/329 lat=0.75s GPU=70C
+  225/329 lat=0.82s GPU=69C
+  250/329 lat=0.75s GPU=70C
+  275/329 lat=0.93s GPU=70C
+  300/329 lat=0.83s GPU=70C
+  325/329 lat=0.75s GPU=68C
+  329/329 lat=0.64s GPU=69C
+VAL imagem: acc=0.781 bacc=0.694 macroF1=0.668 | F1/classe: ACK=0.85 BCC=0.83 MEL=0.75 NEV=0.81 SCC=0.07 SEK=0.71
+Invalidas: 0; latencia media 0.7640012395135173
+Distribuicao das predicoes: {'BCC': 133, 'ACK': 103, 'NEV': 42, 'SEK': 40, 'MEL': 8, 'SCC': 3}
+=== --llm qwen25_7b --visual dinov2 --prompt P1_direto --divisao teste (2026-11-21 23:21:51)
+e5_qwen25_7b_P1_direto_dinov2 [teste]: 329 casos, 329 pendentes
+Servidor pronto em 4s; VRAM do LLM ~ 4678.85546875 MiB
+  25/329 lat=0.81s GPU=65C
+  50/329 lat=0.63s GPU=68C
+  75/329 lat=0.60s GPU=68C
+  100/329 lat=0.78s GPU=70C
+  125/329 lat=0.71s GPU=70C
+  150/329 lat=0.81s GPU=69C
+  175/329 lat=0.75s GPU=70C
+  200/329 lat=0.64s GPU=69C
+  225/329 lat=0.81s GPU=70C
+  250/329 lat=0.74s GPU=70C
+  275/329 lat=0.61s GPU=70C
+  300/329 lat=0.71s GPU=69C
+  325/329 lat=0.67s GPU=70C
+  329/329 lat=0.86s GPU=70C
+Invalidas: 0; latencia media 0.7577836571426622
+Distribuicao das predicoes: {'BCC': 126, 'ACK': 102, 'SEK': 47, 'NEV': 40, 'SCC': 8, 'MEL': 6}
+=== --llm llama32_3b --visual e3 --prompt P1_direto --divisao validacao (2026-11-21 23:29:28)
+e5_llama32_3b_P1_direto_e3 [validacao]: 329 casos, 329 pendentes
+Servidor pronto em 3s; VRAM do LLM ~ 2582.85546875 MiB
+  25/329 lat=0.38s GPU=62C
+  50/329 lat=0.38s GPU=65C
+  75/329 lat=0.38s GPU=56C
+  100/329 lat=0.49s GPU=65C
+  125/329 lat=0.53s GPU=65C
+  150/329 lat=0.46s GPU=66C
+  175/329 lat=0.39s GPU=56C
+  200/329 lat=0.47s GPU=64C
+  225/329 lat=0.48s GPU=56C
+  250/329 lat=0.44s GPU=56C
+  275/329 lat=0.37s GPU=66C
+  300/329 lat=0.47s GPU=60C
+  325/329 lat=0.41s GPU=64C
+  329/329 lat=0.38s GPU=57C
+VAL imagem: acc=0.538 bacc=0.568 macroF1=0.459 | F1/classe: ACK=0.21 BCC=0.80 MEL=0.32 NEV=0.76 SCC=0.28 SEK=0.38
+Invalidas: 0; latencia media 0.44878058693002654
+Distribuicao das predicoes: {'BCC': 112, 'SEK': 104, 'NEV': 54, 'SCC': 23, 'ACK': 19, 'MEL': 17}
+=== --llm llama32_3b --visual e3 --prompt P1_direto --divisao teste (2026-11-21 23:35:20)
+e5_llama32_3b_P1_direto_e3 [teste]: 329 casos, 329 pendentes
+Servidor pronto em 3s; VRAM do LLM ~ 2582.85546875 MiB
+  25/329 lat=0.39s GPU=61C
+  50/329 lat=0.46s GPU=61C
+  75/329 lat=0.35s GPU=65C
+  100/329 lat=0.50s GPU=62C
+  125/329 lat=0.42s GPU=57C
+  150/329 lat=0.51s GPU=67C
+  175/329 lat=0.40s GPU=56C
+  200/329 lat=0.49s GPU=57C
+  225/329 lat=0.62s GPU=67C
+  250/329 lat=0.42s GPU=65C
+  275/329 lat=0.49s GPU=65C
+  300/329 lat=0.34s GPU=57C
+  325/329 lat=0.42s GPU=56C
+  329/329 lat=0.42s GPU=65C
+Invalidas: 0; latencia media 0.45331682796365513
+Distribuicao das predicoes: {'BCC': 119, 'SEK': 103, 'NEV': 56, 'MEL': 22, 'SCC': 17, 'ACK': 12}
+=== --llm llama32_3b --visual convnext --prompt P1_direto --divisao validacao (2026-11-21 23:41:14)
+e5_llama32_3b_P1_direto_convnext [validacao]: 329 casos, 329 pendentes
+Servidor pronto em 3s; VRAM do LLM ~ 2582.85546875 MiB
+  25/329 lat=0.43s GPU=57C
+  50/329 lat=0.50s GPU=64C
+  75/329 lat=0.47s GPU=66C
+  100/329 lat=0.49s GPU=56C
+  125/329 lat=0.53s GPU=66C
+  150/329 lat=0.51s GPU=66C
+  175/329 lat=0.40s GPU=63C
+  200/329 lat=0.44s GPU=65C
+  225/329 lat=0.44s GPU=57C
+  250/329 lat=0.48s GPU=56C
+  275/329 lat=0.40s GPU=66C
+  300/329 lat=0.46s GPU=64C
+  325/329 lat=0.44s GPU=65C
+  329/329 lat=0.43s GPU=65C
+VAL imagem: acc=0.565 bacc=0.583 macroF1=0.479 | F1/classe: ACK=0.18 BCC=0.86 MEL=0.24 NEV=0.82 SCC=0.40 SEK=0.36
+Invalidas: 0; latencia media 0.4421871948331436
+Distribuicao das predicoes: {'BCC': 122, 'SEK': 104, 'NEV': 45, 'MEL': 25, 'SCC': 18, 'ACK': 15}
+=== --llm llama32_3b --visual convnext --prompt P1_direto --divisao teste (2026-11-21 23:47:04)
+e5_llama32_3b_P1_direto_convnext [teste]: 329 casos, 329 pendentes
+Servidor pronto em 3s; VRAM do LLM ~ 2582.85546875 MiB
+  25/329 lat=0.47s GPU=59C
+  50/329 lat=0.41s GPU=61C
+  75/329 lat=0.43s GPU=56C
+  100/329 lat=0.43s GPU=58C
+  125/329 lat=0.39s GPU=63C
+  150/329 lat=0.45s GPU=62C
+  175/329 lat=0.48s GPU=66C
+  200/329 lat=0.39s GPU=64C
+  225/329 lat=0.42s GPU=66C
+  250/329 lat=0.42s GPU=63C
+  275/329 lat=0.42s GPU=61C
+  300/329 lat=0.34s GPU=62C
+  325/329 lat=0.43s GPU=65C
+  329/329 lat=0.42s GPU=65C
+Invalidas: 0; latencia media 0.44349845106356356
+Distribuicao das predicoes: {'BCC': 133, 'SEK': 93, 'NEV': 43, 'MEL': 28, 'ACK': 20, 'SCC': 12}
+=== --llm llama32_3b --visual resnet50 --prompt P1_direto --divisao validacao (2026-11-21 23:52:55)
+e5_llama32_3b_P1_direto_resnet50 [validacao]: 329 casos, 329 pendentes
+Servidor pronto em 3s; VRAM do LLM ~ 2582.85546875 MiB
+  25/329 lat=0.38s GPU=62C
+  50/329 lat=0.45s GPU=63C
+  75/329 lat=0.41s GPU=61C
+  100/329 lat=0.49s GPU=56C
+  125/329 lat=0.43s GPU=64C
+  150/329 lat=0.38s GPU=61C
+  175/329 lat=0.52s GPU=57C
+  200/329 lat=0.47s GPU=66C
+  225/329 lat=0.49s GPU=57C
+  250/329 lat=0.51s GPU=67C
+  275/329 lat=0.42s GPU=57C
+  300/329 lat=0.50s GPU=59C
+  325/329 lat=0.48s GPU=66C
+  329/329 lat=0.53s GPU=65C
+VAL imagem: acc=0.550 bacc=0.553 macroF1=0.467 | F1/classe: ACK=0.28 BCC=0.83 MEL=0.36 NEV=0.68 SCC=0.26 SEK=0.39
+Invalidas: 0; latencia media 0.45597189604857175
+Distribuicao das predicoes: {'SEK': 122, 'BCC': 116, 'NEV': 41, 'ACK': 25, 'MEL': 14, 'SCC': 11}
+=== --llm llama32_3b --visual resnet50 --prompt P1_direto --divisao teste (2026-11-21 23:58:49)
+e5_llama32_3b_P1_direto_resnet50 [teste]: 329 casos, 329 pendentes
+Servidor pronto em 3s; VRAM do LLM ~ 2582.85546875 MiB
+  25/329 lat=0.49s GPU=61C
+  50/329 lat=0.43s GPU=64C
+  75/329 lat=0.35s GPU=60C
+  100/329 lat=0.43s GPU=65C
+  125/329 lat=0.39s GPU=66C
+  150/329 lat=0.41s GPU=64C
+  175/329 lat=0.38s GPU=57C
+  200/329 lat=0.40s GPU=65C
+  225/329 lat=0.43s GPU=61C
+  250/329 lat=0.41s GPU=66C
+  275/329 lat=0.52s GPU=57C
+  300/329 lat=0.37s GPU=57C
+  325/329 lat=0.42s GPU=64C
+  329/329 lat=0.34s GPU=57C
+Invalidas: 0; latencia media 0.4524752012158335
+Distribuicao das predicoes: {'BCC': 122, 'SEK': 106, 'NEV': 53, 'MEL': 21, 'ACK': 18, 'SCC': 9}
+=== --llm llama32_3b --visual vitb16 --prompt P1_direto --divisao validacao (2026-11-22 00:04:43)
+e5_llama32_3b_P1_direto_vitb16 [validacao]: 329 casos, 329 pendentes
+Servidor pronto em 3s; VRAM do LLM ~ 2582.85546875 MiB
+  25/329 lat=0.49s GPU=52C
+  50/329 lat=0.45s GPU=64C
+  75/329 lat=0.50s GPU=64C
+  100/329 lat=0.49s GPU=66C
+  125/329 lat=0.37s GPU=56C
+  150/329 lat=0.47s GPU=61C
+  175/329 lat=0.52s GPU=66C
+  200/329 lat=0.43s GPU=58C
+  225/329 lat=0.44s GPU=59C
+  250/329 lat=0.45s GPU=66C
+  275/329 lat=0.46s GPU=57C
+  300/329 lat=0.37s GPU=62C
+  325/329 lat=0.48s GPU=58C
+  329/329 lat=0.38s GPU=57C
+VAL imagem: acc=0.541 bacc=0.560 macroF1=0.456 | F1/classe: ACK=0.24 BCC=0.82 MEL=0.18 NEV=0.80 SCC=0.32 SEK=0.38
+Invalidas: 0; latencia media 0.44824204376885346
+Distribuicao das predicoes: {'BCC': 112, 'SEK': 98, 'NEV': 45, 'MEL': 36, 'ACK': 21, 'SCC': 17}
+=== --llm llama32_3b --visual vitb16 --prompt P1_direto --divisao teste (2026-11-22 00:10:35)
+e5_llama32_3b_P1_direto_vitb16 [teste]: 329 casos, 329 pendentes
+Servidor pronto em 3s; VRAM do LLM ~ 2582.85546875 MiB
+  25/329 lat=0.59s GPU=62C
+  50/329 lat=0.47s GPU=64C
+  75/329 lat=0.39s GPU=56C
+  100/329 lat=0.45s GPU=56C
+  125/329 lat=0.39s GPU=62C
+  150/329 lat=0.34s GPU=65C
+  175/329 lat=0.38s GPU=56C
+  200/329 lat=0.47s GPU=64C
+  225/329 lat=0.48s GPU=59C
+  250/329 lat=0.46s GPU=63C
+  275/329 lat=0.47s GPU=65C
+  300/329 lat=0.34s GPU=64C
+  325/329 lat=0.48s GPU=65C
+  329/329 lat=0.44s GPU=66C
+Invalidas: 0; latencia media 0.44993899452889186
+Distribuicao das predicoes: {'BCC': 118, 'SEK': 101, 'NEV': 44, 'MEL': 37, 'SCC': 15, 'ACK': 14}
+=== --llm llama32_3b --visual dinov2 --prompt P1_direto --divisao validacao (2026-11-22 00:16:28)
+e5_llama32_3b_P1_direto_dinov2 [validacao]: 329 casos, 329 pendentes
+Servidor pronto em 3s; VRAM do LLM ~ 2582.85546875 MiB
+  25/329 lat=0.43s GPU=61C
+  50/329 lat=0.52s GPU=64C
+  75/329 lat=0.38s GPU=62C
+  100/329 lat=0.58s GPU=62C
+  125/329 lat=0.40s GPU=66C
+  150/329 lat=0.47s GPU=57C
+  175/329 lat=0.47s GPU=56C
+  200/329 lat=0.37s GPU=57C
+  225/329 lat=0.48s GPU=57C
+  250/329 lat=0.51s GPU=66C
+  275/329 lat=0.47s GPU=56C
+  300/329 lat=0.42s GPU=57C
+  325/329 lat=0.36s GPU=57C
+  329/329 lat=0.44s GPU=57C
+VAL imagem: acc=0.483 bacc=0.533 macroF1=0.410 | F1/classe: ACK=0.12 BCC=0.78 MEL=0.50 NEV=0.64 SCC=0.12 SEK=0.29
+Invalidas: 0; latencia media 0.4505979346503655
+Distribuicao das predicoes: {'SEK': 130, 'BCC': 111, 'NEV': 56, 'MEL': 16, 'ACK': 11, 'SCC': 5}
+=== --llm llama32_3b --visual dinov2 --prompt P1_direto --divisao teste (2026-11-22 00:22:20)
+e5_llama32_3b_P1_direto_dinov2 [teste]: 329 casos, 329 pendentes
+Servidor pronto em 3s; VRAM do LLM ~ 2582.85546875 MiB
+  25/329 lat=0.40s GPU=61C
+  50/329 lat=0.45s GPU=63C
+  75/329 lat=0.48s GPU=66C
+  100/329 lat=0.50s GPU=62C
+  125/329 lat=0.42s GPU=65C
+  150/329 lat=0.34s GPU=57C
+  175/329 lat=0.37s GPU=57C
+  200/329 lat=0.39s GPU=57C
+  225/329 lat=0.47s GPU=63C
+  250/329 lat=0.49s GPU=66C
+  275/329 lat=0.42s GPU=65C
+  300/329 lat=0.37s GPU=57C
+  325/329 lat=0.44s GPU=57C
+  329/329 lat=0.46s GPU=64C
+Invalidas: 0; latencia media 0.44811904012156745
+Distribuicao das predicoes: {'SEK': 128, 'BCC': 115, 'NEV': 56, 'MEL': 16, 'ACK': 12, 'SCC': 2}
+=== --llm gemma2_9b --visual e3 --prompt P1_direto --divisao validacao (2026-11-22 00:28:12)
+e5_gemma2_9b_P1_direto_e3 [validacao]: 329 casos, 329 pendentes
+Servidor pronto em 7s; VRAM do LLM ~ 6424.85546875 MiB
+  25/329 lat=1.01s GPU=67C
+  50/329 lat=1.01s GPU=70C
+  75/329 lat=1.15s GPU=71C
+  100/329 lat=1.01s GPU=71C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  125/329 lat=1.02s GPU=71C
+  150/329 lat=1.08s GPU=71C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (51 C, pausa 5s)
+  175/329 lat=1.07s GPU=71C
+  200/329 lat=1.02s GPU=71C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (51 C, pausa 5s)
+  225/329 lat=1.06s GPU=68C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (51 C, pausa 5s)
+  250/329 lat=1.23s GPU=66C
+  275/329 lat=1.02s GPU=71C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (51 C, pausa 5s)
+  300/329 lat=1.08s GPU=70C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (51 C, pausa 5s)
+  325/329 lat=1.08s GPU=70C
+  329/329 lat=1.08s GPU=71C
+VAL imagem: acc=0.802 bacc=0.731 macroF1=0.740 | F1/classe: ACK=0.83 BCC=0.86 MEL=0.71 NEV=0.87 SCC=0.41 SEK=0.75
+Invalidas: 0; latencia media 1.0846244097268616
+Distribuicao das predicoes: {'BCC': 128, 'ACK': 97, 'NEV': 43, 'SEK': 28, 'SCC': 27, 'MEL': 6}
+=== --llm gemma2_9b --visual e3 --prompt P1_direto --divisao teste (2026-11-22 00:38:09)
+e5_gemma2_9b_P1_direto_e3 [teste]: 329 casos, 329 pendentes
+Servidor pronto em 7s; VRAM do LLM ~ 6424.85546875 MiB
+  25/329 lat=0.97s GPU=67C
+  50/329 lat=1.09s GPU=70C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (51 C, pausa 5s)
+  75/329 lat=1.12s GPU=69C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (51 C, pausa 5s)
+  100/329 lat=1.09s GPU=68C
+  125/329 lat=1.15s GPU=71C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  150/329 lat=1.16s GPU=70C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (51 C, pausa 5s)
+  175/329 lat=1.07s GPU=70C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (51 C, pausa 5s)
+  200/329 lat=1.12s GPU=69C
+  225/329 lat=1.13s GPU=71C
+  250/329 lat=1.06s GPU=72C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (51 C, pausa 5s)
+  275/329 lat=1.07s GPU=70C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (51 C, pausa 5s)
+  300/329 lat=1.20s GPU=69C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  325/329 lat=1.36s GPU=66C
+  329/329 lat=1.15s GPU=69C
+Invalidas: 0; latencia media 1.0909156231006174
+Distribuicao das predicoes: {'BCC': 125, 'ACK': 99, 'NEV': 42, 'SEK': 33, 'SCC': 25, 'MEL': 5}
+=== --llm gemma2_9b --visual convnext --prompt P1_direto --divisao validacao (2026-11-22 00:48:19)
+e5_gemma2_9b_P1_direto_convnext [validacao]: 329 casos, 329 pendentes
+Servidor pronto em 4s; VRAM do LLM ~ 6424.85546875 MiB
+  25/329 lat=1.08s GPU=62C
+  50/329 lat=1.02s GPU=70C
+  75/329 lat=1.02s GPU=71C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (51 C, pausa 5s)
+  100/329 lat=1.07s GPU=71C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (51 C, pausa 5s)
+  125/329 lat=1.06s GPU=69C
+  150/329 lat=1.13s GPU=72C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (51 C, pausa 5s)
+  175/329 lat=1.02s GPU=69C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  200/329 lat=1.02s GPU=68C
+  225/329 lat=1.10s GPU=71C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  250/329 lat=1.08s GPU=70C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (51 C, pausa 5s)
+  275/329 lat=1.04s GPU=70C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (51 C, pausa 5s)
+  300/329 lat=1.06s GPU=69C
+  325/329 lat=1.17s GPU=71C
+  329/329 lat=1.13s GPU=71C
+VAL imagem: acc=0.824 bacc=0.737 macroF1=0.756 | F1/classe: ACK=0.86 BCC=0.86 MEL=0.71 NEV=0.90 SCC=0.44 SEK=0.75
+Invalidas: 0; latencia media 1.0833767507599068
+Distribuicao das predicoes: {'BCC': 134, 'ACK': 102, 'NEV': 38, 'SEK': 31, 'SCC': 18, 'MEL': 6}
+=== --llm gemma2_9b --visual convnext --prompt P1_direto --divisao teste (2026-11-22 00:58:17)
+e5_gemma2_9b_P1_direto_convnext [teste]: 329 casos, 329 pendentes
+Servidor pronto em 4s; VRAM do LLM ~ 6424.85546875 MiB
+  25/329 lat=1.22s GPU=67C
+  50/329 lat=1.09s GPU=70C
+  75/329 lat=1.11s GPU=71C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (51 C, pausa 5s)
+  100/329 lat=1.10s GPU=71C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (51 C, pausa 5s)
+  125/329 lat=1.10s GPU=70C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (51 C, pausa 5s)
+  150/329 lat=1.16s GPU=68C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (51 C, pausa 5s)
+  175/329 lat=1.16s GPU=66C
+  200/329 lat=1.03s GPU=70C
+  225/329 lat=1.08s GPU=72C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (51 C, pausa 5s)
+  250/329 lat=1.08s GPU=71C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (51 C, pausa 5s)
+  275/329 lat=1.14s GPU=70C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  300/329 lat=1.12s GPU=69C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (51 C, pausa 5s)
+  325/329 lat=1.08s GPU=67C
+  329/329 lat=1.03s GPU=69C
+Invalidas: 0; latencia media 1.0859645717325672
+Distribuicao das predicoes: {'BCC': 135, 'ACK': 101, 'SEK': 36, 'NEV': 35, 'SCC': 16, 'MEL': 6}
+=== --llm gemma2_9b --visual resnet50 --prompt P1_direto --divisao validacao (2026-11-22 01:08:23)
+e5_gemma2_9b_P1_direto_resnet50 [validacao]: 329 casos, 329 pendentes
+Servidor pronto em 4s; VRAM do LLM ~ 6424.85546875 MiB
+  25/329 lat=1.07s GPU=68C
+  50/329 lat=1.01s GPU=70C
+  75/329 lat=1.00s GPU=71C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (51 C, pausa 5s)
+  100/329 lat=1.08s GPU=66C
+  125/329 lat=1.08s GPU=71C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  150/329 lat=1.04s GPU=69C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (51 C, pausa 5s)
+  175/329 lat=1.07s GPU=68C
+  200/329 lat=1.06s GPU=71C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (51 C, pausa 5s)
+  225/329 lat=1.04s GPU=71C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (51 C, pausa 5s)
+  250/329 lat=1.13s GPU=71C
+  275/329 lat=1.11s GPU=71C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (51 C, pausa 5s)
+  300/329 lat=1.02s GPU=70C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (51 C, pausa 5s)
+  325/329 lat=1.10s GPU=69C
+  329/329 lat=1.10s GPU=69C
+VAL imagem: acc=0.802 bacc=0.707 macroF1=0.710 | F1/classe: ACK=0.84 BCC=0.86 MEL=0.62 NEV=0.82 SCC=0.33 SEK=0.79
+Invalidas: 0; latencia media 1.0922406428572689
+Distribuicao das predicoes: {'BCC': 129, 'ACK': 107, 'SEK': 38, 'NEV': 31, 'SCC': 16, 'MEL': 8}
+=== --llm gemma2_9b --visual resnet50 --prompt P1_direto --divisao teste (2026-11-22 01:18:28)
+e5_gemma2_9b_P1_direto_resnet50 [teste]: 329 casos, 329 pendentes
+Servidor pronto em 5s; VRAM do LLM ~ 6480.98046875 MiB
+  25/329 lat=0.94s GPU=67C
+  50/329 lat=1.07s GPU=70C
+  75/329 lat=1.12s GPU=71C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (51 C, pausa 5s)
+  100/329 lat=1.11s GPU=69C
+  125/329 lat=1.08s GPU=71C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (51 C, pausa 5s)
+  150/329 lat=1.11s GPU=71C
+  175/329 lat=1.02s GPU=71C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (51 C, pausa 5s)
+  200/329 lat=1.04s GPU=68C
+  225/329 lat=1.08s GPU=71C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (51 C, pausa 5s)
+  250/329 lat=1.04s GPU=71C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (51 C, pausa 5s)
+  275/329 lat=1.11s GPU=70C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (51 C, pausa 5s)
+  300/329 lat=1.13s GPU=69C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (51 C, pausa 5s)
+  325/329 lat=1.09s GPU=67C
+  329/329 lat=1.10s GPU=69C
+Invalidas: 0; latencia media 1.0809889927053613
+Distribuicao das predicoes: {'BCC': 130, 'ACK': 107, 'NEV': 39, 'SEK': 36, 'SCC': 11, 'MEL': 6}
+=== --llm gemma2_9b --visual vitb16 --prompt P1_direto --divisao validacao (2026-11-22 01:28:31)
+e5_gemma2_9b_P1_direto_vitb16 [validacao]: 329 casos, 329 pendentes
+Servidor pronto em 5s; VRAM do LLM ~ 6424.85546875 MiB
+  25/329 lat=1.03s GPU=67C
+  50/329 lat=1.03s GPU=70C
+  75/329 lat=0.93s GPU=71C
+  100/329 lat=1.03s GPU=71C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (51 C, pausa 5s)
+  125/329 lat=1.08s GPU=69C
+  150/329 lat=1.13s GPU=71C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (51 C, pausa 5s)
+  175/329 lat=1.08s GPU=71C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (51 C, pausa 5s)
+  200/329 lat=1.03s GPU=71C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (51 C, pausa 5s)
+  225/329 lat=1.05s GPU=69C
+  250/329 lat=1.07s GPU=72C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  275/329 lat=1.08s GPU=69C
+  300/329 lat=1.06s GPU=71C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (51 C, pausa 5s)
+  325/329 lat=1.15s GPU=70C
+  329/329 lat=1.08s GPU=71C
+VAL imagem: acc=0.805 bacc=0.703 macroF1=0.719 | F1/classe: ACK=0.83 BCC=0.86 MEL=0.62 NEV=0.88 SCC=0.33 SEK=0.79
+Invalidas: 0; latencia media 1.0813829480244186
+Distribuicao das predicoes: {'BCC': 127, 'ACK': 106, 'NEV': 42, 'SEK': 28, 'SCC': 21, 'MEL': 5}
+=== --llm gemma2_9b --visual vitb16 --prompt P1_direto --divisao teste (2026-11-22 01:38:26)
+e5_gemma2_9b_P1_direto_vitb16 [teste]: 329 casos, 329 pendentes
+Servidor pronto em 7s; VRAM do LLM ~ 6424.85546875 MiB
+  25/329 lat=1.08s GPU=67C
+  50/329 lat=1.08s GPU=70C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (51 C, pausa 5s)
+  75/329 lat=1.15s GPU=70C
+  100/329 lat=1.05s GPU=71C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (51 C, pausa 5s)
+  125/329 lat=1.11s GPU=70C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  150/329 lat=1.10s GPU=69C
+  175/329 lat=0.93s GPU=71C
+  200/329 lat=1.05s GPU=71C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (51 C, pausa 5s)
+  225/329 lat=1.10s GPU=71C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (51 C, pausa 5s)
+  250/329 lat=1.09s GPU=70C
+  275/329 lat=1.04s GPU=71C
+  300/329 lat=1.11s GPU=71C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (51 C, pausa 5s)
+  325/329 lat=1.06s GPU=71C
+  329/329 lat=1.05s GPU=71C
+Invalidas: 0; latencia media 1.0880808653496816
+Distribuicao das predicoes: {'BCC': 135, 'ACK': 102, 'NEV': 35, 'SEK': 31, 'SCC': 20, 'MEL': 6}
+=== --llm gemma2_9b --visual dinov2 --prompt P1_direto --divisao validacao (2026-11-22 01:48:24)
+e5_gemma2_9b_P1_direto_dinov2 [validacao]: 329 casos, 329 pendentes
+Servidor pronto em 4s; VRAM do LLM ~ 6424.85546875 MiB
+  25/329 lat=1.07s GPU=68C
+  50/329 lat=1.08s GPU=70C
+  75/329 lat=1.01s GPU=71C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (51 C, pausa 5s)
+  100/329 lat=1.19s GPU=68C
+  125/329 lat=1.12s GPU=71C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (51 C, pausa 5s)
+  150/329 lat=1.12s GPU=69C
+  175/329 lat=1.14s GPU=71C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (51 C, pausa 5s)
+  200/329 lat=1.04s GPU=71C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (51 C, pausa 5s)
+  225/329 lat=1.28s GPU=66C
+  250/329 lat=1.11s GPU=71C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (51 C, pausa 5s)
+  275/329 lat=1.14s GPU=69C
+  300/329 lat=1.08s GPU=71C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (51 C, pausa 5s)
+  325/329 lat=1.19s GPU=70C
+  329/329 lat=1.12s GPU=70C
+VAL imagem: acc=0.766 bacc=0.681 macroF1=0.684 | F1/classe: ACK=0.84 BCC=0.80 MEL=0.71 NEV=0.84 SCC=0.18 SEK=0.74
+Invalidas: 0; latencia media 1.086843275683748
+Distribuicao das predicoes: {'BCC': 133, 'ACK': 96, 'NEV': 44, 'SEK': 32, 'SCC': 18, 'MEL': 6}
+=== --llm gemma2_9b --visual dinov2 --prompt P1_direto --divisao teste (2026-11-22 01:58:18)
+e5_gemma2_9b_P1_direto_dinov2 [teste]: 329 casos, 329 pendentes
+Servidor pronto em 4s; VRAM do LLM ~ 6424.85546875 MiB
+  25/329 lat=0.99s GPU=67C
+  50/329 lat=1.10s GPU=71C
+  75/329 lat=1.13s GPU=71C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (51 C, pausa 5s)
+  100/329 lat=1.10s GPU=68C
+  125/329 lat=1.09s GPU=71C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (51 C, pausa 5s)
+  150/329 lat=1.15s GPU=70C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  175/329 lat=1.06s GPU=70C
+  200/329 lat=1.07s GPU=70C
+  225/329 lat=1.07s GPU=71C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (51 C, pausa 5s)
+  250/329 lat=1.17s GPU=70C
+  275/329 lat=1.09s GPU=72C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (51 C, pausa 5s)
+  300/329 lat=1.29s GPU=71C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (51 C, pausa 5s)
+  325/329 lat=1.06s GPU=69C
+  329/329 lat=1.09s GPU=70C
+Invalidas: 0; latencia media 1.0987283224925521
+Distribuicao das predicoes: {'BCC': 123, 'ACK': 100, 'NEV': 40, 'SEK': 37, 'SCC': 24, 'MEL': 5}
+=== --llm qwen25_7b --visual e3 --prompt P2_raciocinio --divisao validacao (2026-11-22 02:08:17)
+e5_qwen25_7b_P2_raciocinio_e3 [validacao]: 329 casos, 329 pendentes
+Servidor pronto em 6s; VRAM do LLM ~ 4678.85546875 MiB
+  25/329 lat=0.96s GPU=68C
+  50/329 lat=1.05s GPU=70C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (51 C, pausa 5s)
+  75/329 lat=0.97s GPU=70C
+  100/329 lat=1.30s GPU=72C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (51 C, pausa 5s)
+  125/329 lat=1.10s GPU=67C
+  150/329 lat=1.03s GPU=71C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (51 C, pausa 5s)
+  175/329 lat=1.08s GPU=69C
+  200/329 lat=1.06s GPU=71C
+  225/329 lat=1.05s GPU=71C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (51 C, pausa 5s)
+  250/329 lat=1.06s GPU=71C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (51 C, pausa 5s)
+  275/329 lat=1.05s GPU=68C
+  300/329 lat=1.31s GPU=70C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (51 C, pausa 5s)
+  325/329 lat=1.15s GPU=70C
+  329/329 lat=0.99s GPU=70C
+VAL imagem: acc=0.739 bacc=0.699 macroF1=0.675 | F1/classe: ACK=0.79 BCC=0.84 MEL=0.71 NEV=0.78 SCC=0.36 SEK=0.57
+Invalidas: 0; latencia media 1.074565817021362
+Distribuicao das predicoes: {'BCC': 113, 'ACK': 90, 'SEK': 55, 'NEV': 34, 'SCC': 28, 'MEL': 9}
+=== --llm llama32_3b --visual e3 --prompt P2_raciocinio --divisao validacao (2026-11-22 02:18:09)
+e5_llama32_3b_P2_raciocinio_e3 [validacao]: 329 casos, 329 pendentes
+Servidor pronto em 3s; VRAM do LLM ~ 2582.85546875 MiB
+  25/329 lat=0.58s GPU=63C
+  50/329 lat=0.56s GPU=56C
+  75/329 lat=0.59s GPU=64C
+  100/329 lat=0.57s GPU=67C
+  125/329 lat=0.53s GPU=58C
+  150/329 lat=0.46s GPU=66C
+  175/329 lat=0.56s GPU=66C
+  200/329 lat=0.46s GPU=66C
+  225/329 lat=0.49s GPU=63C
+  250/329 lat=0.45s GPU=64C
+  275/329 lat=0.46s GPU=66C
+  300/329 lat=0.48s GPU=67C
+  325/329 lat=0.54s GPU=65C
+  329/329 lat=0.56s GPU=57C
+VAL imagem: acc=0.541 bacc=0.524 macroF1=0.468 | F1/classe: ACK=0.53 BCC=0.70 MEL=0.15 NEV=0.59 SCC=0.26 SEK=0.59
+Invalidas: 0; latencia media 0.5510841513677209
+Distribuicao das predicoes: {'BCC': 102, 'SCC': 59, 'SEK': 52, 'ACK': 51, 'NEV': 33, 'MEL': 32}
+=== --llm gemma2_9b --visual e3 --prompt P2_raciocinio --divisao validacao (2026-11-22 02:24:35)
+e5_gemma2_9b_P2_raciocinio_e3 [validacao]: 329 casos, 329 pendentes
+Servidor pronto em 7s; VRAM do LLM ~ 6424.85546875 MiB
+  25/329 lat=1.31s GPU=69C
+  50/329 lat=1.39s GPU=72C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (51 C, pausa 5s)
+  75/329 lat=1.31s GPU=72C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  100/329 lat=1.33s GPU=72C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (51 C, pausa 5s)
+  125/329 lat=1.36s GPU=71C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (51 C, pausa 5s)
+  150/329 lat=1.51s GPU=71C
+  175/329 lat=1.23s GPU=72C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (51 C, pausa 5s)
+  200/329 lat=1.61s GPU=71C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (54 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (51 C, pausa 5s)
+  225/329 lat=1.50s GPU=71C
+  250/329 lat=1.80s GPU=73C
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (51 C, pausa 5s)
+  275/329 lat=1.32s GPU=72C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (51 C, pausa 5s)
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (51 C, pausa 5s)
+  300/329 lat=1.31s GPU=71C
+  [termico] GPU 72 C >= 72 C; pausando ate 62 C
+  [termico] retomando (51 C, pausa 5s)
+  325/329 lat=1.17s GPU=72C
+  [termico] GPU 73 C >= 72 C; pausando ate 62 C
+  [termico] retomando (52 C, pausa 5s)
+  329/329 lat=1.61s GPU=66C
+VAL imagem: acc=0.754 bacc=0.695 macroF1=0.676 | F1/classe: ACK=0.79 BCC=0.83 MEL=0.59 NEV=0.87 SCC=0.34 SEK=0.64
+Invalidas: 0; latencia media 1.378473114893556
+Distribuicao das predicoes: {'BCC': 122, 'ACK': 89, 'NEV': 41, 'SEK': 36, 'SCC': 32, 'MEL': 9}
+B CONCLUIDO
+=== P2 llama32_3b e3 teste (P2 > P1 na validacao: 0,468 x 0,459) (2026-11-22 02:36:49)
+e5_llama32_3b_P2_raciocinio_e3 [teste]: 329 casos, 329 pendentes
+Servidor pronto em 3s; VRAM do LLM ~ 2545.73046875 MiB
+  25/329 lat=0.45s GPU=54C
+  50/329 lat=0.46s GPU=64C
+  75/329 lat=0.59s GPU=66C
+  100/329 lat=0.64s GPU=66C
+  125/329 lat=0.62s GPU=67C
+  150/329 lat=0.51s GPU=65C
+  175/329 lat=0.58s GPU=67C
+  200/329 lat=0.50s GPU=67C
+  225/329 lat=0.51s GPU=58C
+  250/329 lat=0.64s GPU=67C
+  275/329 lat=0.53s GPU=66C
+  300/329 lat=0.50s GPU=60C
+  325/329 lat=0.73s GPU=69C
+  329/329 lat=0.50s GPU=69C
+Invalidas: 0; latencia media 0.5595961316108697
+Distribuicao das predicoes: {'BCC': 99, 'SCC': 60, 'SEK': 55, 'ACK': 54, 'MEL': 32, 'NEV': 29}

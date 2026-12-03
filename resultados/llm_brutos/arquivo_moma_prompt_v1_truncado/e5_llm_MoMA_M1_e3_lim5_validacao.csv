@@ -1,0 +1,81 @@
+img_id,patient_id,lesao_id,y_true,pred,confianca,erro,justificativa,resumo_agregador
+PAT_636_1204_521.png,PAT_636,PAT_636_1204,BCC,BCC,0.45,,"The patient's age and symptoms, particularly pain and bleeding, are concerning for a malignant process, and the clinical agent's high probability for BCC is supported by these factors.","**Clinical Evidence Assessment:**
+
+The patient is 78 years old, which increases the risk of skin cancers such as BCC and SCC. The lesion is located on the chest, a common site for skin cancers. The symptoms of itching, growth, pain, change, bleeding, and elevation are concerning for a malignant process. However, itching and growth are also common in benign lesions like seborrheic keratosis (SEK) and melanocytic nevus (NEV). The presence of pain and bleeding suggests a more aggressive process, which is more concerning for BCC, SCC, and MEL.
+
+**Specialist Agent Outputs:**
+
+- Clinical agent: BCC (0.45), SCC (0.45), SEK (0.05), ACK (0.05), MEL (0.01), NEV (0.01)
+- Image agent: NEV (0.34), BCC (0.30), MEL (0.20), ACK (0.12), SEK (0.02), SCC (0.02)
+
+**Agreement and Conflicts:**
+
+The agents disagree on the most likely diagnosis. The clinical agent suggests BCC or SCC, while the image agent suggests NEV. The clinical evidence supports a malignant process, but the image agent's suggestion of NEV may be due to the lesion's appearance, which could be consistent with a melanocytic nevus. The clinical agent's high probabilities for BCC and SCC are supported by the patient's age and symptoms.
+
+**Unified Summary:**
+
+A"
+PAT_741_1401_619.png,PAT_741,PAT_741_1401,BCC,BCC,0.71,,"The image agent's strong probability for BCC, combined with the lesion's symptoms and location, supports this diagnosis.","**Clinical Evidence Assessment:**
+
+The patient is 77 years old, which increases the risk of skin cancers such as BCC and SCC. The lesion is located on the face, a common site for BCC and SCC. The presence of itching and elevation supports a diagnosis of BCC or SCC, as these symptoms are often associated with these conditions. However, the absence of pain, change, and bleeding makes a diagnosis of MEL less likely.
+
+**Specialist Agent Outputs:**
+
+- Clinical agent: SCC (0.47), BCC (0.44), SEK (0.08), ACK (0.01), NEV (0.00), MEL (0.00)
+- Image agent: BCC (0.71), SCC (0.12), MEL (0.09), SEK (0.04), ACK (0.03), NEV (0.02)
+
+**Agreement and Conflicts:**
+
+The agents disagree on the most likely diagnosis. The clinical agent suggests SCC (0.47) and BCC (0.44), while the image agent strongly favors BCC (0.71). The clinical evidence supports a diagnosis of BCC or SCC, but the image agent's high probability for BCC is consistent with the lesion's appearance. The clinical agent's higher probability for SCC may be due to the patient's age and the lesion's location.
+
+**Unified Summary:**
+
+A 77-year-old patient presents with a lesion on the face that is itchy and elevated. The clinical evidence and image analysis suggest a diagnosis of"
+PAT_79_120_532.png,PAT_79,PAT_79_120,BCC,SEK,0.37,,"The image agent's high probability for BCC is not supported by the clinical evidence, and the clinical agent's suggestion of SEK is more consistent with the non-specific clinical presentation.","**Clinical Evidence Assessment:**
+
+The patient is 63 years old, which is a relevant age for skin cancer development. The lesion is located on the face, a common site for skin cancers, including basal cell carcinoma (BCC) and squamous cell carcinoma (SCC). The absence of itching, growth, pain, change, bleeding, and elevation does not strongly support or argue against any of the candidate diagnoses.
+
+**Specialist Agent Outputs:**
+
+- Clinical agent: The most likely classes are ACK (0.39) and SEK (0.37), with lower probabilities for MEL, NEV, SCC, and BCC.
+- Image agent: The most likely classes are BCC (0.65) and SEK (0.17), with lower probabilities for NEV, MEL, SCC, and ACK.
+
+**Agreement and Conflicts:**
+
+The agents disagree on the most likely diagnosis. The clinical agent suggests ACK or SEK, while the image agent suggests BCC. The clinical evidence does not strongly support BCC, as it is not typically associated with the absence of symptoms. The image agent's high probability for BCC may be due to the miscalibration of the probabilities or the presence of features in the lesion photograph that are characteristic of BCC.
+
+**Unified Summary:**
+
+A 63-year-old patient presents with a skin lesion on the face. The clinical evidence is non-specific, and the lesion does not exhibit any alarming features. The clinical agent suggests actinic keratosis (ACK) or seborrheic keratosis ("
+PAT_1582_2574_34.png,PAT_1582,PAT_1582_2574,SEK,SEK,0.69,,"The image agent's high confidence in SEK, combined with the lesion's appearance, makes seborrheic keratosis the most likely diagnosis.","**Clinical Evidence Assessment:**
+
+The patient is 76 years old, which is a risk factor for skin cancers, particularly BCC and SCC. The lesion is located on the face, a common site for BCC and SCC. The absence of itching, growth, pain, and bleeding makes these symptoms less indicative of an aggressive lesion like MEL. However, the elevation of the lesion could suggest a growth, which is more consistent with BCC or SCC. The lack of change in the lesion's appearance over time is less concerning for a malignant process.
+
+**Specialist Agent Outputs:**
+
+- Clinical agent: SEK (0.69), NEV (0.10), BCC (0.07), SCC (0.07), ACK (0.06), MEL (0.01)
+- Image agent: SEK (1.00), NEV (0.00), MEL (0.00), BCC (0.00), ACK (0.00), SCC (0.00)
+
+**Agreement and Conflicts:**
+
+The agents strongly disagree, with the image agent supporting SEK with 100% probability and the clinical agent supporting SEK with 69% probability. The image agent's high confidence in SEK is consistent with the lesion's appearance, which may resemble a seborrheic keratosis. However, the clinical agent's lower confidence in SEK and higher probabilities for other diagnoses suggest that the clinical information may not be as indicative of SEK as the image information.
+
+**Unified Summary:**
+
+A 76-year-old patient"
+PAT_1074_322_662.png,PAT_1074,PAT_1074_322,ACK,ACK,0.91,,The combined clinical and image evidence strongly supports actinic keratosis as the most likely diagnosis.,"## Clinical Evidence Assessment
+
+The patient is 45 years old, which is a relevant age for several skin conditions, including actinic keratosis (ACK) and basal cell carcinoma (BCC). The lesion is located on the arm, which is a common site for sun-induced damage and ACK. The patient reports itching, which is a symptom often associated with ACK and seborrheic keratosis (SEK). The lack of growth, pain, change, bleeding, and elevation makes conditions like melanoma (MEL) and squamous cell carcinoma (SCC) less likely.
+
+## Specialist Agent Outputs
+
+- Clinical agent: ACK (0.87), SEK (0.06), BCC (0.03), SCC (0.02), NEV (0.01), MEL (0.01)
+- Image agent: ACK (0.91), MEL (0.05), SEK (0.02), SCC (0.01), NEV (0.01), BCC (0.00)
+
+## Agreement and Conflicts
+
+The agents agree that ACK is the most likely diagnosis, with probabilities of 0.87 and 0.91, respectively. However, the image agent also assigns a high probability to MEL (0.05), which is not supported by the clinical evidence. The clinical agent suggests a low probability of MEL (0.01), which is consistent with the lack of alarming symptoms.
+
+## Unified Summary
+
+A 45-year-old patient presents with an itchy lesion on the arm. The clinical evidence"

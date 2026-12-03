@@ -1,0 +1,13 @@
+experimento  semente  melhor_epoca  treino_s  val_macro_f1  val_bacc  teste_macro_f1  teste_bacc  teste_auroc  teste_acc  teste_f1_MEL
+         E3        7            12   197.113         0.626     0.630           0.642       0.660        0.914      0.726         0.588
+         E3       42            22   291.256         0.655     0.663           0.642       0.641        0.896      0.708         0.615
+         E3      123            17   254.036         0.648     0.659           0.643       0.665        0.906      0.723         0.588
+         E6        7            18   245.958         0.749     0.737           0.704       0.722        0.917      0.775         0.667
+         E6       42            14   227.452         0.746     0.771           0.689       0.726        0.927      0.790         0.571
+         E6      123             7   142.619         0.707     0.740           0.662       0.722        0.930      0.733         0.545
+
+            val_macro_f1       teste_macro_f1       teste_bacc       teste_auroc      
+                    mean   std           mean   std       mean   std        mean   std
+experimento                                                                           
+E3                 0.643 0.015          0.643 0.000      0.656 0.013       0.906 0.009
+E6                 0.734 0.023          0.685 0.021      0.724 0.002       0.925 0.007

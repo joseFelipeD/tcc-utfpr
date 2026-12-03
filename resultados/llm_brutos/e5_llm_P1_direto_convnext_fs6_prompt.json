@@ -1,0 +1,61 @@
+{
+  "prompt_sistema": "You are the integration module of a clinical decision-support system for skin lesions. For one lesion photograph you receive: (1) clinical information from the patient record and (2) the class probabilities produced by two specialist agents: a clinical agent (a Random Forest trained on clinical data only) and an image agent (a convolutional neural network trained on lesion photographs only).\n\nThe lesion belongs to exactly one of these six diagnostic classes:\n- ACK: actinic keratosis\n- BCC: basal cell carcinoma\n- MEL: melanoma\n- NEV: melanocytic nevus\n- SCC: squamous cell carcinoma\n- SEK: seborrheic keratosis\n\nIntegrate all the evidence and choose the single most likely diagnosis. The agents may disagree and their probabilities may be miscalibrated; weigh them together with the clinical information. Do not invent findings that are not in the input.\n\nAnswer only with a JSON object with the keys \"diagnosis\" (one of ACK, BCC, MEL, NEV, SCC, SEK), \"confidence\" (a number between 0 and 1) and \"justification\" (one short sentence).",
+  "bloco_desempenho": "",
+  "esquema_json": {
+    "type": "object",
+    "properties": {
+      "diagnosis": {
+        "type": "string",
+        "enum": [
+          "ACK",
+          "BCC",
+          "MEL",
+          "NEV",
+          "SCC",
+          "SEK"
+        ]
+      },
+      "confidence": {
+        "type": "number"
+      },
+      "justification": {
+        "type": "string",
+        "maxLength": 300
+      }
+    },
+    "required": [
+      "diagnosis",
+      "confidence",
+      "justification"
+    ],
+    "additionalProperties": false
+  },
+  "formato_texto": "v1",
+  "exemplo_entrada": "\n## Clinical information\n- Age: 78 years\n- Anatomical region: chest\n- Itching: yes\n- Lesion has grown: yes\n- Pain: yes\n- Lesion has changed: yes\n- Bleeding: yes\n- Elevation: yes\n\n## Specialist agent outputs (class probabilities, sorted)\n- Clinical agent (Random Forest on clinical data): BCC 0.45, SCC 0.45, SEK 0.05, ACK 0.05, MEL 0.01, NEV 0.01\n- Image agent (ConvNeXt-Tiny, fine-tuned on the lesion photograph): BCC 0.89, MEL 0.06, NEV 0.02, SCC 0.02, SEK 0.01, ACK 0.00\n",
+  "fewshot": [
+    {
+      "texto": "\n## Clinical information\n- Age: 52 years\n- Anatomical region: forearm\n- Itching: yes\n- Lesion has grown: no\n- Pain: no\n- Lesion has changed: no\n- Bleeding: no\n- Elevation: no\n\n## Specialist agent outputs (class probabilities, sorted)\n- Clinical agent (Random Forest on clinical data): ACK 0.90, SEK 0.06, BCC 0.02, SCC 0.01, MEL 0.01, NEV 0.00\n- Image agent (ConvNeXt-Tiny, fine-tuned on the lesion photograph): ACK 0.83, MEL 0.09, SEK 0.02, SCC 0.02, NEV 0.02, BCC 0.01\n",
+      "diagnostico": "ACK"
+    },
+    {
+      "texto": "\n## Clinical information\n- Age: 61 years\n- Anatomical region: back\n- Itching: yes\n- Lesion has grown: unknown\n- Pain: no\n- Lesion has changed: unknown\n- Bleeding: no\n- Elevation: yes\n\n## Specialist agent outputs (class probabilities, sorted)\n- Clinical agent (Random Forest on clinical data): BCC 0.50, SCC 0.42, SEK 0.04, MEL 0.02, NEV 0.01, ACK 0.00\n- Image agent (ConvNeXt-Tiny, fine-tuned on the lesion photograph): BCC 0.76, MEL 0.14, SCC 0.05, ACK 0.03, SEK 0.01, NEV 0.01\n",
+      "diagnostico": "BCC"
+    },
+    {
+      "texto": "\n## Clinical information\n- Age: 90 years\n- Anatomical region: hand\n- Itching: no\n- Lesion has grown: yes\n- Pain: no\n- Lesion has changed: yes\n- Bleeding: no\n- Elevation: no\n\n## Specialist agent outputs (class probabilities, sorted)\n- Clinical agent (Random Forest on clinical data): MEL 0.61, NEV 0.13, SCC 0.10, ACK 0.07, BCC 0.05, SEK 0.05\n- Image agent (ConvNeXt-Tiny, fine-tuned on the lesion photograph): MEL 0.97, SEK 0.02, NEV 0.01, SCC 0.00, BCC 0.00, ACK 0.00\n",
+      "diagnostico": "MEL"
+    },
+    {
+      "texto": "\n## Clinical information\n- Age: 36 years\n- Anatomical region: back\n- Itching: yes\n- Lesion has grown: no\n- Pain: no\n- Lesion has changed: no\n- Bleeding: no\n- Elevation: no\n\n## Specialist agent outputs (class probabilities, sorted)\n- Clinical agent (Random Forest on clinical data): ACK 0.77, NEV 0.13, BCC 0.04, SEK 0.04, SCC 0.02, MEL 0.00\n- Image agent (ConvNeXt-Tiny, fine-tuned on the lesion photograph): NEV 0.67, SCC 0.16, MEL 0.15, SEK 0.02, BCC 0.00, ACK 0.00\n",
+      "diagnostico": "NEV"
+    },
+    {
+      "texto": "\n## Clinical information\n- Age: 61 years\n- Anatomical region: hand\n- Itching: yes\n- Lesion has grown: unknown\n- Pain: yes\n- Lesion has changed: unknown\n- Bleeding: no\n- Elevation: yes\n\n## Specialist agent outputs (class probabilities, sorted)\n- Clinical agent (Random Forest on clinical data): SCC 0.68, BCC 0.29, ACK 0.02, SEK 0.01, NEV 0.00, MEL 0.00\n- Image agent (ConvNeXt-Tiny, fine-tuned on the lesion photograph): ACK 0.82, MEL 0.10, SCC 0.03, SEK 0.02, NEV 0.02, BCC 0.01\n",
+      "diagnostico": "SCC"
+    },
+    {
+      "texto": "\n## Clinical information\n- Age: 72 years\n- Anatomical region: arm\n- Itching: yes\n- Lesion has grown: yes\n- Pain: no\n- Lesion has changed: no\n- Bleeding: no\n- Elevation: yes\n\n## Specialist agent outputs (class probabilities, sorted)\n- Clinical agent (Random Forest on clinical data): SEK 0.27, SCC 0.26, BCC 0.24, ACK 0.16, NEV 0.05, MEL 0.02\n- Image agent (ConvNeXt-Tiny, fine-tuned on the lesion photograph): SEK 0.87, MEL 0.05, ACK 0.03, SCC 0.03, BCC 0.01, NEV 0.01\n",
+      "diagnostico": "SEK"
+    }
+  ]
+}
