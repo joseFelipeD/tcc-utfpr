@@ -1,6 +1,7 @@
 # Aprendizagem de máquina multimodal leve para apoio ao diagnóstico clínico
 
-Código, resultados e artigo do Trabalho de Conclusão de Curso 2 de José Felipe Duarte Antunes Colman (Engenharia de Computação, UTFPR Campus Apucarana). Orientador: Prof. Dr. Daniel Prado de Campos. Coorientador: Prof. Dr. Wagner Endo.
+Código, resultados e artigo do Trabalho de Conclusão de Curso de José Felipe Duarte Antunes Colman (Engenharia de Computação, UTFPR Campus Apucarana). 
+Orientador: Prof. Dr. Daniel Prado de Campos. Coorientador: Prof. Dr. Wagner Endo.
 
 O trabalho avalia uma arquitetura multimodal leve na base pública PAD-UFES-20 (seis classes de lesões de pele). Um agente clínico (Random Forest) e um agente visual (rede com ajuste fino) geram probabilidades, que são convertidas em texto estruturado e integradas por uma LLM local de 3 a 9 bilhões de parâmetros, sem ajuste fino e com saída JSON validada. A arquitetura é comparada com os agentes isolados, com a fusão simples das probabilidades, com uma fusão intermediária e com um modelo de visão e linguagem genérico, tudo executado em uma GPU de 8 GB.
 
